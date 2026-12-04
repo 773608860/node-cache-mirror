@@ -32,6 +32,12 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Watch upstream nodes
+        # 只做「发现」：查上游清单里有没有出现第三台分发主机，写进 output/watchdog.json。
+        # 真正的扫描走不通——runner 在境外，探不到 222.85.x，留给本地开机构建时顺带做。
+        continue-on-error: true
+        run: python scripts/watch.py --check
+
       - name: Verify official sources
         continue-on-error: true
         run: python scripts/verify3.py --workers 16
