@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-04T21:16:56+08:00",
+  "channels_live": 206,
+  "channels_local": 206,
+  "channels_public": 22,
+  "epg": "https://epg.112114.xyz/pp.xml",
+  "files": {
+    "local": "output/a.m3u",
+    "local_l2": "output/c.m3u",
+    "local_l3": "output/d.m3u",
+    "public": "output/e.m3u",
+    "txt": "output/tv.txt",
+    "lines": "output/lines.json",
+    "speedtest": "output/speedtest.html"
+  }
+}
