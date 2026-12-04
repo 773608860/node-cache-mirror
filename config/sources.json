@@ -54,6 +54,19 @@
       "note": "222.85.81.15:6060，PLTV1/PLTV2 数字频道号体系，与 222.85.69.6 是两套不同的分发节点。"
     },
     {
+      "id": "henan-watch",
+      "name": "河南电信专网·守望发现（本网）",
+      "path": "config/src5.m3u",
+      "format": "m3u",
+      "weight": 5,
+      "enabled": true,
+      "scope": "local",
+      "op": "电信",
+      "province": "河南",
+      "probe": true,
+      "note": "上游出现第三台分发节点时，由 watch.py 自动反推模板并扫出来的号。台名未知，统一进「新增待认领」组，用户播一下报台名后归位。文件不存在时该源自动跳过。"
+    },
+    {
       "id": "henan-yd",
       "name": "河南移动 IPTV 专网（本网）",
       "url": "https://itv.aptv.app/china-iptv/hnyd.m3u",
