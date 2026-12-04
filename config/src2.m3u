@@ -1,0 +1,188 @@
+#EXTM3U
+# 河南电信专网「清单外」补充源：频道 id 由邻域扫描发现，台名由用户 2026-12-04 实播核对
+# 平台：222.85.69.6，与 henan-dianxin.m3u 同一台服务器，只是原清单没收录这些 id
+#EXTINF:-1 tvg-name="CCTV16-4K" group-title="4K/8K",CCTV-16 奥林匹克4K
+http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="4K/8K",贵州卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="天津卫视4K" group-title="4K/8K",天津卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="4K/8K",江西卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="4K/8K",辽宁卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="4K/8K",重庆卫视4K
+http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
+# CCTV-1 的额外备线（同一平台另外两个 id，实测能播；主清单里已有 3 条，这里给全 5 条候选由校验挑最优）
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV-1 综合
+http://222.85.69.6/PLTV/88888888/224/3221227071/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV-1 综合
+http://222.85.69.6/PLTV/88888888/224/3221227079/index.m3u8?icpid=88888888&servicetype=1
+
+# 河南地市台（邻域扫描发现，台名由用户实播核对）
+#EXTINF:-1 tvg-name="新闻综合1" group-title="河南地市",新闻综合1
+http://222.85.69.6/PLTV/88888888/224/3221227221/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="SPTV-1" group-title="河南地市",SPTV-1
+http://222.85.69.6/PLTV/88888888/224/3221227247/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="新闻综合" group-title="河南地市",新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221227336/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="新闻综合2" group-title="河南地市",新闻综合2
+http://222.85.69.6/PLTV/88888888/224/3221227147/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="LYTV综合" group-title="河南地市",LYTV综合
+http://222.85.69.6/PLTV/88888888/224/3221227191/index.m3u8?icpid=88888888&servicetype=1
+
+# 河南地市 / 付费频道（原清单 76 条被白名单丢弃的台，实测能播的按台名收录）
+
+# ---- 央视 ----
+#EXTINF:-1 tvg-name="CETV1" group-title="央视",CETV1
+http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
+
+# ---- 河南地市 ----
+#EXTINF:-1 tvg-name="上蔡" group-title="河南地市",上蔡电视台
+http://222.85.69.6/PLTV/88888888/224/3221227240/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="光山" group-title="河南地市",光山电视台
+http://222.85.69.6/PLTV/88888888/224/3221227184/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="兰考" group-title="河南地市",兰考电视台
+http://222.85.69.6/PLTV/88888888/224/3221227300/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="唐河" group-title="河南地市",唐河电视台
+http://222.85.69.6/PLTV/88888888/224/3221227215/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="太康" group-title="河南地市",太康电视台
+http://222.85.69.6/PLTV/88888888/224/3221227242/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="巩义" group-title="河南地市",巩义电视台
+http://222.85.69.6/PLTV/88888888/224/3221227190/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="新县" group-title="河南地市",新县电视台
+http://222.85.69.6/PLTV/88888888/224/3221227212/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="新密" group-title="河南地市",新密电视台
+http://222.85.69.6/PLTV/88888888/224/3221227058/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="新郑" group-title="河南地市",新郑电视台
+http://222.85.69.6/PLTV/88888888/224/3221227096/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="方城" group-title="河南地市",方城电视台
+http://222.85.69.6/PLTV/88888888/224/3221227226/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="永城" group-title="河南地市",永城电视台
+http://222.85.69.6/PLTV/88888888/224/3221227187/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="沈丘" group-title="河南地市",沈丘电视台
+http://222.85.69.6/PLTV/88888888/224/3221227288/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="泌阳" group-title="河南地市",泌阳电视台
+http://222.85.69.6/PLTV/88888888/224/3221227238/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="淅川" group-title="河南地市",淅川电视台
+http://222.85.69.6/PLTV/88888888/224/3221227074/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="登封" group-title="河南地市",登封电视台
+http://222.85.69.6/PLTV/88888888/224/3221227061/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="祥符" group-title="河南地市",祥符电视台
+http://222.85.69.6/PLTV/88888888/224/3221227235/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="禹州" group-title="河南地市",禹州电视台
+http://222.85.69.6/PLTV/88888888/224/3221227073/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="舞阳" group-title="河南地市",舞阳电视台
+http://222.85.69.6/PLTV/88888888/224/3221227194/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="荥阳" group-title="河南地市",荥阳电视台
+http://222.85.69.6/PLTV/88888888/224/3221227064/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="襄城" group-title="河南地市",襄城电视台
+http://222.85.69.6/PLTV/88888888/224/3221227259/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="西华" group-title="河南地市",西华电视台
+http://222.85.69.6/PLTV/88888888/224/3221227232/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="通许" group-title="河南地市",通许电视台
+http://222.85.69.6/PLTV/88888888/224/3221227237/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="邓州" group-title="河南地市",邓州电视台
+http://222.85.69.6/PLTV/88888888/224/3221226944/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="郸城" group-title="河南地市",郸城电视台
+http://222.85.69.6/PLTV/88888888/224/3221227199/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="项城" group-title="河南地市",项城电视台
+http://222.85.69.6/PLTV/88888888/224/3221226947/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="开封文化旅游" group-title="河南地市",开封文化旅游
+http://222.85.69.6/PLTV/88888888/224/3221226981/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="开封新闻综合" group-title="河南地市",开封新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226968/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="许昌农业科教" group-title="河南地市",许昌农业科教
+http://222.85.69.6/PLTV/88888888/224/3221226978/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="许昌综合" group-title="河南地市",许昌综合
+http://222.85.69.6/PLTV/88888888/224/3221226982/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="漯河新闻综合" group-title="河南地市",漯河新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226965/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="南阳新闻综合" group-title="河南地市",南阳新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226963/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="南阳科教" group-title="河南地市",南阳科教
+http://222.85.69.6/PLTV/88888888/224/3221226970/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="商丘公共频道" group-title="河南地市",商丘公共频道
+http://222.85.69.6/PLTV/88888888/224/3221226962/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="商丘文体科教" group-title="河南地市",商丘文体科教
+http://222.85.69.6/PLTV/88888888/224/3221226976/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="商丘新闻综合" group-title="河南地市",商丘新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226975/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="信阳文旅频道" group-title="河南地市",信阳文旅频道
+http://222.85.69.6/PLTV/88888888/224/3221226964/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="信阳新闻综合" group-title="河南地市",信阳新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226967/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="周口公共频道" group-title="河南地市",周口公共频道
+http://222.85.69.6/PLTV/88888888/224/3221226972/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="周口教育频道" group-title="河南地市",周口教育频道
+http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="周口新闻综合" group-title="河南地市",周口新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="驻马店新闻综合频道" group-title="河南地市",驻马店新闻综合频道
+http://222.85.69.6/PLTV/88888888/224/3221226973/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="驻马店科教频道" group-title="河南地市",驻马店科教频道
+http://222.85.69.6/PLTV/88888888/224/3221226956/index.m3u8?icpid=88888888&servicetype=1
+
+# ---- 付费频道 ----
+#EXTINF:-1 tvg-name="东方财经" group-title="付费频道",东方财经
+http://222.85.69.6/PLTV/88888888/224/3221227141/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="中国天气" group-title="付费频道",中国天气
+http://222.85.69.6/PLTV/88888888/224/3221227121/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="中学生" group-title="付费频道",中学生
+http://222.85.69.6/PLTV/88888888/224/3221227189/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="乐游频道" group-title="付费频道",乐游频道
+http://222.85.69.6/PLTV/88888888/224/3221227155/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="书画频道" group-title="付费频道",书画频道
+http://222.85.69.6/PLTV/88888888/224/3221227160/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="优优宝贝" group-title="付费频道",优优宝贝
+http://222.85.69.6/PLTV/88888888/224/3221227146/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="优漫卡通" group-title="付费频道",优漫卡通
+http://222.85.69.6/PLTV/88888888/224/3221227031/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="动漫秀场" group-title="付费频道",动漫秀场
+http://222.85.69.6/PLTV/88888888/224/3221227131/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="付费频道",卡酷少儿
+http://222.85.69.6/PLTV/88888888/224/3221226992/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="发现之旅" group-title="付费频道",发现之旅
+http://222.85.69.6/PLTV/88888888/224/3221227151/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="嘉佳卡通" group-title="付费频道",嘉佳卡通
+http://222.85.69.6/PLTV/88888888/224/3221226995/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="四海钓鱼" group-title="付费频道",四海钓鱼
+http://222.85.69.6/PLTV/88888888/224/3221227168/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="国学频道" group-title="付费频道",国学频道
+http://222.85.69.6/PLTV/88888888/224/3221227090/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="付费频道",快乐垂钓
+http://222.85.69.6/PLTV/88888888/224/3221227128/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="文物宝库" group-title="付费频道",文物宝库
+http://222.85.69.6/PLTV/88888888/224/3221226999/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="梨园频道" group-title="付费频道",梨园频道
+http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="武术世界" group-title="付费频道",武术世界
+http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="汽摩频道" group-title="付费频道",汽摩频道
+http://222.85.69.6/PLTV/88888888/224/3221227149/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="法治天地" group-title="付费频道",法治天地
+http://222.85.69.6/PLTV/88888888/224/3221227170/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="游戏风云" group-title="付费频道",游戏风云
+http://222.85.69.6/PLTV/88888888/224/3221227152/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="环球旅游" group-title="付费频道",环球旅游
+http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="生活时尚" group-title="付费频道",生活时尚
+http://222.85.69.6/PLTV/88888888/224/3221227148/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="纪实科教" group-title="付费频道",纪实科教
+http://222.85.69.6/PLTV/88888888/224/3221227250/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="老故事" group-title="付费频道",老故事
+http://222.85.69.6/PLTV/88888888/224/3221227173/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="财富天下" group-title="付费频道",财富天下
+http://222.85.69.6/PLTV/88888888/224/3221227195/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="都市剧场" group-title="付费频道",都市剧场
+http://222.85.69.6/PLTV/88888888/224/3221227127/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="金色学堂" group-title="付费频道",金色学堂
+http://222.85.69.6/PLTV/88888888/224/3221227145/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="付费频道",金鹰卡通
+http://222.85.69.6/PLTV/88888888/224/3221227012/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="付费频道",金鹰纪实
+http://222.85.69.6/PLTV/88888888/224/3221227154/index.m3u8?icpid=88888888&servicetype=1
+
+# ---- 4K/8K ----
+#EXTINF:-1 tvg-name="多彩文体4K" group-title="4K/8K",多彩文体4K
+http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1
