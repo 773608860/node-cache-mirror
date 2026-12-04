@@ -18,7 +18,7 @@ CCTV-15 音乐,http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8?icpid=
 CCTV-16 奥林匹克,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8
 CCTV-17 农业农村,http://222.85.69.6/PLTV/88888888/224/3221227072/index.m3u8?icpid=88888888&servicetype=1
 CGTN 英语,http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1
-CGTN 纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+CGTN 纪录,https://0472.org/hls/cgtnd.m3u8
 CETV1,http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
 CETV2,http://222.85.81.15:6060/PLTV1/190022/index.m3u8?icpid=dxrm1
 CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
