@@ -1,0 +1,126 @@
+{
+  "version": 2,
+  "note": "weight 越大越可靠。path 表示读本地文件（省专网清单用这种）。判据只有一条：用本机（河南电信）实测能不能播，不再按 ASN 猜运营商归属；外省电信机顶盒源只要在电信线上真能通就照收。URL 带 /PLTV/、tsfile/live、txiptv、icpid= 的自动归入「专网轨」，排在公网源前面。scope=local 的源只进 playlist-local.m3u，不进跨网用的 playlist-public.m3u（专网地址在别人网里是死链）。probe=false 表示跳过探测、按本网可用直接收录，仅用于确实无法从本机验证的源。",
+  "sources": [
+    {
+      "id": "henan-dx",
+      "name": "河南电信 IPTV 专网（本网）",
+      "path": "config/src1.m3u",
+      "format": "m3u",
+      "weight": 9,
+      "enabled": true,
+      "scope": "local",
+      "op": "电信",
+      "province": "河南",
+      "probe": true
+    },
+    {
+      "id": "henan-extra",
+      "name": "河南电信专网·清单外补充（本网）",
+      "path": "config/src2.m3u",
+      "format": "m3u",
+      "weight": 9,
+      "enabled": true,
+      "scope": "local",
+      "op": "电信",
+      "province": "河南",
+      "probe": true,
+      "note": "频道 id 由「邻域扫描」发现：同一台 222.85.69.6 上、原清单没收录的 id。台名已实播核对。"
+    },
+    {
+      "id": "henan-n1",
+      "name": "河南电信专网·主节点补充 id（本网）",
+      "path": "config/src3.m3u",
+      "format": "m3u",
+      "weight": 7,
+      "enabled": true,
+      "scope": "local",
+      "op": "电信",
+      "province": "河南",
+      "probe": true,
+      "note": "222.85.69.6 上原清单没收录的 id，已剔除与 henan-dianxin/henan-extra 重复的 URL。"
+    },
+    {
+      "id": "henan-n2",
+      "name": "河南电信专网·第二节点（本网）",
+      "path": "config/src4.m3u",
+      "format": "m3u",
+      "weight": 8,
+      "enabled": true,
+      "scope": "local",
+      "op": "电信",
+      "province": "河南",
+      "probe": true,
+      "note": "222.85.81.15:6060，PLTV1/PLTV2 数字频道号体系，与 222.85.69.6 是两套不同的分发节点。"
+    },
+    {
+      "id": "henan-yd",
+      "name": "河南移动 IPTV 专网（本网）",
+      "url": "https://itv.aptv.app/china-iptv/hnyd.m3u",
+      "format": "m3u",
+      "weight": 9,
+      "enabled": false,
+      "scope": "local",
+      "op": "移动",
+      "province": "河南",
+      "probe": false,
+      "note": "itv.aptv.app 整站已 404（2026-12 实测），换到新地址后再开启"
+    },
+    {
+      "id": "vbskycn",
+      "name": "vbskycn/iptv",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+      "format": "m3u",
+      "weight": 3,
+      "enabled": true
+    },
+    {
+      "id": "fanmingming",
+      "name": "fanmingming/live",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+      "format": "m3u",
+      "weight": 3,
+      "enabled": true
+    },
+    {
+      "id": "yuechan",
+      "name": "YueChan/Live",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "format": "m3u",
+      "weight": 2,
+      "enabled": true
+    },
+    {
+      "id": "guovin",
+      "name": "Guovin/iptv-api",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "format": "m3u",
+      "weight": 2,
+      "enabled": true
+    },
+    {
+      "id": "ssili126",
+      "name": "ssili126/tv",
+      "url": "https://raw.githubusercontent.com/ssili126/tv/main/zbchannel.txt",
+      "format": "txt",
+      "weight": 2,
+      "enabled": true
+    },
+    {
+      "id": "wwb521",
+      "name": "wwb521/live",
+      "url": "https://raw.githubusercontent.com/wwb521/live/refs/heads/main/tv.m3u",
+      "format": "m3u",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": "iptv-org",
+      "name": "iptv-org 中国区",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "format": "m3u",
+      "weight": 1,
+      "enabled": true
+    }
+  ]
+}
