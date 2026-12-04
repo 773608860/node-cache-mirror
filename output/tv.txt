@@ -18,7 +18,7 @@ CCTV-15 音乐,http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8?icpid=
 CCTV-16 奥林匹克,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8
 CCTV-17 农业农村,http://222.85.69.6/PLTV/88888888/224/3221227072/index.m3u8?icpid=88888888&servicetype=1
 CGTN 英语,http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1
-CGTN 纪录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
+CGTN 纪录,https://0472.org/hls/cgtnd.m3u8
 CETV1,http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
 CETV2,http://222.85.81.15:6060/PLTV1/190022/index.m3u8?icpid=dxrm1
 CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
@@ -55,8 +55,8 @@ CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
 宁夏卫视,http://222.85.69.6/PLTV/88888888/224/3221227019/index.m3u8?icpid=88888888&servicetype=1
 新疆卫视,http://222.85.69.6/PLTV/88888888/224/3221227009/index.m3u8?icpid=88888888&servicetype=1
 深圳卫视,http://222.85.69.6/PLTV/88888888/224/3221227029/index.m3u8?icpid=88888888&servicetype=1
-厦门卫视,http://198.204.228.26/live/xmws.m3u8
-三沙卫视,http://107.150.60.122/live/ssws.m3u8
+厦门卫视,http://192.151.150.154/live/xmws.m3u8
+三沙卫视,http://198.204.228.26/live/ssws.m3u8
 兵团卫视,http://222.85.81.15:6060/PLTV1/190036/index.m3u8?icpid=dxrm1
 河南本地,#genre#
 河南都市频道,http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servicetype=1
