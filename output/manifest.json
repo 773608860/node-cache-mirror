@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T22:36:58+08:00",
+  "generated_at": "2026-12-04T22:41:46+08:00",
   "channels_live": 206,
   "channels_local": 206,
-  "channels_public": 36,
+  "channels_public": 24,
   "epg": "https://epg.112114.xyz/pp.xml",
   "files": {
     "local": "output/a.m3u",
