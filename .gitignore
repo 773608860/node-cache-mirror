@@ -1,0 +1,9 @@
+# 本地缓存：算子库、EPG、上游副本，不入库（Actions 每次自行拉取）
+.cache/
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
