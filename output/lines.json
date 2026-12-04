@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-04 22:41",
+ "built_at": "2026-12-04 22:45",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -953,9 +953,9 @@
     },
     {
      "n": 2,
-     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+     "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub",
      "kind": "公网",
-     "ms": 887,
+     "ms": 184,
      "unprobed": false,
      "verified": false,
      "width": 0,
@@ -970,11 +970,11 @@
     },
     {
      "n": 3,
-     "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub",
+     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
      "kind": "公网",
-     "ms": 3179,
+     "ms": 887,
      "unprobed": false,
-     "verified": false,
+     "verified": true,
      "width": 0,
      "height": 0,
      "resolution": "",
@@ -1088,7 +1088,7 @@
      "n": 3,
      "url": "https://0472.org/hls/cgtn.m3u8",
      "kind": "公网",
-     "ms": 3989,
+     "ms": 817,
      "unprobed": false,
      "verified": true,
      "width": 0,
@@ -1097,7 +1097,7 @@
      "declared": false,
      "tier": "低码",
      "codec": "",
-     "bps": 2186364,
+     "bps": 2167414,
      "bps_text": "2.2 Mbps",
      "source": "vbskycn"
     }
@@ -1110,6 +1110,23 @@
    "lines": [
     {
      "n": 1,
+     "url": "https://0472.org/hls/cgtnd.m3u8",
+     "kind": "公网",
+     "ms": 794,
+     "unprobed": false,
+     "verified": true,
+     "width": 0,
+     "height": 0,
+     "resolution": "",
+     "declared": false,
+     "tier": "低码",
+     "codec": "",
+     "bps": 2107254,
+     "bps_text": "2.1 Mbps",
+     "source": "vbskycn"
+    },
+    {
+     "n": 2,
      "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
      "kind": "公网",
      "ms": 251,
@@ -3132,7 +3149,7 @@
      "n": 1,
      "url": "http://198.204.228.26/live/xmws.m3u8",
      "kind": "公网",
-     "ms": 922,
+     "ms": 127,
      "unprobed": false,
      "verified": false,
      "width": 0,
@@ -3154,11 +3171,28 @@
    "lines": [
     {
      "n": 1,
+     "url": "http://198.204.228.26/live/ssws.m3u8",
+     "kind": "公网",
+     "ms": 129,
+     "unprobed": false,
+     "verified": false,
+     "width": 0,
+     "height": 0,
+     "resolution": "",
+     "declared": false,
+     "tier": "未知",
+     "codec": "",
+     "bps": 0,
+     "bps_text": "-",
+     "source": "guovin"
+    },
+    {
+     "n": 2,
      "url": "http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub",
      "kind": "公网",
      "ms": 880,
      "unprobed": false,
-     "verified": false,
+     "verified": true,
      "width": 0,
      "height": 0,
      "resolution": "",
@@ -3255,7 +3289,7 @@
      "n": 3,
      "url": "http://1.94.31.214/php/hntv.php?id=hnds",
      "kind": "公网",
-     "ms": 497,
+     "ms": 2566,
      "unprobed": false,
      "verified": false,
      "width": 0,
@@ -4243,7 +4277,7 @@
      "n": 3,
      "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
      "kind": "公网",
-     "ms": 558,
+     "ms": 5198,
      "unprobed": false,
      "verified": true,
      "width": 0,
@@ -6618,23 +6652,6 @@
      "bps": 4359511,
      "bps_text": "4.4 Mbps",
      "source": "henan-n2"
-    },
-    {
-     "n": 3,
-     "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549",
-     "kind": "公网",
-     "ms": 50,
-     "unprobed": false,
-     "verified": true,
-     "width": 0,
-     "height": 0,
-     "resolution": "",
-     "declared": false,
-     "tier": "低码",
-     "codec": "",
-     "bps": 2215392,
-     "bps_text": "2.2 Mbps",
-     "source": "vbskycn"
     }
    ]
   },
@@ -7033,7 +7050,7 @@
      "n": 3,
      "url": "https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8",
      "kind": "公网",
-     "ms": 3131,
+     "ms": 5001,
      "unprobed": false,
      "verified": true,
      "width": 0,
@@ -7042,7 +7059,7 @@
      "declared": false,
      "tier": "低码",
      "codec": "",
-     "bps": 230687,
+     "bps": 230000,
      "bps_text": "0.2 Mbps",
      "source": "guovin"
     }
@@ -7351,7 +7368,7 @@
      "n": 1,
      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k",
      "kind": "公网",
-     "ms": 1442,
+     "ms": 193,
      "unprobed": false,
      "verified": false,
      "width": 0,
@@ -7498,7 +7515,7 @@
      "n": 3,
      "url": "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
      "kind": "官方CDN",
-     "ms": 146,
+     "ms": 1435,
      "unprobed": false,
      "verified": true,
      "width": 0,
@@ -7507,8 +7524,8 @@
      "declared": false,
      "tier": "高清",
      "codec": "",
-     "bps": 7320469,
-     "bps_text": "7.3 Mbps",
+     "bps": 7431264,
+     "bps_text": "7.4 Mbps",
      "source": "official"
     }
    ]
@@ -7556,17 +7573,17 @@
      "n": 3,
      "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
      "kind": "官方CDN",
-     "ms": 112,
+     "ms": 1579,
      "unprobed": false,
      "verified": true,
      "width": 0,
      "height": 0,
      "resolution": "",
      "declared": false,
-     "tier": "低码",
+     "tier": "高清",
      "codec": "",
-     "bps": 3310778,
-     "bps_text": "3.3 Mbps",
+     "bps": 4800926,
+     "bps_text": "4.8 Mbps",
      "source": "official"
     }
    ]
@@ -7579,25 +7596,8 @@
     {
      "n": 1,
      "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
-     "kind": "官方CDN",
-     "ms": 72,
-     "unprobed": false,
-     "verified": true,
-     "width": 0,
-     "height": 0,
-     "resolution": "",
-     "declared": false,
-     "tier": "低码",
-     "codec": "",
-     "bps": 566506,
-     "bps_text": "0.6 Mbps",
-     "source": "official"
-    },
-    {
-     "n": 2,
-     "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
      "kind": "公网",
-     "ms": 72,
+     "ms": 1473,
      "unprobed": false,
      "verified": true,
      "width": 0,
@@ -7611,10 +7611,10 @@
      "source": "vbskycn"
     },
     {
-     "n": 3,
+     "n": 2,
      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
      "kind": "公网",
-     "ms": 75,
+     "ms": 790,
      "unprobed": false,
      "verified": true,
      "width": 0,
@@ -7623,8 +7623,8 @@
      "declared": false,
      "tier": "低码",
      "codec": "",
-     "bps": 2202232,
-     "bps_text": "2.2 Mbps",
+     "bps": 2035664,
+     "bps_text": "2.0 Mbps",
      "source": "guovin"
     }
    ]
