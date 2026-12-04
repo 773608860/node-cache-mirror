@@ -1,0 +1,183 @@
+#EXTM3U
+# 河南电信专网·主节点 222.85.69.6 的补充 id（来自 github.com/xisohi/CHINA-IPTV 的河南省清单）
+# 只收 henan-dianxin.m3u / henan-extra.m3u 里没有的 URL，避免同一路流重复占线路。
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
+http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视",CCTV2
+http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8
+#EXTINF:-1 tvg-name="CCTV3" group-title="央视",CCTV3
+http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视",CCTV4
+http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8
+#EXTINF:-1 tvg-name="CCTV5" group-title="央视",CCTV5
+http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8
+#EXTINF:-1 tvg-name="CCTV5+" group-title="央视",CCTV5+
+http://222.85.69.6/PLTV/88888888/224/3221227220/index.m3u8
+#EXTINF:-1 tvg-name="CCTV6" group-title="央视",CCTV6
+http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8
+#EXTINF:-1 tvg-name="CCTV7" group-title="央视",CCTV7
+http://222.85.69.6/PLTV/88888888/224/3221227084/index.m3u8
+#EXTINF:-1 tvg-name="CCTV8" group-title="央视",CCTV8
+http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8
+#EXTINF:-1 tvg-name="CCTV9" group-title="央视",CCTV9
+http://222.85.69.6/PLTV/88888888/224/3221227078/index.m3u8
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视",CCTV10
+http://222.85.69.6/PLTV/88888888/224/3221227043/index.m3u8
+#EXTINF:-1 tvg-name="CCTV11" group-title="央视",CCTV11
+http://222.85.69.6/PLTV/88888888/224/3221227040/index.m3u8
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视",CCTV12
+http://222.85.69.6/PLTV/88888888/224/3221227044/index.m3u8
+#EXTINF:-1 tvg-name="CCTV13" group-title="央视",CCTV13
+http://222.85.69.6/PLTV/88888888/224/3221227041/index.m3u8
+#EXTINF:-1 tvg-name="CCTV14" group-title="央视",CCTV14
+http://222.85.69.6/PLTV/88888888/224/3221227038/index.m3u8
+#EXTINF:-1 tvg-name="CCTV15" group-title="央视",CCTV15
+http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8
+#EXTINF:-1 tvg-name="CCTV16" group-title="央视",CCTV16
+http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8
+#EXTINF:-1 tvg-name="CCTV17" group-title="央视",CCTV17
+http://222.85.69.6/PLTV/88888888/224/3221227072/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://222.85.69.6/PLTV/88888888/224/3221227017/index.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://222.85.69.6/TVOD/88888888/224/3221227017/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视",北京卫视
+http://222.85.69.6/PLTV/88888888/224/3221227036/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
+http://222.85.69.6/PLTV/88888888/224/3221227025/index.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视",重庆卫视
+http://222.85.69.6/TVOD/88888888/224/3221227025/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://222.85.69.6/PLTV/88888888/224/3221227020/index.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视",东方卫视
+http://222.85.69.6/TVOD/88888888/224/3221227020/index.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://222.85.69.6/PLTV/88888888/224/3221227013/index.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://222.85.69.6/TVOD/88888888/224/3221227013/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://222.85.69.6/PLTV/88888888/224/3221227033/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视",广东卫视
+http://222.85.69.6/TVOD/88888888/224/3221227033/index.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="卫视",广西卫视
+http://222.85.69.6/PLTV/88888888/224/3221227045/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://222.85.69.6/PLTV/88888888/224/3221227001/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://222.85.69.6/TVOD/88888888/224/3221227001/index.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+http://222.85.69.6/PLTV/88888888/224/3221227016/index.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="卫视",海南卫视
+http://222.85.69.6/TVOD/88888888/224/3221227016/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://222.85.69.6/PLTV/88888888/224/3221227027/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视",河北卫视
+http://222.85.69.6/TVOD/88888888/224/3221227027/index.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="卫视",河南卫视
+http://222.85.69.6/TVOD/88888888/224/3221226984/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://222.85.69.6/PLTV/88888888/224/3221227039/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://222.85.69.6/PLTV/88888888/224/3221227057/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
+http://222.85.69.6/PLTV/88888888/224/3221227021/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
+http://222.85.69.6/TVOD/88888888/224/3221227021/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://222.85.69.6/PLTV/88888888/224/3221227022/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://222.85.69.6/TVOD/88888888/224/3221227022/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://222.85.69.6/PLTV/88888888/224/3221227007/index.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://222.85.69.6/TVOD/88888888/224/3221227007/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://222.85.69.6/PLTV/88888888/224/3221227024/index.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视",江西卫视
+http://222.85.69.6/TVOD/88888888/224/3221227024/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://222.85.69.6/PLTV/88888888/224/3221227014/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://222.85.69.6/TVOD/88888888/224/3221227014/index.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://222.85.69.6/PLTV/88888888/224/3221227048/index.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://222.85.69.6/PLTV/88888888/224/3221227019/index.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://222.85.69.6/TVOD/88888888/224/3221227019/index.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://222.85.69.6/PLTV/88888888/224/3221227010/index.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="卫视",青海卫视
+http://222.85.69.6/TVOD/88888888/224/3221227010/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://222.85.69.6/PLTV/88888888/224/3221227004/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视",山东卫视
+http://222.85.69.6/TVOD/88888888/224/3221227004/index.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="卫视",山西卫视
+http://222.85.69.6/PLTV/88888888/224/3221227042/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://222.85.69.6/PLTV/88888888/224/3221227011/index.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://222.85.69.6/TVOD/88888888/224/3221227011/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://222.85.69.6/PLTV/88888888/224/3221227029/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://222.85.69.6/TVOD/88888888/224/3221227029/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://222.85.69.6/PLTV/88888888/224/3221227026/index.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="卫视",四川卫视
+http://222.85.69.6/TVOD/88888888/224/3221227026/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视",天津卫视
+http://222.85.69.6/PLTV/88888888/224/3221227054/index.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://222.85.69.6/PLTV/88888888/224/3221227006/index.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://222.85.69.6/TVOD/88888888/224/3221227006/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://222.85.69.6/PLTV/88888888/224/3221227009/index.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://222.85.69.6/TVOD/88888888/224/3221227009/index.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="卫视",云南卫视
+http://222.85.69.6/PLTV/88888888/224/3221227051/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://222.85.69.6/PLTV/88888888/224/3221227008/index.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://222.85.69.6/TVOD/88888888/224/3221227008/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="河南本地",东南卫视
+http://222.85.69.6/PLTV/88888888/224/3221227023/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="河南本地",东南卫视
+http://222.85.69.6/TVOD/88888888/224/3221227023/index.m3u8
+#EXTINF:-1 tvg-name="河南民生" group-title="河南本地",河南民生
+http://222.85.69.6/PLTV/88888888/224/3221226994/index.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" group-title="河南本地",兵团卫视
+http://222.85.69.6/PLTV/88888888/224/3221227324/371217436.smil/index.m3u8?fmt=ts2hls&servicetype=1
+#EXTINF:-1 tvg-name="CETV1" group-title="央视",CETV1
+http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8
+#EXTINF:-1 tvg-name="CETV2" group-title="央视",CETV2
+http://222.85.69.6/PLTV/88888888/224/3221227321/371217407.smil/index.m3u8?fmt=ts2hls&servicetype=1
+#EXTINF:-1 tvg-name="CETV4" group-title="央视",CETV4
+http://222.85.69.6/PLTV/88888888/224/3221227263/371217483.smil/index.m3u8?fmt=ts2hls&servicetype=1
+#EXTINF:-1 tvg-name="遂平综合" group-title="河南本地",遂平综合
+http://222.85.69.6/PLTV/88888888/224/3221227247/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-name="新蔡一套" group-title="河南本地",新蔡一套
+http://222.85.69.6/PLTV/88888888/224/3221227133/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-name="长葛综合" group-title="河南本地",长葛综合
+http://222.85.69.6/PLTV/88888888/224/3221227336/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-name="CCTV4K" group-title="河南本地",CCTV4K
+http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8
+#EXTINF:-1 tvg-name="河南戏曲" group-title="河南本地",河南戏曲
+http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8
+#EXTINF:-1 tvg-name="收藏天下" group-title="河南本地",收藏天下
+http://222.85.69.6/PLTV/88888888/224/3221226999/index.m3u8
+#EXTINF:-1 tvg-name="中华功夫" group-title="河南本地",中华功夫
+http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8
+#EXTINF:-1 tvg-name="周口公共" group-title="河南本地",周口公共
+http://222.85.69.6/PLTV/88888888/224/3221226972/index.m3u8
+#EXTINF:-1 tvg-name="周口教育" group-title="河南本地",周口教育
+http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8
+#EXTINF:-1 tvg-name="周口新闻综合" group-title="河南本地",周口新闻综合
+http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8
+#EXTINF:-1 tvg-name="NEWTV超级电视剧" group-title="河南本地",NEWTV超级电视剧
+http://222.85.69.6/PLTV/88888888/224/3221226971/index.m3u8
