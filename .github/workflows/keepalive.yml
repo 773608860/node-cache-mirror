@@ -1,0 +1,43 @@
+name: Keepalive
+
+# 解决「公开仓库 60 天无活动 → 定时任务被 GitHub 自动停用」这个坑。
+# 两件事：
+#   1. 定期做一次空提交，保证仓库始终有活动；
+#   2. 顺手尝试重新启用 build 工作流（如果它被平台禁用过）。
+on:
+  schedule:
+    - cron: "0 3 1 * *"   # 每月 1 日 11:00（北京时间）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Empty commit
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore(keepalive): $(TZ=Asia/Shanghai date +%F)"
+          git push
+
+      - name: Try to re-enable Build Playlists workflow
+        # 已被平台因不活动而禁用时，这里能把它重新打开；本来就启用时接口会报错，忽略即可
+        continue-on-error: true
+        run: |
+          curl -sS -o /dev/null -w "enable workflow -> HTTP %{http_code}\n" \
+            -X PUT \
+            -H "Authorization: Bearer ${{ github.token }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/build.yml/enable"
