@@ -396,7 +396,16 @@ def scan_pending(root: str, log=print, force: bool = False) -> int:
 
 
 def scan_if_pending(root: str, log=print) -> int:
-    """给 run.py 用的静默入口：没待扫就什么都不做。"""
+    """给 run.py 用的静默入口：先自己查一遍上游，再看待办。
+
+    必须本地自己查：本机不是 git 仓库（推仓库走 API），云端 runner 写进
+    watchdog.json 的记录不会同步回来，只读本地状态就永远发现不了新主机。
+    一次检查只是一个 HTTP 请求，几秒的事。
+    """
+    try:
+        check(root, log=log)
+    except Exception as exc:
+        log(f"[守望] 上游检查失败，沿用上次状态：{exc}")
     try:
         return scan_pending(root, log=log)
     except Exception as exc:            # 守望失败绝不能拖垮正常构建
