@@ -12,6 +12,7 @@ import os
 import sys
 
 import pipeline
+import watch
 
 
 def load_json(path: str) -> dict:
@@ -33,12 +34,25 @@ def main() -> int:
     parser.add_argument("--no-verify", action="store_true", help="跳过「拉真分片」的第三级校验（只验 m3u8 是否 200）")
     parser.add_argument("--carry-local", action="store_true",
                         help="沿用上次已验证的省专网线路（CI 用：境外 runner 探不到省网，重探会把主轨误杀成空）")
+    parser.add_argument("--no-watch", action="store_true",
+                        help="不检查上游新主机（默认会检查，只有真有新主机时才扫描）")
     args = parser.parse_args()
 
     root = args.root
     config_dir = os.path.join(root, "config")
+
+    def log(msg: str) -> None:
+        print(msg, flush=True)
+
     sources = load_json(os.path.join(config_dir, "sources.json"))["sources"]
+
+    # 守望：上游若冒出第三台主机，本机构建时顺带扫掉；云端探不到省网会自动跳过。
+    # 没待扫任务时这一步零成本，不联网。
+    if not args.no_watch:
+        watch.scan_if_pending(root, log=log)
+
     channels = load_json(os.path.join(config_dir, "channels.json"))["channels"]
+    channels = watch.merge_pending_channels(root, channels)
 
     enabled = [s for s in sources if s.get("enabled", True)]
     if not enabled:
@@ -52,9 +66,6 @@ def main() -> int:
     official = pipeline.load_official(root)
     if args.no_official:
         official = []
-
-    def log(msg: str) -> None:
-        print(msg, flush=True)
 
     result = pipeline.build(
         root=root,
