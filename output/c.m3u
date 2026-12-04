@@ -37,8 +37,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
 http://222.85.81.15:6060/PLTV1/360/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN.png" group-title="央视",CGTN 英语
 http://222.85.81.15:6060/PLTV1/340/index.m3u8?icpid=dxrm1&servicetype=1
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTNDOC" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN纪录.png" group-title="央视",CGTN 纪录
-https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="" group-title="央视",CETV1
 http://222.85.81.15:6060/PLTV1/400/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="" group-title="央视",CETV2
@@ -130,9 +128,9 @@ http://222.85.81.15:6060/PLTV1/740/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="河南移动电视" tvg-name="河南移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南移动电视.png" group-title="河南本地",河南移动电视
 http://222.85.81.15:6060/PLTV2/10055/index.m3u8?icpid=dxrm2&servicetype=1
 #EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/大美河南.png" group-title="河南本地",大美河南
-http://222.85.81.15:6060/PLTV1/700/index.m3u8?icpid=dxrm1
+http://222.85.81.15:6060/PLTV1/680/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="郑州新闻" tvg-name="郑州新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州新闻综合.png" group-title="河南本地",郑州新闻综合
-http://222.85.81.15:6060/PLTV1/1800/index.m3u8?icpid=dxrm1
+http://222.85.81.15:6060/PLTV1/1840/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="郑州商都" tvg-name="郑州商都频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州商都频道.png" group-title="河南本地",郑州商都频道
 http://222.85.81.15:6060/PLTV1/1700/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="郑州文体" tvg-name="郑州文体旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州文体旅游.png" group-title="河南本地",郑州文体旅游
@@ -152,7 +150,7 @@ http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8
 #EXTINF:-1 tvg-id="周口新闻综合" tvg-name="周口新闻综合" tvg-logo="" group-title="河南地市",周口新闻综合
 http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8
 #EXTINF:-1 tvg-id="安阳新闻综合" tvg-name="安阳新闻综合" tvg-logo="" group-title="河南地市",安阳新闻综合
-http://222.85.81.15:6060/PLTV1/990160/index.m3u8?icpid=dxrm1
+http://222.85.81.15:6060/PLTV1/190053/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="付费频道",东方财经
 http://222.85.81.15:6060/PLTV1/90013/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="" group-title="付费频道",中国天气
@@ -216,7 +214,7 @@ http://222.85.81.15:6060/PLTV1/990146/index.m3u8?icpid=dxrm2&servicetype=1
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视4K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/东方卫视4K.png" group-title="4K/8K",东方卫视 4K
 http://222.85.81.15:6060/PLTV1/990144/index.m3u8?icpid=dxrm2&servicetype=1
 #EXTINF:-1 tvg-id="苏州4K" tvg-name="苏州4K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/苏州4K.png" group-title="4K/8K",苏州 4K
-https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/湖南卫视4K.png" group-title="4K/8K",湖南卫视 4K
 http://222.85.81.15:6060/PLTV1/990148/index.m3u8?icpid=dxrm2&servicetype=1
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/江苏卫视4K.png" group-title="4K/8K",江苏卫视 4K
