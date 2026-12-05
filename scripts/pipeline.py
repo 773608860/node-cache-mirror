@@ -790,6 +790,11 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         # e 原本是跨网轨。公网整条去掉后它没有独立内容，仍输出同一份专网列表，
         # 只为不让已经订阅这个地址的设备变成 404。
         "public": render_m3u(channels, kept_local_track, epg_ids, logo_base, 1),
+        # f：每台写两行同名条目。自研 App 的 M3uParser 按「分组+台名」合并，
+        # 所以在它那里是「1 个频道 + 线路 1/2」，列表只出现一次。
+        # 注意这跟 a/c 是两种客户端的两种吃法：APTV 按订阅源合并，同一个文件里
+        # 的重名不会并，它必须拆成两份（a 主 + c 备），吃 f 反而会看到两个同名台。
+        "multi": render_m3u(channels, kept_local_track, epg_ids, logo_base, 2),
     }
     # 单线源：第 N 条线路单独一份，三份一起订阅才有多线路可选
     for n in (1, 2, 3):
@@ -797,7 +802,8 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         files[f"local-l{n}"] = render_m3u(channels, slice_n, epg_ids, logo_base, 1)
     # 产物文件名用短名，不在公开仓库里暴露用途关键词。
     # local=a 主轨（每台 1 条最优）；b/c/d = 第 1/2/3 条线路各一份；e = 跨网轨
-    NAME_MAP = {"local": "a", "local-l1": "b", "local-l2": "c", "local-l3": "d", "public": "e"}
+    NAME_MAP = {"local": "a", "local-l1": "b", "local-l2": "c", "local-l3": "d",
+                "public": "e", "multi": "f"}
     for key, text in files.items():
         fname = NAME_MAP.get(key, key) + ".m3u"
         with open(os.path.join(output_dir, fname), "w", encoding="utf-8", newline="\n") as fh:
