@@ -46,7 +46,7 @@ jobs:
         # --strict：产物校验不通过就以非 0 退出
         # --carry-local：runner 在境外，探不到省网，重探会把主轨全部误杀成空，
         #                改成沿用上次已验证的线路
-        run: python scripts/run.py --strict --carry-local --workers 40 --probe-cap 24 --out-cap 2
+        run: python scripts/run.py --strict --carry-local --workers 16 --probe-cap 24 --out-cap 2
 
       - name: Show report
         if: always()
