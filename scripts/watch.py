@@ -278,7 +278,7 @@ def verify_playable(items: list[tuple[int, str]], workers: int = 10) -> list[tup
     return sorted(out)
 
 
-
+def scan_host(tpl: dict, log=print, workers: int = 10) -> list[tuple[int, str]]:
     """先扫窄区，命中率够才扩到全段——避免对陌生主机盲扫几千个。"""
     def run(nums: list[int]) -> list[tuple[int, str]]:
         hits = []
