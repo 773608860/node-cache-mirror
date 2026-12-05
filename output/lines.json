@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-05 16:52",
+ "built_at": "2026-12-05 16:51",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -8,23 +8,6 @@
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2",
-     "kind": "省专网",
-     "ms": 549,
-     "unprobed": false,
-     "verified": true,
-     "width": 720,
-     "height": 576,
-     "resolution": "720x576",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 9070400,
-     "bps_text": "9.1 Mbps",
-     "source": "henan-n2"
-    },
-    {
-     "n": 2,
      "url": "http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
      "ms": 493,
@@ -4915,6 +4898,30 @@
      "width": 1920,
      "height": 1080,
      "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 9070400,
+     "bps_text": "9.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "XXTV",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2",
+     "kind": "省专网",
+     "ms": 549,
+     "unprobed": false,
+     "verified": true,
+     "width": 720,
+     "height": 576,
+     "resolution": "720x576",
      "declared": true,
      "tier": "高清",
      "codec": "",
