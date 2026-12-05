@@ -26,7 +26,7 @@ def main() -> int:
     parser.add_argument("--workers", type=int, default=40, help="探测并发数")
     parser.add_argument("--timeout", type=float, default=3.5, help="单个地址超时（秒）")
     parser.add_argument("--probe-cap", type=int, default=24, help="每频道最多探测多少条候选")
-    parser.add_argument("--out-cap", type=int, default=5, help="每频道最终保留多少条线路")
+    parser.add_argument("--out-cap", type=int, default=2, help="每频道最终保留多少条线路（1 主 + 1 备）")
     parser.add_argument("--no-probe", action="store_true", help="跳过网络探测（仅调试产物格式）")
     parser.add_argument("--no-refresh", action="store_true", help="ASN/EPG 只用本地缓存，不联网刷新")
     parser.add_argument("--strict", action="store_true", help="产物校验失败时退出码非 0（CI 用）")
