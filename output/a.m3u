@@ -109,56 +109,42 @@ http://222.85.69.6/PLTV/88888888/224/3221227009/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227029/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/兵团卫视.png" group-title="卫视",兵团卫视
 http://222.85.81.15:6060/PLTV1/190036/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-id="河南都市" tvg-name="河南都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南都市频道.png" group-title="河南本地",河南都市频道
+#EXTINF:-1 tvg-id="河南都市" tvg-name="河南都市" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南都市频道.png" group-title="河南地市",河南都市频道
 http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南民生" tvg-name="河南民生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南民生频道.png" group-title="河南本地",河南民生频道
+#EXTINF:-1 tvg-id="河南民生" tvg-name="河南民生" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南民生频道.png" group-title="河南地市",河南民生频道
 http://222.85.69.6/PLTV/88888888/224/3221226994/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南法治" tvg-name="河南法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南法治频道.png" group-title="河南本地",河南法治频道
+#EXTINF:-1 tvg-id="河南法治" tvg-name="河南法治" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南法治频道.png" group-title="河南地市",河南法治频道
 http://222.85.69.6/PLTV/88888888/224/3221226991/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南新闻频道.png" group-title="河南本地",河南新闻频道
+#EXTINF:-1 tvg-id="河南新闻" tvg-name="河南新闻" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南新闻频道.png" group-title="河南地市",河南新闻频道
 http://222.85.69.6/PLTV/88888888/224/3221226997/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南公共频道.png" group-title="河南本地",河南公共频道
+#EXTINF:-1 tvg-id="河南公共" tvg-name="河南公共" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南公共频道.png" group-title="河南地市",河南公共频道
 http://222.85.69.6/PLTV/88888888/224/3221226989/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南乡村" tvg-name="河南乡村" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南乡村频道.png" group-title="河南本地",河南乡村频道
+#EXTINF:-1 tvg-id="河南乡村" tvg-name="河南乡村" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南乡村频道.png" group-title="河南地市",河南乡村频道
 http://222.85.69.6/PLTV/88888888/224/3221226986/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南电视剧频道.png" group-title="河南本地",河南电视剧频道
+#EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南电视剧频道.png" group-title="河南地市",河南电视剧频道
 http://222.85.69.6/PLTV/88888888/224/3221226971/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南欢腾购物" tvg-name="河南欢腾购物" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南欢腾购物.png" group-title="河南本地",河南欢腾购物
+#EXTINF:-1 tvg-id="河南欢腾购物" tvg-name="河南欢腾购物" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南欢腾购物.png" group-title="河南地市",河南欢腾购物
 http://222.85.69.6/PLTV/88888888/224/3221226983/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南移动电视" tvg-name="河南移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南移动电视.png" group-title="河南本地",河南移动电视
+#EXTINF:-1 tvg-id="河南移动电视" tvg-name="河南移动电视" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/河南移动电视.png" group-title="河南地市",河南移动电视
 http://222.85.69.6/PLTV/88888888/224/3221227216/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="大象健康河南" tvg-name="大象健康河南" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/大象健康河南.png" group-title="河南本地",大象健康河南
+#EXTINF:-1 tvg-id="大象健康河南" tvg-name="大象健康河南" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/大象健康河南.png" group-title="河南地市",大象健康河南
 http://222.85.69.6/PLTV/88888888/224/3221227255/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/大美河南.png" group-title="河南本地",大美河南
+#EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/大美河南.png" group-title="河南地市",大美河南
 http://222.85.69.6/PLTV/88888888/224/3221227000/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="郑州新闻" tvg-name="郑州新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州新闻综合.png" group-title="河南本地",郑州新闻综合
+#EXTINF:-1 tvg-id="郑州新闻" tvg-name="郑州新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州新闻综合.png" group-title="河南地市",郑州新闻综合
 http://222.85.69.6/PLTV/88888888/224/3221227035/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="郑州商都" tvg-name="郑州商都频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州商都频道.png" group-title="河南本地",郑州商都频道
+#EXTINF:-1 tvg-id="郑州商都" tvg-name="郑州商都频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州商都频道.png" group-title="河南地市",郑州商都频道
 http://222.85.69.6/PLTV/88888888/224/3221227028/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="郑州文体" tvg-name="郑州文体旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州文体旅游.png" group-title="河南本地",郑州文体旅游
+#EXTINF:-1 tvg-id="郑州文体" tvg-name="郑州文体旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州文体旅游.png" group-title="河南地市",郑州文体旅游
 http://222.85.69.6/PLTV/88888888/224/3221227032/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="郑州豫剧频道" tvg-name="郑州豫剧频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州豫剧频道.png" group-title="河南本地",郑州豫剧频道
+#EXTINF:-1 tvg-id="郑州豫剧频道" tvg-name="郑州豫剧频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州豫剧频道.png" group-title="河南地市",郑州豫剧频道
 http://222.85.69.6/PLTV/88888888/224/3221227066/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="郑州妇女" tvg-name="郑州妇女儿童" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州妇女儿童.png" group-title="河南本地",郑州妇女儿童
+#EXTINF:-1 tvg-id="郑州妇女" tvg-name="郑州妇女儿童" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州妇女儿童.png" group-title="河南地市",郑州妇女儿童
 http://222.85.69.6/PLTV/88888888/224/3221227063/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="郑州都市生活" tvg-name="郑州都市生活" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州都市生活.png" group-title="河南本地",郑州都市生活
+#EXTINF:-1 tvg-id="郑州都市生活" tvg-name="郑州都市生活" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州都市生活.png" group-title="河南地市",郑州都市生活
 http://222.85.69.6/PLTV/88888888/224/3221227060/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="河南戏曲" tvg-name="河南戏曲" tvg-logo="" group-title="河南本地",河南戏曲频道
+#EXTINF:-1 tvg-id="河南戏曲" tvg-name="河南戏曲" tvg-logo="" group-title="河南地市",河南戏曲频道
 http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8
-#EXTINF:-1 tvg-id="郑州文化旅游" tvg-name="郑州文化旅游" tvg-logo="" group-title="河南本地",郑州文化旅游
-http://222.85.81.15:6060/PLTV1/1820/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-id="郑州科教频道" tvg-name="郑州科教频道" tvg-logo="" group-title="河南本地",郑州科教频道
-http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-id="郑州文旅频道" tvg-name="郑州文旅频道" tvg-logo="" group-title="河南本地",郑州文旅频道
-http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-id="郑州城市频道" tvg-name="郑州城市频道" tvg-logo="" group-title="河南本地",郑州城市频道
-http://222.85.81.15:6060/PLTV1/1920/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-id="郑州文旅" tvg-name="郑州文旅" tvg-logo="" group-title="河南本地",郑州文旅
-http://222.85.81.15:6060/PLTV1/1980/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-id="健康河南融媒" tvg-name="健康河南融媒" tvg-logo="" group-title="河南本地",健康河南融媒
-http://222.85.81.15:6060/PLTV2/190012/index.m3u8?icpid=dxrm2
-#EXTINF:-1 tvg-id="安全环保" tvg-name="安全环保" tvg-logo="" group-title="河南本地",安全环保
-http://222.85.81.15:6060/PLTV2/190014/index.m3u8?icpid=dxrm2
 #EXTINF:-1 tvg-id="新闻综合1" tvg-name="新闻综合1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/新闻综合1.png" group-title="河南地市",新闻综合1
 http://222.85.69.6/PLTV/88888888/224/3221227221/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="SPTV-1" tvg-name="SPTV-1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/SPTV-1.png" group-title="河南地市",SPTV-1
@@ -259,6 +245,80 @@ http://222.85.69.6/PLTV/88888888/224/3221227247/index.m3u8?servicetype=1
 http://222.85.69.6/PLTV/88888888/224/3221227133/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="长葛" tvg-name="长葛" tvg-logo="" group-title="河南地市",长葛电视台
 http://222.85.69.6/PLTV/88888888/224/3221227336/index.m3u8?servicetype=1
+#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="河南地市",东方财经
+http://222.85.69.6/PLTV/88888888/224/3221227141/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="" group-title="河南地市",中国天气
+http://222.85.69.6/PLTV/88888888/224/3221227121/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" tvg-logo="" group-title="河南地市",中学生
+http://222.85.69.6/PLTV/88888888/224/3221227189/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="乐游" tvg-name="乐游频道" tvg-logo="" group-title="河南地市",乐游频道
+http://222.85.69.6/PLTV/88888888/224/3221227155/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="书画频道" tvg-name="书画频道" tvg-logo="" group-title="河南地市",书画频道
+http://222.85.69.6/PLTV/88888888/224/3221227160/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="" group-title="河南地市",优优宝贝
+http://222.85.69.6/PLTV/88888888/224/3221227146/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="" group-title="河南地市",优漫卡通
+http://222.85.69.6/PLTV/88888888/224/3221227031/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="" group-title="河南地市",动漫秀场
+http://222.85.69.6/PLTV/88888888/224/3221227131/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="" group-title="河南地市",卡酷少儿
+http://222.85.69.6/PLTV/88888888/224/3221226992/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="" group-title="河南地市",发现之旅
+http://222.85.69.6/PLTV/88888888/224/3221227151/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="" group-title="河南地市",嘉佳卡通
+http://222.85.69.6/PLTV/88888888/224/3221226995/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="" group-title="河南地市",四海钓鱼
+http://222.85.69.6/PLTV/88888888/224/3221227168/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="" group-title="河南地市",国学频道
+http://222.85.69.6/PLTV/88888888/224/3221227090/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="" group-title="河南地市",快乐垂钓
+http://222.85.69.6/PLTV/88888888/224/3221227128/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="" group-title="河南地市",文物宝库
+http://222.85.69.6/PLTV/88888888/224/3221226999/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="梨园" tvg-name="梨园频道" tvg-logo="" group-title="河南地市",梨园频道
+http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="" group-title="河南地市",武术世界
+http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="汽摩频道" tvg-name="汽摩频道" tvg-logo="" group-title="河南地市",汽摩频道
+http://222.85.69.6/PLTV/88888888/224/3221227149/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="" group-title="河南地市",法治天地
+http://222.85.69.6/PLTV/88888888/224/3221227170/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="" group-title="河南地市",游戏风云
+http://222.85.69.6/PLTV/88888888/224/3221227152/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="" group-title="河南地市",环球旅游
+http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="" group-title="河南地市",生活时尚
+http://222.85.69.6/PLTV/88888888/224/3221227148/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="纪实科教" tvg-name="纪实科教" tvg-logo="" group-title="河南地市",纪实科教
+http://222.85.69.6/PLTV/88888888/224/3221227250/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-logo="" group-title="河南地市",老故事
+http://222.85.69.6/PLTV/88888888/224/3221227173/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="" group-title="河南地市",财富天下
+http://222.85.69.6/PLTV/88888888/224/3221227195/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="" group-title="河南地市",都市剧场
+http://222.85.69.6/PLTV/88888888/224/3221227127/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="" group-title="河南地市",金色学堂
+http://222.85.69.6/PLTV/88888888/224/3221227145/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="" group-title="河南地市",金鹰卡通
+http://222.85.69.6/PLTV/88888888/224/3221227012/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="" group-title="河南地市",金鹰纪实
+http://222.85.69.6/PLTV/88888888/224/3221227154/index.m3u8?icpid=88888888&servicetype=1
+#EXTINF:-1 tvg-id="收藏天下" tvg-name="收藏天下" tvg-logo="" group-title="河南地市",收藏天下
+http://222.85.69.6/PLTV/88888888/224/3221226999/index.m3u8
+#EXTINF:-1 tvg-id="中华功夫" tvg-name="中华功夫" tvg-logo="" group-title="河南地市",中华功夫
+http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8
+#EXTINF:-1 tvg-id="newtv超级电视剧" tvg-name="NEWTV超级电视剧" tvg-logo="" group-title="河南地市",NEWTV超级电视剧
+http://222.85.69.6/PLTV/88888888/224/3221226971/index.m3u8
+#EXTINF:-1 tvg-id="郑州文化旅游" tvg-name="郑州文化旅游" tvg-logo="" group-title="河南地市",郑州文化旅游
+http://222.85.81.15:6060/PLTV1/1820/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-id="郑州科教频道" tvg-name="郑州科教频道" tvg-logo="" group-title="河南地市",郑州科教频道
+http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-id="郑州文旅频道" tvg-name="郑州文旅频道" tvg-logo="" group-title="河南地市",郑州文旅频道
+http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-id="郑州城市频道" tvg-name="郑州城市频道" tvg-logo="" group-title="河南地市",郑州城市频道
+http://222.85.81.15:6060/PLTV1/1920/index.m3u8?icpid=dxrm1
+#EXTINF:-1 tvg-id="郑州文旅" tvg-name="郑州文旅" tvg-logo="" group-title="河南地市",郑州文旅
+http://222.85.81.15:6060/PLTV1/1980/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="汤阴电视台" tvg-name="汤阴电视台" tvg-logo="" group-title="河南地市",汤阴电视台
 http://222.85.81.15:6060/PLTV1/190056/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="林州电视台" tvg-name="林州电视台" tvg-logo="" group-title="河南地市",林州电视台
@@ -305,70 +365,10 @@ http://222.85.81.15:6060/PLTV2/190046/index.m3u8?icpid=dxrm2
 http://222.85.81.15:6060/PLTV2/190047/index.m3u8?icpid=dxrm2
 #EXTINF:-1 tvg-id="XXTV" tvg-name="XXTV" tvg-logo="" group-title="河南地市",XXTV
 http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
-#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="付费频道",东方财经
-http://222.85.69.6/PLTV/88888888/224/3221227141/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="" group-title="付费频道",中国天气
-http://222.85.69.6/PLTV/88888888/224/3221227121/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" tvg-logo="" group-title="付费频道",中学生
-http://222.85.69.6/PLTV/88888888/224/3221227189/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="乐游" tvg-name="乐游频道" tvg-logo="" group-title="付费频道",乐游频道
-http://222.85.69.6/PLTV/88888888/224/3221227155/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="书画频道" tvg-name="书画频道" tvg-logo="" group-title="付费频道",书画频道
-http://222.85.69.6/PLTV/88888888/224/3221227160/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="优优宝贝" tvg-name="优优宝贝" tvg-logo="" group-title="付费频道",优优宝贝
-http://222.85.69.6/PLTV/88888888/224/3221227146/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="" group-title="付费频道",优漫卡通
-http://222.85.69.6/PLTV/88888888/224/3221227031/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="" group-title="付费频道",动漫秀场
-http://222.85.69.6/PLTV/88888888/224/3221227131/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="" group-title="付费频道",卡酷少儿
-http://222.85.69.6/PLTV/88888888/224/3221226992/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="发现之旅" tvg-name="发现之旅" tvg-logo="" group-title="付费频道",发现之旅
-http://222.85.69.6/PLTV/88888888/224/3221227151/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="" group-title="付费频道",嘉佳卡通
-http://222.85.69.6/PLTV/88888888/224/3221226995/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="" group-title="付费频道",四海钓鱼
-http://222.85.69.6/PLTV/88888888/224/3221227168/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="" group-title="付费频道",国学频道
-http://222.85.69.6/PLTV/88888888/224/3221227090/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="" group-title="付费频道",快乐垂钓
-http://222.85.69.6/PLTV/88888888/224/3221227128/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="" group-title="付费频道",文物宝库
-http://222.85.69.6/PLTV/88888888/224/3221226999/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="梨园" tvg-name="梨园频道" tvg-logo="" group-title="付费频道",梨园频道
-http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="武术世界" tvg-name="武术世界" tvg-logo="" group-title="付费频道",武术世界
-http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="汽摩频道" tvg-name="汽摩频道" tvg-logo="" group-title="付费频道",汽摩频道
-http://222.85.69.6/PLTV/88888888/224/3221227149/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="" group-title="付费频道",法治天地
-http://222.85.69.6/PLTV/88888888/224/3221227170/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="" group-title="付费频道",游戏风云
-http://222.85.69.6/PLTV/88888888/224/3221227152/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="" group-title="付费频道",环球旅游
-http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="" group-title="付费频道",生活时尚
-http://222.85.69.6/PLTV/88888888/224/3221227148/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="纪实科教" tvg-name="纪实科教" tvg-logo="" group-title="付费频道",纪实科教
-http://222.85.69.6/PLTV/88888888/224/3221227250/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-logo="" group-title="付费频道",老故事
-http://222.85.69.6/PLTV/88888888/224/3221227173/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="财富天下" tvg-name="财富天下" tvg-logo="" group-title="付费频道",财富天下
-http://222.85.69.6/PLTV/88888888/224/3221227195/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="" group-title="付费频道",都市剧场
-http://222.85.69.6/PLTV/88888888/224/3221227127/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="" group-title="付费频道",金色学堂
-http://222.85.69.6/PLTV/88888888/224/3221227145/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="" group-title="付费频道",金鹰卡通
-http://222.85.69.6/PLTV/88888888/224/3221227012/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-logo="" group-title="付费频道",金鹰纪实
-http://222.85.69.6/PLTV/88888888/224/3221227154/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="收藏天下" tvg-name="收藏天下" tvg-logo="" group-title="付费频道",收藏天下
-http://222.85.69.6/PLTV/88888888/224/3221226999/index.m3u8
-#EXTINF:-1 tvg-id="中华功夫" tvg-name="中华功夫" tvg-logo="" group-title="付费频道",中华功夫
-http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8
-#EXTINF:-1 tvg-id="newtv超级电视剧" tvg-name="NEWTV超级电视剧" tvg-logo="" group-title="付费频道",NEWTV超级电视剧
-http://222.85.69.6/PLTV/88888888/224/3221226971/index.m3u8
+#EXTINF:-1 tvg-id="健康河南融媒" tvg-name="健康河南融媒" tvg-logo="" group-title="河南地市",健康河南融媒
+http://222.85.81.15:6060/PLTV2/190012/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-id="安全环保" tvg-name="安全环保" tvg-logo="" group-title="河南地市",安全环保
+http://222.85.81.15:6060/PLTV2/190014/index.m3u8?icpid=dxrm2
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4K.png" group-title="4K/8K",CCTV-4K 超高清
 http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="CCTV16-4K" tvg-name="CCTV16-4K" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="4K/8K",CCTV-16 奥林匹克4K
