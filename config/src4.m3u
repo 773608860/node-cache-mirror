@@ -272,7 +272,7 @@ http://222.85.81.15:6060/PLTV1/190058/index.m3u8?icpid=dxrm1
 http://222.85.81.15:6060/PLTV1/990158/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-name="安阳新闻综合" group-title="省专网",安阳新闻综合
 http://222.85.81.15:6060/PLTV1/990160/index.m3u8?icpid=dxrm1
-#EXTINF:-1 tvg-name="CCTV1" group-title="省专网",CCTV-1 综合
+#EXTINF:-1 tvg-name="XXTV" group-title="省专网",XXTV
 http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
 
 # ===== 六位段全量扫描补录（按实播台名归位） =====
