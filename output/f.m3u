@@ -1,7 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="央视",CCTV-1 综合
-http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV1.png" group-title="央视",CCTV-1 综合
 http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV2.png" group-title="央视",CCTV-2 财经
 http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1
@@ -453,6 +451,8 @@ http://222.85.81.15:6060/PLTV2/190013/index.m3u8?icpid=dxrm2
 http://222.85.81.15:6060/PLTV2/190046/index.m3u8?icpid=dxrm2
 #EXTINF:-1 tvg-id="长垣综合频道" tvg-name="长垣综合频道" tvg-logo="" group-title="河南地市",长垣综合频道
 http://222.85.81.15:6060/PLTV2/190047/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-id="XXTV" tvg-name="XXTV" tvg-logo="" group-title="河南地市",XXTV
+http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="付费频道",东方财经
 http://222.85.69.6/PLTV/88888888/224/3221227141/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="付费频道",东方财经
