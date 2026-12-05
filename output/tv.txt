@@ -1,10 +1,10 @@
 央视,#genre#
 CCTV-1 综合,http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
 CCTV-2 财经,http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1
-CCTV-3 综艺,http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8?icpid=88888888&servicetype=1
+CCTV-3 综艺,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-4 中文国际,http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8?icpid=88888888&servicetype=1
 CCTV-5 体育,http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8?icpid=88888888&servicetype=1
-CCTV-5+ 体育赛事,http://222.85.69.6/PLTV/88888888/224/3221227111/index.m3u8?icpid=88888888&servicetype=1
+CCTV-5+ 体育赛事,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-6 电影,http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8?icpid=88888888&servicetype=1
 CCTV-7 国防军事,http://222.85.69.6/PLTV/88888888/224/3221227084/index.m3u8?icpid=88888888&servicetype=1
 CCTV-8 电视剧,http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -18,13 +18,12 @@ CCTV-15 音乐,http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8?icpid=
 CCTV-16 奥林匹克,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8
 CCTV-17 农业农村,http://222.85.69.6/PLTV/88888888/224/3221227072/index.m3u8?icpid=88888888&servicetype=1
 CGTN 英语,http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1
-CGTN 纪录,https://0472.org/hls/cgtnd.m3u8
 CETV1,http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
 CETV2,http://222.85.81.15:6060/PLTV1/190022/index.m3u8?icpid=dxrm1
 CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
 卫视,#genre#
 北京卫视,http://222.85.69.6/PLTV/88888888/224/3221227036/index.m3u8?icpid=88888888&servicetype=1
-天津卫视,http://222.85.69.6/PLTV/88888888/224/3221227054/index.m3u8?icpid=88888888&servicetype=1
+天津卫视,http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://222.85.69.6/PLTV/88888888/224/3221227027/index.m3u8?icpid=88888888&servicetype=1
 山西卫视,http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 内蒙古卫视,http://222.85.69.6/PLTV/88888888/224/3221227048/index.m3u8?icpid=88888888&servicetype=1
@@ -41,7 +40,7 @@ CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
 河南卫视,http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8?icpid=88888888&servicetype=1
 湖北卫视,http://222.85.69.6/PLTV/88888888/224/3221227057/index.m3u8?icpid=88888888&servicetype=1
 湖南卫视,http://222.85.69.6/PLTV/88888888/224/3221227021/index.m3u8?icpid=88888888&servicetype=1
-广东卫视,http://222.85.69.6/PLTV/88888888/224/3221227033/index.m3u8?icpid=88888888&servicetype=1
+广东卫视,http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 广西卫视,http://222.85.69.6/PLTV/88888888/224/3221227045/index.m3u8?icpid=88888888&servicetype=1
 海南卫视,http://222.85.69.6/PLTV/88888888/224/3221227016/index.m3u8?icpid=88888888&servicetype=1
 重庆卫视,http://222.85.69.6/PLTV/88888888/224/3221227025/index.m3u8?icpid=88888888&servicetype=1
@@ -55,8 +54,6 @@ CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
 宁夏卫视,http://222.85.69.6/PLTV/88888888/224/3221227019/index.m3u8?icpid=88888888&servicetype=1
 新疆卫视,http://222.85.69.6/PLTV/88888888/224/3221227009/index.m3u8?icpid=88888888&servicetype=1
 深圳卫视,http://222.85.69.6/PLTV/88888888/224/3221227029/index.m3u8?icpid=88888888&servicetype=1
-厦门卫视,http://198.204.228.26/live/xmws.m3u8
-三沙卫视,http://198.204.228.26/live/ssws.m3u8
 兵团卫视,http://222.85.81.15:6060/PLTV1/190036/index.m3u8?icpid=dxrm1
 河南本地,#genre#
 河南都市频道,http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servicetype=1
@@ -137,7 +134,7 @@ SPTV-1,http://222.85.69.6/PLTV/88888888/224/3221227247/index.m3u8?icpid=88888888
 长葛电视台,http://222.85.69.6/PLTV/88888888/224/3221227336/index.m3u8?servicetype=1
 汤阴电视台,http://222.85.81.15:6060/PLTV1/190056/index.m3u8?icpid=dxrm1
 林州电视台,http://222.85.81.15:6060/PLTV1/190058/index.m3u8?icpid=dxrm1
-安阳新闻综合,http://222.85.81.15:6060/PLTV1/990158/index.m3u8?icpid=dxrm1
+安阳新闻综合,http://222.85.81.15:6060/PLTV1/190053/index.m3u8?icpid=dxrm1
 平顶山教育台,http://222.85.81.15:6060/PLTV1/190015/index.m3u8?icpid=dxrm1
 获嘉电视台,http://222.85.81.15:6060/PLTV1/190017/index.m3u8?icpid=dxrm1
 综合频道,http://222.85.81.15:6060/PLTV1/190018/index.m3u8?icpid=dxrm1
@@ -193,13 +190,11 @@ NEWTV超级电视剧,http://222.85.69.6/PLTV/88888888/224/3221226971/index.m3u8
 4K/8K,#genre#
 CCTV-4K 超高清,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icpid=88888888&servicetype=1
 CCTV-16 奥林匹克4K,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
-CCTV-8K 超高清,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 北京卫视 4K,http://222.85.81.15:6060/PLTV1/190057/index.m3u8?icpid=dxrm2&servicetype=1
 广东卫视 4K,http://222.85.81.15:6060/PLTV1/190142/index.m3u8?icpid=dxrm2&servicetype=1
 深圳卫视 4K,http://222.85.81.15:6060/PLTV1/190141/index.m3u8?icpid=dxrm2&servicetype=1
 浙江卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?icpid=88888888&servicetype=1
 东方卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?icpid=88888888&servicetype=1
-苏州 4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 湖南卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?icpid=88888888&servicetype=1
 江苏卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?icpid=88888888&servicetype=1
 山东卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?icpid=88888888&servicetype=1
