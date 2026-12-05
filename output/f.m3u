@@ -437,9 +437,9 @@ http://222.85.69.6/PLTV/88888888/224/3221226995/index.m3u8?icpid=88888888&servic
 http://222.85.69.6/PLTV/88888888/224/3221227168/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" tvg-logo="" group-title="河南地市",四海钓鱼
 http://222.85.81.15:6060/PLTV2/90017/index.m3u8?icpid=dxrm2&servicetype=1
-#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="" group-title="河南地市",国学频道
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="" group-title="河南地市",国学频道
 http://222.85.69.6/PLTV/88888888/224/3221227090/index.m3u8?icpid=88888888&servicetype=1
-#EXTINF:-1 tvg-id="国学" tvg-name="国学频道" tvg-logo="" group-title="河南地市",国学频道
+#EXTINF:-1 tvg-id="国学频道" tvg-name="国学频道" tvg-logo="" group-title="河南地市",国学频道
 http://222.85.81.15:6060/PLTV2/3720/index.m3u8?icpid=dxrm2&servicetype=1
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="" group-title="河南地市",快乐垂钓
 http://222.85.69.6/PLTV/88888888/224/3221227128/index.m3u8?icpid=88888888&servicetype=1
