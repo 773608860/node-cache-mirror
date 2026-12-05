@@ -10,7 +10,7 @@ http://222.85.81.15:6060/PLTV1/100/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5.png" group-title="央视",CCTV-5 体育
 http://222.85.81.15:6060/PLTV1/120/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="CCTV5+-体育赛事" tvg-name="CCTV5P" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV5+.png" group-title="央视",CCTV-5+ 体育赛事
-http://222.85.69.6/PLTV/88888888/224/3221227111/index.m3u8?icpid=88888888&servicetype=1
+http://222.85.69.6/PLTV/88888888/224/3221227220/index.m3u8?icpid=88888888&servicetype=1
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV6.png" group-title="央视",CCTV-6 电影
 http://222.85.81.15:6060/PLTV1/140/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV7.png" group-title="央视",CCTV-7 国防军事
@@ -128,7 +128,7 @@ http://222.85.81.15:6060/PLTV2/10055/index.m3u8?icpid=dxrm2&servicetype=1
 #EXTINF:-1 tvg-id="大美河南" tvg-name="大美河南" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/大美河南.png" group-title="河南本地",大美河南
 http://222.85.81.15:6060/PLTV1/700/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="郑州新闻" tvg-name="郑州新闻综合" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州新闻综合.png" group-title="河南本地",郑州新闻综合
-http://222.85.81.15:6060/PLTV1/1800/index.m3u8?icpid=dxrm1
+http://222.85.81.15:6060/PLTV1/1840/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="郑州商都" tvg-name="郑州商都频道" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州商都频道.png" group-title="河南本地",郑州商都频道
 http://222.85.81.15:6060/PLTV1/1700/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="郑州文体" tvg-name="郑州文体旅游" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/郑州文体旅游.png" group-title="河南本地",郑州文体旅游
@@ -148,7 +148,7 @@ http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8
 #EXTINF:-1 tvg-id="周口新闻综合" tvg-name="周口新闻综合" tvg-logo="" group-title="河南地市",周口新闻综合
 http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8
 #EXTINF:-1 tvg-id="安阳新闻综合" tvg-name="安阳新闻综合" tvg-logo="" group-title="河南地市",安阳新闻综合
-http://222.85.81.15:6060/PLTV1/990160/index.m3u8?icpid=dxrm1
+http://222.85.81.15:6060/PLTV1/990158/index.m3u8?icpid=dxrm1
 #EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="" group-title="付费频道",东方财经
 http://222.85.81.15:6060/PLTV1/90013/index.m3u8?icpid=dxrm1&servicetype=1
 #EXTINF:-1 tvg-id="中国天气" tvg-name="中国天气" tvg-logo="" group-title="付费频道",中国天气
