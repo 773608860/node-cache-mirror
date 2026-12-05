@@ -647,6 +647,17 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
             official_added += 1
             official_channels.add(channel)
         log(f"[官方CDN] 注入 {official_added} 条，覆盖 {len(official_channels)} 个频道")
+
+    # 只要省专网：公网与官方 CDN 一律不进列表。
+    # 依据是实测——206 个台里非专网只有 16 条，其中 5 台还只能靠公网撑着，而省网 372 条已足够铺满。
+    # 留着公网的唯一效果是让默认播放落到跨省链路上（那几个外省 IP 就是靠「未声明分辨率按最高档算」
+    # 抢到第 1 位的），延迟和稳定性都吃亏，所以整条轨去掉。
+    before_n = sum(len(v) for v in per_channel.values())
+    per_channel = {k: [r for r in v if r.get("kind") == "local"] for k, v in per_channel.items()}
+    per_channel = {k: v for k, v in per_channel.items() if v}
+    dropped_n = before_n - sum(len(v) for v in per_channel.values())
+    log(f"[过滤] 仅保留省专网，剔除公网/官方CDN {dropped_n} 条")
+
     # 云端构建时专网线路已由 carried 接续，这些候选再拿去探只会白白占探测额度并制造假阴性
     if carry_local:
         before = sum(len(v) for v in per_channel.values())
@@ -691,7 +702,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
 
     public_pool: dict[str, list[dict]] = {}
     if do_verify:
-        kept, public_pool = verify_lines(kept, log, workers=verify_workers, per_channel=3)
+        kept, public_pool = verify_lines(kept, log, workers=verify_workers, per_channel=2)
     else:
         public_pool = {name: [r for r in recs if r.get("kind") != "local"][:3]
                        for name, recs in kept.items()}
@@ -704,20 +715,19 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
             seen = {r["url"] for r in recs}
             kept[name] = recs + [r for r in have if r["url"] not in seen]
 
-    # 补足 3 条：本轮可用线路不够时，用上次还没被判死的公网线路续上。
-    # 为什么需要：境外 runner 的公网探测比本机差（同一批公网源，本机能验通 92 条、runner 只 27 条），
-    # 不补的话手机端线路会从 3 条缩到 2 条甚至 1 条，用户就没得手选了。
+    # 补到 2 条：本轮可用线路不够时，用上次还没被判死的专网线路续上。
+    # 只补专网——公网轨已经整条不要了，补回来等于白改。
     topped = 0
     if carry_local and prev_all:
         for name, recs in kept.items():
-            if len(recs) >= 3:
+            if len(recs) >= 2:
                 continue
             seen = {r["url"] for r in recs}
             for old in prev_all.get(name, []):
-                if len(recs) >= 3:
+                if len(recs) >= 2:
                     break
                 u = old["url"]
-                if u in seen or old.get("kind") == "local":
+                if u in seen or old.get("kind") != "local":
                     continue
                 res = results.get(u)
                 if res is not None and not res.get("ok"):
@@ -727,7 +737,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
                 topped += 1
             kept[name] = recs
         if topped:
-            log(f"[补足] 用上次未判死的线路续上 {topped} 条，保证每台 3 条可切")
+            log(f"[补足] 用上次未判死的专网线路续上 {topped} 条，保证每台最多 2 条可切")
 
     meta = {
         "built_at": datetime.now(CST).strftime("%Y-%m-%d %H:%M"),
@@ -754,9 +764,10 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
     #   playlist-local.m3u    每台只留 1 条最优 → 频道列表干净
     #   playlist-local-l1/l2/l3.m3u 每份只放第 N 条 → 三份都加成源，APTV 里并成 1 个频道、线路 3 条。
     # 本地轨：专网 → 官方 CDN → 公网，给「河南电信本网」用
+    # 每台最多 2 条：1 条最优做主线路，1 条备用，够切就行，多余的没意义
     kept_local_track = {}
     for ch in channels:
-        recs = kept.get(ch["name"], [])[:3]
+        recs = kept.get(ch["name"], [])[:2]
         if recs:
             kept_local_track[ch["name"]] = recs
     # 公网轨：专网地址对别人是死链，一律剔除，只留官方 CDN + 公网。
@@ -776,7 +787,9 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
 
     files = {
         "local": render_m3u(channels, kept_local_track, epg_ids, logo_base, 1),
-        "public": render_m3u(channels, kept_public_track, epg_ids, logo_base, 1),
+        # e 原本是跨网轨。公网整条去掉后它没有独立内容，仍输出同一份专网列表，
+        # 只为不让已经订阅这个地址的设备变成 404。
+        "public": render_m3u(channels, kept_local_track, epg_ids, logo_base, 1),
     }
     # 单线源：第 N 条线路单独一份，三份一起订阅才有多线路可选
     for n in (1, 2, 3):
@@ -802,7 +815,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         fh.write(render_txt(channels, kept_local_track, 1))
 
     # 选源台：分辨率/码率来自「验分片」那一步顺带拿到的东西，不再单独调 ffprobe
-    lines_data = speedpage.build_lines(channels, kept_local_track, per_channel=3)
+    lines_data = speedpage.build_lines(channels, kept_local_track, per_channel=2)
     with open(os.path.join(output_dir, "lines.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump({"built_at": meta["built_at"], **lines_data}, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(output_dir, "speedtest.html"), "w", encoding="utf-8", newline="\n") as fh:
