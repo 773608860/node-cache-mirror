@@ -1,5 +1,5 @@
 央视,#genre#
-CCTV-1 综合,http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
+CCTV-1 综合,http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8?icpid=88888888&servicetype=1
 CCTV-2 财经,http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1
 CCTV-3 综艺,http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-4 中文国际,http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8?icpid=88888888&servicetype=1
@@ -154,6 +154,7 @@ TV-1,http://222.85.81.15:6060/PLTV2/190007/index.m3u8?icpid=dxrm2
 综合,http://222.85.81.15:6060/PLTV2/190013/index.m3u8?icpid=dxrm2
 HXRH新闻综合,http://222.85.81.15:6060/PLTV2/190046/index.m3u8?icpid=dxrm2
 长垣综合频道,http://222.85.81.15:6060/PLTV2/190047/index.m3u8?icpid=dxrm2
+XXTV,http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
 付费频道,#genre#
 东方财经,http://222.85.69.6/PLTV/88888888/224/3221227141/index.m3u8?icpid=88888888&servicetype=1
 中国天气,http://222.85.69.6/PLTV/88888888/224/3221227121/index.m3u8?icpid=88888888&servicetype=1
