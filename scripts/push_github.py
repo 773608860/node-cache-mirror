@@ -25,14 +25,18 @@ API = "https://api.github.com"
 SKIP_DIRS = {".cache", ".git", "__pycache__", "node_modules"}
 SKIP_FILES = {".DS_Store", "Thumbs.db"}
 # 不上传的文件：说明文档、本地选源页副本，以及带地域/节点名的中间产物。
-SKIP_PATHS = {"README.md", "docs/index.html"}
+SKIP_PATHS = {"README.md", "docs/index.html", "docs/项目梳理.md"}
 SKIP_PREFIXES = ("output/henan-", "output/n2-new", "output/telecom-")
 SKIP_NAMES = {"output/id-scan.json", "output/unidentified.m3u", "output/report.md",
               # 扫号阶段的中间产物：只在本地看，不进公开仓库
               "output/clean.m3u", "output/clean-list.md", "output/hd-all.m3u",
               "output/hd-inventory.md", "output/channel-hd-count.md",
               "output/channel-groups.md", "output/to-remove.md",
-              "output/unidentified-33.m3u", "output/unidentified-33.md"}
+              "output/unidentified-33.m3u", "output/unidentified-33.md",
+              # 过期文档与已废弃的官方 CDN 校验结果
+              "output/线路分布.md", "output/official-verify.json",
+              # 配置备份只在本地留档
+              "config/channels.json.bak", "config/channels.json.bak2"}
 
 
 def collect(root: str) -> list[str]:
