@@ -325,7 +325,8 @@ def sort_key(rec: dict):
 
     码率也按 0.5 Mbps 分桶，否则 4.7 和 4.6 的测量误差就能把主线路从
     69.6 挤到 81.15 上，而 81.15 是不支持回看的那台——CCTV-1 就踩过这个坑。
-    同桶内先选能回看的节点。
+    再往上一档，同一个画质档位内先选能回看的节点：都是 1080p 时，
+    69.6 的 7 天回看比多出的一两 Mbps 码率对实际使用更有价值。
     """
     ms = rec.get("ms", 99999)
     bucket = 0 if ms is None else min(int(ms // 150), 9)
@@ -334,8 +335,8 @@ def sort_key(rec: dict):
     catch = 0 if CATCHUP_HOST in (rec.get("url") or "") else 1
     return (KIND_RANK.get(rec.get("kind"), 9),
             res_rank(rec),
-            -bps_bucket,
             catch,
+            -bps_bucket,
             bucket,
             -rec.get("weight", 0),
             -rec.get("quality", 0),
@@ -858,7 +859,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
     # 每台最多 2 条：1 条最优做主线路，1 条备用，够切就行，多余的没意义
     kept_local_track = {}
     for ch in channels:
-        recs = kept.get(ch["name"], [])[:2]
+        recs = kept.get(ch["name"], [])[:4]
         if recs:
             kept_local_track[ch["name"]] = recs
     # 公网轨：专网地址对别人是死链，一律剔除，只留官方 CDN + 公网。
@@ -885,16 +886,16 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         # 所以在它那里是「1 个频道 + 线路 1/2」，列表只出现一次。
         # 注意这跟 a/c 是两种客户端的两种吃法：APTV 按订阅源合并，同一个文件里
         # 的重名不会并，它必须拆成两份（a 主 + c 备），吃 f 反而会看到两个同名台。
-        "multi": render_m3u(channels, kept_local_track, logo_base, 2, style="app"),
+        "multi": render_m3u(channels, kept_local_track, logo_base, 4, style="app"),
     }
     # 单线源：第 N 条线路单独一份，三份一起订阅才有多线路可选
-    for n in (1, 2, 3):
+    for n in (1, 2, 3, 4):
         slice_n = {name: [recs[n - 1]] for name, recs in kept_local_track.items() if len(recs) >= n}
         files[f"local-l{n}"] = render_m3u(channels, slice_n, logo_base, 1)
     # 产物文件名用短名，不在公开仓库里暴露用途关键词。
-    # local=a 主轨（每台 1 条最优）；b/c/d = 第 1/2/3 条线路各一份；e = 跨网轨
+    # local=a 主轨（每台 1 条最优）；b/c/d/g = 第 1/2/3/4 条线路各一份；e = 跨网轨
     NAME_MAP = {"local": "a", "local-l1": "b", "local-l2": "c", "local-l3": "d",
-                "public": "e", "multi": "f"}
+                "local-l4": "g", "public": "e", "multi": "f"}
     for key, text in files.items():
         fname = NAME_MAP.get(key, key) + ".m3u"
         with open(os.path.join(output_dir, fname), "w", encoding="utf-8", newline="\n") as fh:
@@ -912,7 +913,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         fh.write(render_txt(channels, kept_local_track, 1))
 
     # 选源台：分辨率/码率来自「验分片」那一步顺带拿到的东西，不再单独调 ffprobe
-    lines_data = speedpage.build_lines(channels, kept_local_track, per_channel=2)
+    lines_data = speedpage.build_lines(channels, kept_local_track, per_channel=4)
     with open(os.path.join(output_dir, "lines.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump({"built_at": meta["built_at"], **lines_data}, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(output_dir, "speedtest.html"), "w", encoding="utf-8", newline="\n") as fh:
@@ -931,6 +932,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
             "local": "output/a.m3u",
             "local_l2": "output/c.m3u",
             "local_l3": "output/d.m3u",
+            "local_l4": "output/g.m3u",
             "public": "output/e.m3u",
             "txt": "output/tv.txt",
             "lines": "output/lines.json",
