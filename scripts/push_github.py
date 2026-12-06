@@ -36,7 +36,9 @@ SKIP_NAMES = {"output/id-scan.json", "output/unidentified.m3u", "output/report.m
               # 过期文档与已废弃的官方 CDN 校验结果
               "output/线路分布.md", "output/official-verify.json",
               # 配置备份只在本地留档
-              "config/channels.json.bak", "config/channels.json.bak2"}
+              "config/channels.json.bak", "config/channels.json.bak2",
+              # 移动池：本机测不了，池文件与产物都不上传，只在本地留档
+              "config/pool-cmcc.json", "output/cmcc.m3u"}
 
 
 def collect(root: str) -> list[str]:
