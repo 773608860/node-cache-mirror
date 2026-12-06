@@ -48,6 +48,12 @@ jobs:
         #                改成沿用上次已验证的线路
         run: python scripts/run.py --strict --carry-local --workers 16 --probe-cap 24 --out-cap 2
 
+      - name: Build EPG
+        # 自建节目单：从公开 XMLTV 里裁出本清单用得到的频道，输出 output/epg.xml。
+        # 跟着构建一起刷新，保证 m3u 头里的 x-tvg-url 指向的文件永远存在。
+        continue-on-error: true
+        run: python scripts/epg_build.py
+
       - name: Build pools
         # 多运营商池：移动/联通清单在 runner 上一条都探不到（各自网内隔离），
         # 所以这里只做格式整理和分发，不做验证。电信池由上面的 run.py 产出。
