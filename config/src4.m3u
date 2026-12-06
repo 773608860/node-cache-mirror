@@ -338,3 +338,39 @@ http://222.85.81.15:6060/PLTV2/190014/index.m3u8?icpid=dxrm2
 http://222.85.81.15:6060/PLTV2/190046/index.m3u8?icpid=dxrm2
 #EXTINF:-1 tvg-name="长垣综合频道" group-title="省专网",长垣综合频道
 http://222.85.81.15:6060/PLTV2/190047/index.m3u8?icpid=dxrm2
+
+# 2020~2760 号段（PLTV2 二段），台名由用户 2026-12-06 实播逐一核对（原记录在 config/p2-names.json）
+#EXTINF:-1 tvg-name="CCTV-1 综合" group-title="河南地市",CCTV-1 综合
+http://222.85.81.15:6060/PLTV2/2600/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="公共" group-title="河南地市",公共
+http://222.85.81.15:6060/PLTV2/2040/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="公共频道" group-title="河南地市",公共频道
+http://222.85.81.15:6060/PLTV2/2340/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="农业科教" group-title="河南地市",农业科教
+http://222.85.81.15:6060/PLTV2/2160/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="教育频道" group-title="河南地市",教育频道
+http://222.85.81.15:6060/PLTV2/2360/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="文旅科教" group-title="河南地市",文旅科教
+http://222.85.81.15:6060/PLTV2/2300/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="文旅频道" group-title="河南地市",文旅频道
+http://222.85.81.15:6060/PLTV2/2520/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="新闻综合频道" group-title="河南地市",新闻综合频道
+http://222.85.81.15:6060/PLTV2/2380/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="济源-1" group-title="河南地市",济源-1
+http://222.85.81.15:6060/PLTV2/2580/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="濮阳公共" group-title="河南地市",濮阳公共
+http://222.85.81.15:6060/PLTV2/2120/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="濮阳新闻综合" group-title="河南地市",濮阳新闻综合
+http://222.85.81.15:6060/PLTV2/2140/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="焦作文旅" group-title="河南地市",焦作文旅
+http://222.85.81.15:6060/PLTV2/2080/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="焦作综合" group-title="河南地市",焦作综合
+http://222.85.81.15:6060/PLTV2/2060/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="科教" group-title="河南地市",科教
+http://222.85.81.15:6060/PLTV2/2480/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="科教频道" group-title="河南地市",科教频道
+http://222.85.81.15:6060/PLTV2/2400/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="综合" group-title="河南地市",综合
+http://222.85.81.15:6060/PLTV2/2760/index.m3u8?icpid=dxrm2
+#EXTINF:-1 tvg-name="综合" group-title="河南地市",综合
+http://222.85.81.15:6060/PLTV2/2180/index.m3u8?icpid=dxrm2
