@@ -16,13 +16,10 @@ import json
 import os
 import re
 import sys
-import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
-
-import net
 
 CST = timezone(timedelta(hours=8))
 UA = {"User-Agent": "okhttp/3.12.0"}
