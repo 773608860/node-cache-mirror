@@ -305,7 +305,7 @@ def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict
                logo_base: str, per_channel: int) -> str:
     out = [f'#EXTM3U x-tvg-url="{epg.EPG_URL}"']
     # 末尾那组是守望扫出来的未知台，播一下报台名后归位到正式分组
-    for group in ("央视", "卫视", "河南地市", "4K/8K", "新增待认领"):
+    for group in ("央视", "4K/8K", "卫视", "河南地市", "新增待认领"):
         for ch in channels:
             if ch["group"] != group:
                 continue
@@ -326,7 +326,7 @@ def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict
 def render_txt(channels: list[dict], lines: dict[str, list[dict]], per_channel: int) -> str:
     out = []
     # 末尾那组是守望扫出来的未知台，播一下报台名后归位到正式分组
-    for group in ("央视", "卫视", "河南地市", "4K/8K", "新增待认领"):
+    for group in ("央视", "4K/8K", "卫视", "河南地市", "新增待认领"):
         block = []
         for ch in channels:
             if ch["group"] != group:
