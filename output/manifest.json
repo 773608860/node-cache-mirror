@@ -1,48 +1,16 @@
 {
-  "updated": "2026-12-06 14:46",
-  "pools": [
-    {
-      "carrier": "ct",
-      "name": "河南电信",
-      "file": "a.m3u",
-      "channels": 202,
-      "streams": 202,
-      "verified": true,
-      "supported": true,
-      "note": "省专网 HTTP HLS，本机实测验证，含 7 天时移回看"
-    },
-    {
-      "carrier": "cmcc",
-      "name": "河南移动",
-      "file": "cmcc.m3u",
-      "channels": 102,
-      "streams": 144,
-      "verified": false,
-      "supported": true,
-      "note": "移动 CDN HTTP HLS，跨网不可达，服务端无法验证，靠客户端首测筛",
-      "groups": [
-        "央视",
-        "4K/8K",
-        "卫视",
-        "本地与增值"
-      ],
-      "bytes": 33985
-    },
-    {
-      "carrier": "cu",
-      "name": "河南联通",
-      "file": null,
-      "channels": 145,
-      "streams": 147,
-      "verified": false,
-      "supported": false,
-      "note": "仅 RTSP（10.254.199.130 内网），无 HTTP 入口，当前 App 不支持",
-      "groups": [
-        "央视",
-        "4K/8K",
-        "卫视",
-        "本地与增值"
-      ]
-    }
-  ]
+  "generated_at": "2026-12-06T14:49:31+08:00",
+  "channels_live": 202,
+  "channels_local": 202,
+  "channels_public": 0,
+  "epg": "https://epg.112114.xyz/pp.xml",
+  "files": {
+    "local": "output/a.m3u",
+    "local_l2": "output/c.m3u",
+    "local_l3": "output/d.m3u",
+    "public": "output/e.m3u",
+    "txt": "output/tv.txt",
+    "lines": "output/lines.json",
+    "speedtest": "output/speedtest.html"
+  }
 }
