@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-06T21:15:22+08:00",
-  "channels_live": 111,
-  "channels_local": 111,
+  "generated_at": "2026-12-06T21:13:25+08:00",
+  "channels_live": 135,
+  "channels_local": 135,
   "channels_public": 0,
   "epg": "https://cdn.jsdelivr.net/gh/773608860/node-cache-mirror@main/output/epg.xml",
   "files": {
     "local": "output/a.m3u",
     "local_l2": "output/c.m3u",
     "local_l3": "output/d.m3u",
+    "local_l4": "output/g.m3u",
     "public": "output/e.m3u",
     "txt": "output/tv.txt",
     "lines": "output/lines.json",
