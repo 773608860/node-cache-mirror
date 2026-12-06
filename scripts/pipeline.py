@@ -22,13 +22,17 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 
 import asn
-import epg
 import measure
 import speedpage
 from naming import Matcher, normalize
 from net import fetch, fetch_text
 
 CST = timezone(timedelta(hours=8))
+
+# 自建节目单的公网地址（scripts/epg_build.py 产出 output/epg.xml）。
+# jsDelivr 在国内比 raw.githubusercontent.com 稳，路径格式 gh/{user}/{repo}@{branch}/{path}。
+EPG_PUBLIC = "https://cdn.jsdelivr.net/gh/773608860/node-cache-mirror@main/output/epg.xml"
+
 ATTR = re.compile(r'([A-Za-z0-9\-_]+)="([^"]*)"')
 
 # 内网组播转单播（udpxy/igmp）地址：本进程没有 IGMP 能力，直接排除。
@@ -322,12 +326,11 @@ def catchup_attrs(url: str) -> str:
     return f' catchup="default" catchup-days="7" catchup-source="{src}"'
 
 
-def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict[str, str],
+def render_m3u(channels: list[dict], lines: dict[str, list[dict]],
                logo_base: str, per_channel: int) -> str:
-    # 不写 x-tvg-url：历史指向的 epg.112114.xyz 已停服，播放器每次加载都会先去拉它、
-    # 超时才放弃。客户端侧（LiveTV）自带 fanmingming 合并源做兜底，APTV 用自带的，
-    # 这一行留着只会拖慢列表加载。
-    out = ["#EXTM3U"]
+    # x-tvg-url 指向我们自建的裁剪版节目单（scripts/epg_build.py 产出）。
+    # 历史那个 epg.112114.xyz 已停服，拉它只会白等超时。
+    out = [f'#EXTM3U x-tvg-url="{EPG_PUBLIC}"']
     # 末尾那组是守望扫出来的未知台，播一下报台名后归位到正式分组
     for group in ("央视", "4K/8K", "卫视", "河南地市", "新增待认领"):
         for ch in channels:
@@ -337,7 +340,8 @@ def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict
             if not recs:
                 continue
             logo = (logo_base + ch["logo"]) if ch.get("logo") else ""
-            eid = epg_ids.get(ch["name"], ch["name"])
+            # tvg-id 恒等于频道规范名，必须和 epg.xml 里的 <channel id> 一模一样
+            eid = ch["name"]
             for rec in recs:
                 out.append(
                     f'#EXTINF:-1 tvg-id="{eid}" tvg-name="{ch["name"]}" '
@@ -629,9 +633,6 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
             f"（云端探不到省网，重探必全灭，故只刷新公网/官方轨）")
 
     t_start = time.time()
-    log("→ 下载 EPG 并建立频道 id 映射")
-    epg_ids = epg.load(cache, channels, refresh=refresh_refs)
-
     log("→ 聚合上游")
     per_channel, upstream_items = aggregate(sources, matcher, log, cache_dir=cache, use_network=refresh_refs)
 
@@ -811,20 +812,20 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
     meta["channels_public"] = len(kept_public_track)
 
     files = {
-        "local": render_m3u(channels, kept_local_track, epg_ids, logo_base, 1),
+        "local": render_m3u(channels, kept_local_track, logo_base, 1),
         # e 原本是跨网轨。公网整条去掉后它没有独立内容，仍输出同一份专网列表，
         # 只为不让已经订阅这个地址的设备变成 404。
-        "public": render_m3u(channels, kept_local_track, epg_ids, logo_base, 1),
+        "public": render_m3u(channels, kept_local_track, logo_base, 1),
         # f：每台写两行同名条目。自研 App 的 M3uParser 按「分组+台名」合并，
         # 所以在它那里是「1 个频道 + 线路 1/2」，列表只出现一次。
         # 注意这跟 a/c 是两种客户端的两种吃法：APTV 按订阅源合并，同一个文件里
         # 的重名不会并，它必须拆成两份（a 主 + c 备），吃 f 反而会看到两个同名台。
-        "multi": render_m3u(channels, kept_local_track, epg_ids, logo_base, 2),
+        "multi": render_m3u(channels, kept_local_track, logo_base, 2),
     }
     # 单线源：第 N 条线路单独一份，三份一起订阅才有多线路可选
     for n in (1, 2, 3):
         slice_n = {name: [recs[n - 1]] for name, recs in kept_local_track.items() if len(recs) >= n}
-        files[f"local-l{n}"] = render_m3u(channels, slice_n, epg_ids, logo_base, 1)
+        files[f"local-l{n}"] = render_m3u(channels, slice_n, logo_base, 1)
     # 产物文件名用短名，不在公开仓库里暴露用途关键词。
     # local=a 主轨（每台 1 条最优）；b/c/d = 第 1/2/3 条线路各一份；e = 跨网轨
     NAME_MAP = {"local": "a", "local-l1": "b", "local-l2": "c", "local-l3": "d",
@@ -860,7 +861,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         "channels_live": len(kept),
         "channels_local": len(kept_local_track),
         "channels_public": len(kept_public_track),
-        "epg": epg.EPG_URL,
+        "epg": EPG_PUBLIC,
         "files": {
             "local": "output/a.m3u",
             "local_l2": "output/c.m3u",
