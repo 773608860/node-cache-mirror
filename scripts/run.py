@@ -13,6 +13,7 @@ import sys
 import time
 
 import pipeline
+import net
 import watch
 
 
@@ -39,6 +40,8 @@ def main() -> int:
                         help="沿用上次已验证的省专网线路（CI 用：境外 runner 探不到省网，重探会把主轨误杀成空）")
     parser.add_argument("--no-watch", action="store_true",
                         help="不检查上游新主机（默认会检查，只有真有新主机时才扫描）")
+    parser.add_argument("--no-identity", action="store_true",
+                        help="跳过探测前的出口身份校验（默认会校验，视角不对就中止）")
     args = parser.parse_args()
 
     root = args.root
@@ -74,6 +77,18 @@ def main() -> int:
     # 222.85.69.6 整台 503（连根路径都不回），81.15 却一直正常。
     # 所以两次真探测之间必须隔开。--carry-local 和 --no-probe 都不出网，不受限。
     probe_will_run = not args.no_probe and not args.carry_local
+
+    # 探测前先确认视角没被代理或换网改写。探活只在「探测视角 == 使用视角」时成立，
+    # 视角一变 202 个台会整批误判，现象和节点故障一模一样。--carry-local/--no-probe 不出网，跳过。
+    if probe_will_run and not args.no_identity:
+        ident = net.check_probe_identity(timeout=max(4.0, args.timeout))
+        log(f"探测身份：{ident.summary()}")
+        for note in ident.notes:
+            log("  ! " + note)
+        if ident.verdict == "abort" and not args.force:
+            print("探测视角不对，已中止。确认无误要强行跑就加 --force。", file=sys.stderr)
+            return 4
+
     stamp_path = os.path.join(root, ".cache", "last_scan.json")
     if probe_will_run and not args.force:
         last = 0.0
