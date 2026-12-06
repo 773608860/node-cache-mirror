@@ -324,7 +324,10 @@ def catchup_attrs(url: str) -> str:
 
 def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict[str, str],
                logo_base: str, per_channel: int) -> str:
-    out = [f'#EXTM3U x-tvg-url="{epg.EPG_URL}"']
+    # 不写 x-tvg-url：历史指向的 epg.112114.xyz 已停服，播放器每次加载都会先去拉它、
+    # 超时才放弃。客户端侧（LiveTV）自带 fanmingming 合并源做兜底，APTV 用自带的，
+    # 这一行留着只会拖慢列表加载。
+    out = ["#EXTM3U"]
     # 末尾那组是守望扫出来的未知台，播一下报台名后归位到正式分组
     for group in ("央视", "4K/8K", "卫视", "河南地市", "新增待认领"):
         for ch in channels:
