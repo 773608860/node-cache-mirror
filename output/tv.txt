@@ -2,7 +2,7 @@
 CCTV-1 综合,http://222.85.69.6/PLTV/88888888/224/3221227279/index.m3u8?icpid=88888888&servicetype=1
 CCTV-5+ 体育赛事,http://222.85.69.6/PLTV/88888888/224/3221227220/index.m3u8?icpid=88888888&servicetype=1
 CCTV-10 科教,http://222.85.69.6/PLTV/88888888/224/3221227043/index.m3u8?icpid=88888888&servicetype=1
-CCTV-11 戏曲,http://222.85.69.6/PLTV/88888888/224/3221227040/index.m3u8
+CCTV-11 戏曲,http://222.85.69.6/PLTV/88888888/224/3221227040/index.m3u8?icpid=88888888&servicetype=1
 CCTV-12 社会与法,http://222.85.69.6/PLTV/88888888/224/3221227044/index.m3u8?icpid=88888888&servicetype=1
 CCTV-13 新闻,http://222.85.69.6/PLTV/88888888/224/3221227041/index.m3u8?icpid=88888888&servicetype=1
 CCTV-14 少儿,http://222.85.69.6/PLTV/88888888/224/3221227038/index.m3u8?icpid=88888888&servicetype=1
@@ -10,15 +10,15 @@ CCTV-15 音乐,http://222.85.69.6/PLTV/88888888/224/3221227037/index.m3u8?icpid=
 CCTV-17 农业农村,http://222.85.69.6/PLTV/88888888/224/3221227072/index.m3u8?icpid=88888888&servicetype=1
 CCTV-2 财经,http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1
 CCTV-3 综艺,http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8?icpid=88888888&servicetype=1
-CCTV-4 中文国际,http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8
-CCTV-5 体育,http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8
-CCTV-6 电影,http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8
+CCTV-4 中文国际,http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8?icpid=88888888&servicetype=1
+CCTV-5 体育,http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8?icpid=88888888&servicetype=1
+CCTV-6 电影,http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8?icpid=88888888&servicetype=1
 CCTV-7 国防军事,http://222.85.69.6/PLTV/88888888/224/3221227084/index.m3u8?icpid=88888888&servicetype=1
-CCTV-8 电视剧,http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8
+CCTV-8 电视剧,http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8?icpid=88888888&servicetype=1
 CCTV-9 纪录,http://222.85.69.6/PLTV/88888888/224/3221227078/index.m3u8?icpid=88888888&servicetype=1
 CETV1,http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
 CGTN 英语,http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1
-CETV4,http://222.85.69.6/PLTV/88888888/224/3221227263/371217483.smil/index.m3u8?fmt=ts2hls&servicetype=1
+CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
 4K/8K,#genre#
 CCTV-16 奥林匹克4K,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
 CCTV-4K 超高清,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icpid=88888888&servicetype=1
@@ -34,58 +34,65 @@ CCTV-4K 超高清,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icp
 贵州卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
 辽宁卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
 重庆卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
-北京卫视 4K,http://222.85.81.15:6060/PLTV1/190057/index.m3u8?icpid=dxrm2&servicetype=1
-广东卫视 4K,http://222.85.81.15:6060/PLTV1/190142/index.m3u8?icpid=dxrm2&servicetype=1
-深圳卫视 4K,http://222.85.81.15:6060/PLTV1/190141/index.m3u8?icpid=dxrm2&servicetype=1
+北京卫视 4K,http://222.85.81.15:6060/PLTV1/190057/index.m3u8?icpid=dxrm1
+广东卫视 4K,http://222.85.81.15:6060/PLTV1/190142/index.m3u8?icpid=dxrm1
+深圳卫视 4K,http://222.85.81.15:6060/PLTV1/190141/index.m3u8?icpid=dxrm1
 卫视,#genre#
-东南卫视,http://222.85.69.6/PLTV/88888888/224/3221227023/index.m3u8
-东方卫视,http://222.85.69.6/TVOD/88888888/224/3221227020/index.m3u8
+东南卫视,http://222.85.69.6/PLTV/88888888/224/3221227023/index.m3u8?icpid=88888888&servicetype=1
+东方卫视,http://222.85.69.6/PLTV/88888888/224/3221227020/index.m3u8?icpid=88888888&servicetype=1
 云南卫视,http://222.85.69.6/PLTV/88888888/224/3221227051/index.m3u8?icpid=88888888&servicetype=1
 北京卫视,http://222.85.69.6/PLTV/88888888/224/3221227036/index.m3u8?icpid=88888888&servicetype=1
-吉林卫视,http://222.85.69.6/TVOD/88888888/224/3221227022/index.m3u8
-四川卫视,http://222.85.69.6/TVOD/88888888/224/3221227026/index.m3u8
+吉林卫视,http://222.85.69.6/PLTV/88888888/224/3221227022/index.m3u8?icpid=88888888&servicetype=1
+四川卫视,http://222.85.69.6/PLTV/88888888/224/3221227026/index.m3u8?icpid=88888888&servicetype=1
 天津卫视,http://222.85.69.6/PLTV/88888888/224/3221227054/index.m3u8?icpid=88888888&servicetype=1
-宁夏卫视,http://222.85.69.6/TVOD/88888888/224/3221227019/index.m3u8
+宁夏卫视,http://222.85.69.6/PLTV/88888888/224/3221227019/index.m3u8?icpid=88888888&servicetype=1
 安徽卫视,http://222.85.69.6/PLTV/88888888/224/3221227017/index.m3u8?icpid=88888888&servicetype=1
-山东卫视,http://222.85.69.6/PLTV/88888888/224/3221227004/index.m3u8
+山东卫视,http://222.85.69.6/PLTV/88888888/224/3221227004/index.m3u8?icpid=88888888&servicetype=1
 山西卫视,http://222.85.69.6/PLTV/88888888/224/3221227042/index.m3u8?icpid=88888888&servicetype=1
-广东卫视,http://222.85.69.6/PLTV/88888888/224/3221227033/index.m3u8
+广东卫视,http://222.85.69.6/PLTV/88888888/224/3221227033/index.m3u8?icpid=88888888&servicetype=1
 广西卫视,http://222.85.69.6/PLTV/88888888/224/3221227045/index.m3u8?icpid=88888888&servicetype=1
 新疆卫视,http://222.85.69.6/PLTV/88888888/224/3221227009/index.m3u8?icpid=88888888&servicetype=1
 江苏卫视,http://222.85.69.6/PLTV/88888888/224/3221227007/index.m3u8?icpid=88888888&servicetype=1
-江西卫视,http://222.85.69.6/TVOD/88888888/224/3221227024/index.m3u8
-河北卫视,http://222.85.69.6/TVOD/88888888/224/3221227027/index.m3u8
-河南卫视,http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8
-浙江卫视,http://222.85.69.6/TVOD/88888888/224/3221227008/index.m3u8
-海南卫视,http://222.85.69.6/PLTV/88888888/224/3221227016/index.m3u8
-深圳卫视,http://222.85.69.6/TVOD/88888888/224/3221227029/index.m3u8
+江西卫视,http://222.85.69.6/PLTV/88888888/224/3221227024/index.m3u8?icpid=88888888&servicetype=1
+河北卫视,http://222.85.69.6/PLTV/88888888/224/3221227027/index.m3u8?icpid=88888888&servicetype=1
+河南卫视,http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8?icpid=88888888&servicetype=1
+浙江卫视,http://222.85.69.6/PLTV/88888888/224/3221227008/index.m3u8?icpid=88888888&servicetype=1
+海南卫视,http://222.85.69.6/PLTV/88888888/224/3221227016/index.m3u8?icpid=88888888&servicetype=1
+深圳卫视,http://222.85.69.6/PLTV/88888888/224/3221227029/index.m3u8?icpid=88888888&servicetype=1
 湖北卫视,http://222.85.69.6/PLTV/88888888/224/3221227057/index.m3u8?icpid=88888888&servicetype=1
-湖南卫视,http://222.85.69.6/TVOD/88888888/224/3221227021/index.m3u8
-甘肃卫视,http://222.85.69.6/PLTV/88888888/224/3221227013/index.m3u8
-西藏卫视,http://222.85.69.6/TVOD/88888888/224/3221227006/index.m3u8
-贵州卫视,http://222.85.69.6/PLTV/88888888/224/3221227001/index.m3u8
-辽宁卫视,http://222.85.69.6/PLTV/88888888/224/3221227014/index.m3u8
+湖南卫视,http://222.85.69.6/PLTV/88888888/224/3221227021/index.m3u8?icpid=88888888&servicetype=1
+甘肃卫视,http://222.85.69.6/PLTV/88888888/224/3221227013/index.m3u8?icpid=88888888&servicetype=1
+西藏卫视,http://222.85.69.6/PLTV/88888888/224/3221227006/index.m3u8?icpid=88888888&servicetype=1
+贵州卫视,http://222.85.69.6/PLTV/88888888/224/3221227001/index.m3u8?icpid=88888888&servicetype=1
+辽宁卫视,http://222.85.69.6/PLTV/88888888/224/3221227014/index.m3u8?icpid=88888888&servicetype=1
 重庆卫视,http://222.85.69.6/PLTV/88888888/224/3221227025/index.m3u8?icpid=88888888&servicetype=1
 陕西卫视,http://222.85.69.6/PLTV/88888888/224/3221227011/index.m3u8?icpid=88888888&servicetype=1
-青海卫视,http://222.85.69.6/TVOD/88888888/224/3221227010/index.m3u8
+青海卫视,http://222.85.69.6/PLTV/88888888/224/3221227010/index.m3u8?icpid=88888888&servicetype=1
 黑龙江卫视,http://222.85.69.6/PLTV/88888888/224/3221227039/index.m3u8?icpid=88888888&servicetype=1
-兵团卫视,http://222.85.69.6/PLTV/88888888/224/3221227324/371217436.smil/index.m3u8?fmt=ts2hls&servicetype=1
+兵团卫视,http://222.85.81.15:6060/PLTV1/190036/index.m3u8?icpid=dxrm1
 河南地市,#genre#
-大美河南,http://222.85.69.6/PLTV/88888888/224/3221227000/index.m3u8?icpid=88888888&servicetype=1
+公共,http://222.85.81.15:6060/PLTV2/2040/index.m3u8?icpid=dxrm2
+大美河南,http://222.85.69.6/PLTV/88888888/224/3221227157/index.m3u8?icpid=88888888&servicetype=1
 安阳新闻综合,http://222.85.81.15:6060/PLTV1/990160/index.m3u8?icpid=dxrm1
+新闻综合,http://222.85.69.6/PLTV/88888888/224/3221227336/index.m3u8?icpid=88888888&servicetype=1
 河南移动电视,http://222.85.69.6/PLTV/88888888/224/3221227216/index.m3u8?icpid=88888888&servicetype=1
-环球旅游,http://222.85.81.15:6060/PLTV2/90027/index.m3u8?icpid=dxrm2&servicetype=1
+环球旅游,http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1
+综合,http://222.85.81.15:6060/PLTV2/2760/index.m3u8?icpid=dxrm2
 郑州商都频道,http://222.85.69.6/PLTV/88888888/224/3221227028/index.m3u8?icpid=88888888&servicetype=1
 郑州妇女儿童,http://222.85.69.6/PLTV/88888888/224/3221227063/index.m3u8?icpid=88888888&servicetype=1
 郑州文体旅游,http://222.85.69.6/PLTV/88888888/224/3221227032/index.m3u8?icpid=88888888&servicetype=1
 郑州新闻综合,http://222.85.69.6/PLTV/88888888/224/3221227035/index.m3u8?icpid=88888888&servicetype=1
 郑州豫剧频道,http://222.85.69.6/PLTV/88888888/224/3221227066/index.m3u8?icpid=88888888&servicetype=1
 郑州都市生活,http://222.85.69.6/PLTV/88888888/224/3221227060/index.m3u8?icpid=88888888&servicetype=1
-中华功夫,http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8
+中华功夫,http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1
+乡村,http://222.85.81.15:6060/PLTV1/780/index.m3u8?icpid=dxrm1
 信阳文旅频道,http://222.85.69.6/PLTV/88888888/224/3221226964/index.m3u8?icpid=88888888&servicetype=1
 信阳新闻综合,http://222.85.69.6/PLTV/88888888/224/3221226967/index.m3u8?icpid=88888888&servicetype=1
+公共频道,http://222.85.81.15:6060/PLTV2/2340/index.m3u8?icpid=dxrm2
+农业科教,http://222.85.81.15:6060/PLTV2/2160/index.m3u8?icpid=dxrm2
 南阳新闻综合,http://222.85.69.6/PLTV/88888888/224/3221226963/index.m3u8?icpid=88888888&servicetype=1
 南阳科教,http://222.85.69.6/PLTV/88888888/224/3221226970/index.m3u8?icpid=88888888&servicetype=1
+叶县电视台,http://222.85.81.15:6060/PLTV1/190019/index.m3u8?icpid=dxrm1
 周口公共频道,http://222.85.69.6/PLTV/88888888/224/3221226972/index.m3u8?icpid=88888888&servicetype=1
 周口教育频道,http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8?icpid=88888888&servicetype=1
 周口新闻综合,http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8?icpid=88888888&servicetype=1
@@ -94,22 +101,39 @@ CCTV-4K 超高清,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icp
 平顶山教育台,http://222.85.81.15:6060/PLTV1/190015/index.m3u8?icpid=dxrm1
 开封文化旅游,http://222.85.69.6/PLTV/88888888/224/3221226981/index.m3u8?icpid=88888888&servicetype=1
 开封新闻综合,http://222.85.69.6/PLTV/88888888/224/3221226968/index.m3u8?icpid=88888888&servicetype=1
-武术世界,http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1
+教育频道,http://222.85.81.15:6060/PLTV2/2360/index.m3u8?icpid=dxrm2
+文旅科教,http://222.85.81.15:6060/PLTV2/2300/index.m3u8?icpid=dxrm2
+文旅频道,http://222.85.81.15:6060/PLTV2/2520/index.m3u8?icpid=dxrm2
+新闻综合频道,http://222.85.81.15:6060/PLTV2/2380/index.m3u8?icpid=dxrm2
+梨园,http://222.85.81.15:6060/PLTV1/840/index.m3u8?icpid=dxrm1
+欢腾购物,http://222.85.81.15:6060/PLTV1/740/index.m3u8?icpid=dxrm1
+武术世界,http://222.85.81.15:6060/PLTV1/860/index.m3u8?icpid=dxrm1
+民生,http://222.85.81.15:6060/PLTV1/620/index.m3u8?icpid=dxrm1
 河南乡村频道,http://222.85.69.6/PLTV/88888888/224/3221226986/index.m3u8?icpid=88888888&servicetype=1
 河南公共频道,http://222.85.69.6/PLTV/88888888/224/3221226989/index.m3u8?icpid=88888888&servicetype=1
-河南戏曲频道,http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8
+河南戏曲频道,http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8?icpid=88888888&servicetype=1
 河南新闻频道,http://222.85.69.6/PLTV/88888888/224/3221226997/index.m3u8?icpid=88888888&servicetype=1
 河南欢腾购物,http://222.85.69.6/PLTV/88888888/224/3221226983/index.m3u8?icpid=88888888&servicetype=1
 河南民生频道,http://222.85.69.6/PLTV/88888888/224/3221226994/index.m3u8?icpid=88888888&servicetype=1
 河南法治频道,http://222.85.69.6/PLTV/88888888/224/3221226991/index.m3u8?icpid=88888888&servicetype=1
 河南都市频道,http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servicetype=1
+法治,http://222.85.81.15:6060/PLTV1/640/index.m3u8?icpid=dxrm1
 洛阳综合,http://222.85.69.6/PLTV/88888888/224/3221227191/index.m3u8?icpid=88888888&servicetype=1
+济源-1,http://222.85.81.15:6060/PLTV2/2580/index.m3u8?icpid=dxrm2
 漯河新闻综合,http://222.85.69.6/PLTV/88888888/224/3221226965/index.m3u8?icpid=88888888&servicetype=1
+濮阳公共,http://222.85.81.15:6060/PLTV2/2120/index.m3u8?icpid=dxrm2
+濮阳新闻综合,http://222.85.81.15:6060/PLTV2/2140/index.m3u8?icpid=dxrm2
+焦作文旅,http://222.85.81.15:6060/PLTV2/2080/index.m3u8?icpid=dxrm2
+焦作综合,http://222.85.81.15:6060/PLTV2/2060/index.m3u8?icpid=dxrm2
+电视剧,http://222.85.81.15:6060/PLTV1/660/index.m3u8?icpid=dxrm1
+科教,http://222.85.81.15:6060/PLTV2/2480/index.m3u8?icpid=dxrm2
+科教频道,http://222.85.81.15:6060/PLTV2/2400/index.m3u8?icpid=dxrm2
 许昌农业科教,http://222.85.69.6/PLTV/88888888/224/3221226978/index.m3u8?icpid=88888888&servicetype=1
 许昌综合,http://222.85.69.6/PLTV/88888888/224/3221226982/index.m3u8?icpid=88888888&servicetype=1
 郑州城市频道,http://222.85.81.15:6060/PLTV1/1920/index.m3u8?icpid=dxrm1
 郑州文化旅游,http://222.85.81.15:6060/PLTV1/1820/index.m3u8?icpid=dxrm1
 郑州文旅频道,http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1
 郑州科教频道,http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1
+都市,http://222.85.81.15:6060/PLTV1/600/index.m3u8?icpid=dxrm1
 驻马店新闻综合频道,http://222.85.69.6/PLTV/88888888/224/3221226973/index.m3u8?icpid=88888888&servicetype=1
 驻马店科教频道,http://222.85.69.6/PLTV/88888888/224/3221226956/index.m3u8?icpid=88888888&servicetype=1
