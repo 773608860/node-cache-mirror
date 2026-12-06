@@ -1,10 +1,9 @@
 name: Build
 
+# 只在「改了配置/脚本」时构建，不再定时跑。
+# 专网线路已经固定，定时重跑只会把同一批线路重渲染一遍、刷出一次无意义 commit；
+# 节目单的日常续期交给 epg.yml，那份是唯一需要每天动的东西。
 on:
-  schedule:
-    # UTC；对应北京时间 08:00 与 20:00
-    - cron: "0 0 * * *"
-    - cron: "0 12 * * *"
   workflow_dispatch:
   push:
     paths:
@@ -22,7 +21,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -32,32 +31,12 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Watch upstream nodes
-        # 只做「发现」：查上游清单里有没有出现第三台分发主机，写进 output/watchdog.json。
-        # 真正的扫描走不通——runner 在境外，探不到 222.85.x，留给本地开机构建时顺带做。
-        continue-on-error: true
-        run: python scripts/watch.py --check
-
-      - name: Verify official sources
-        continue-on-error: true
-        run: python scripts/verify3.py --workers 16
-
       - name: Build
         # --strict：产物校验不通过就以非 0 退出
         # --carry-local：runner 在境外，探不到省网，重探会把主轨全部误杀成空，
         #                改成沿用上次已验证的线路
-        run: python scripts/run.py --strict --carry-local --workers 16 --probe-cap 24 --out-cap 2
-
-      - name: Build EPG
-        # 自建节目单：从公开 XMLTV 里裁出本清单用得到的频道，输出 output/epg.xml。
-        # 跟着构建一起刷新，保证 m3u 头里的 x-tvg-url 指向的文件永远存在。
-        continue-on-error: true
-        run: python scripts/epg_build.py
-
-      - name: Build pools
-        # 多运营商池：移动/联通清单在 runner 上一条都探不到（各自网内隔离），
-        # 所以这里只做格式整理和分发，不做验证。电信池由上面的 run.py 产出。
-        run: python scripts/pool.py build
+        # --out-cap 4：CCTV-1 综合 / CCTV-5+ 赛事各保留 4 条，对应 a/c/d/g 四条轨
+        run: python scripts/run.py --strict --carry-local --workers 16 --probe-cap 24 --out-cap 4
 
       - name: Show report
         if: always()
