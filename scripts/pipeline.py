@@ -424,20 +424,17 @@ def render_txt(channels: list[dict], lines: dict[str, list[dict]], per_channel: 
 
 
 def render_report(meta: dict, channels: list[dict], lines: dict[str, list[dict]]) -> str:
-    rows = ["| 频道 | 分组 | 可用线路 | 专网 | 官方 | 公网 | 首选线路 | 首字节 |",
-            "|---|---|---|---|---|---|---|---|"]
-    kind_label = {"local": "专网", "official": "官方CDN", "public": "公网"}
+    rows = ["| 频道 | 分组 | 可用线路 | 首选线路 | 首字节 |",
+            "|---|---|---|---|---|"]
     for ch in channels:
         recs = lines.get(ch["name"], [])
         if not recs:
-            rows.append(f"| {ch['title']} | {ch['group']} | 0 | 0 | 0 | 0 | 无可用源 | - |")
+            rows.append(f"| {ch['title']} | {ch['group']} | 0 | 无可用源 | - |")
             continue
-        counts = Counter(r.get("kind", "public") for r in recs)
         first = recs[0]
         rows.append(
-            f"| {ch['title']} | {ch['group']} | {len(recs)} | {counts.get('local', 0)} | "
-            f"{counts.get('official', 0)} | {counts.get('public', 0)} | "
-            f"{kind_label.get(first.get('kind'), '公网')} | {first.get('ms', 0)} ms |"
+            f"| {ch['title']} | {ch['group']} | {len(recs)} | "
+            f"{'可回看' if first.get('catchup') else '直播'} | {first.get('ms', 0)} ms |"
         )
     body = "\n".join(rows)
     return f"""# 构建报告
@@ -447,7 +444,7 @@ def render_report(meta: dict, channels: list[dict], lines: dict[str, list[dict]]
 - 去重后候选：{meta['candidates']}
 - 实际探测：{meta['probed']}，通过：{meta['passed']}（通过率 {meta['pass_rate']}）
 - 收录频道：{meta['channels_live']} / {len(channels)}
-- 线路构成：专网 {meta.get('kind_local', 0)} 条 / 官方 CDN {meta.get('kind_official', 0)} 条 / 公网 {meta.get('kind_public', 0)} 条
+- 线路构成：省专网 {meta.get('kind_local', 0)} 条（仅收省专网，公网与官方 CDN 已整条剔除）
 - 探测机器：{meta['probe_host']}（河南电信出口，延迟数值即用户侧体感参考）
 - 探测并发：{meta['workers']}，单地址超时：{meta['timeout']}s
 
@@ -474,7 +471,7 @@ def validate_outputs(output_dir: str, channels: list[dict]) -> list[str]:
     """
     problems = []
     min_channels = {"央视": 15, "卫视": 22}
-    for fname in ("a.m3u", "e.m3u"):
+    for fname in ("a.m3u",):
         path = os.path.join(output_dir, fname)
         if not os.path.exists(path):
             problems.append(f"{fname} 缺失")
@@ -483,19 +480,15 @@ def validate_outputs(output_dir: str, channels: list[dict]) -> list[str]:
         if not text.startswith("#EXTM3U"):
             problems.append(f"{fname} 首行不是 #EXTM3U")
         entries = text.count("#EXTINF")
-        # 跨网轨的门槛单独放宽：公网源本身就在大面积失效（2026-12 实测 CCTV-2 的 8 条公网候选全挂），
-        # 它的定位是「给别人家/手机流量兜个底」，不该用主轨的标准去卡它。
-        floor = 15 if fname == "e.m3u" else 30
-        if entries < floor:
+        if entries < 30:
             problems.append(f"{fname} 条目过少（{entries}）")
         counts = Counter()
         for ch in channels:
             if f'group-title="{ch["group"]}"' in text and ch["title"] in text:
                 counts[ch["group"]] += 1
-        if fname == "a.m3u":
-            for group, minimum in min_channels.items():
-                if counts.get(group, 0) < minimum:
-                    problems.append(f"分组 {group} 覆盖不足：{counts.get(group, 0)} < {minimum}")
+        for group, minimum in min_channels.items():
+            if counts.get(group, 0) < minimum:
+                problems.append(f"分组 {group} 覆盖不足：{counts.get(group, 0)} < {minimum}")
     for fname in ("lines.json", "speedtest.html"):
         if not os.path.exists(os.path.join(output_dir, fname)):
             problems.append(f"{fname} 缺失")
@@ -503,26 +496,6 @@ def validate_outputs(output_dir: str, channels: list[dict]) -> list[str]:
 
 
 # ---------------------------------------------------------------- 主入口
-
-
-def load_official(root: str, max_age_hours: float = 36) -> list[dict]:
-    """读取 verify3 产出的官方 CDN 校验结果，只收通过三级校验的条目。
-
-    为什么单独加载而不是并进上游：官方 CDN 的判据是「拉到一个真 TS 分片 + 码率达标」，
-    跟公网源「HTTP 200」的标准不同。并进来会把两种标准的可信度混在一张排序表里。
-    """
-    path = os.path.join(root, "output", "official-verify.json")
-    if not os.path.exists(path):
-        return []
-    age_h = (time.time() - os.path.getmtime(path)) / 3600
-    if age_h > max_age_hours:
-        return []
-    try:
-        data = json.load(open(path, encoding="utf-8"))
-    except (OSError, ValueError):
-        return []
-    return [{"name": it["name"], "url": it["url"], "bps": it.get("bps", 0)}
-            for it in data.get("items", []) if it.get("ok")]
 
 
 KIND_FROM_LABEL = {"省专网": "local", "专网": "local", "官方CDN": "official", "公网": "public"}
@@ -678,8 +651,6 @@ def verify_lines(kept: dict[str, list[dict]], log, workers: int = 24,
 def build(root: str, sources: list[dict], channels: list[dict], log,
           workers: int = 40, timeout: float = 3.5, probe_cap: int = 24,
           out_cap: int = 5, do_probe: bool = True, refresh_refs: bool = True,
-          pinned: dict[str, list[str]] | None = None,
-          official: list[dict] | None = None,
           do_verify: bool = True, verify_workers: int = 24,
           carry_local: bool = False) -> dict:
     cache = os.path.join(root, ".cache")
@@ -711,44 +682,6 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
     t_start = time.time()
     log("→ 聚合上游")
     per_channel, upstream_items = aggregate(sources, matcher, log, cache_dir=cache, use_network=refresh_refs)
-
-    # 手工兜底源：优先级最高，专门救那些自动聚合救不回来的频道（典型是 4K/8K）
-    if pinned:
-        added = 0
-        for channel, urls in pinned.items():
-            if channel not in matcher.config:
-                log(f"[兜底] 忽略未登记频道 {channel}")
-                continue
-            for url in urls or []:
-                if any(p in url.lower() for p in UNUSABLE_PATTERNS):
-                    continue
-                per_channel[channel].append({
-                    "url": url, "source": "pinned", "weight": 6, "quality": 3, "group_raw": "",
-                })
-                added += 1
-        log(f"[兜底] 注入手工指定源 {added} 条")
-
-    # 官方 CDN 轨：已通过三级校验（真 TS 分片 + 码率达标），权重最高，排在所有公网线前面。
-    # 这批源的定位是「全国可达、寿命长」，用来兜住公网聚合里那些标称 4K 实为高清的假货。
-    official_added = 0
-    official_channels: set[str] = set()
-    if official:
-        for item in official:
-            channel = matcher.match(item["name"])
-            if not channel:
-                continue
-            per_channel[channel].append({
-                "url": item["url"],
-                "source": "official",
-                "weight": 9,
-                "quality": 3,
-                "scope": "public",
-                "kind": "official",
-                "group_raw": "官方CDN",
-            })
-            official_added += 1
-            official_channels.add(channel)
-        log(f"[官方CDN] 注入 {official_added} 条，覆盖 {len(official_channels)} 个频道")
 
     # 只要省专网：公网与官方 CDN 一律不进列表。
     # 依据是实测——206 个台里非专网只有 16 条，其中 5 台还只能靠公网撑着，而省网 372 条已足够铺满。
@@ -802,13 +735,8 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         if alive:
             kept[channel] = alive
 
-    public_pool: dict[str, list[dict]] = {}
     if do_verify:
-        kept, public_pool = verify_lines(kept, log, workers=verify_workers, per_channel=2)
-    else:
-        public_pool = {name: [r for r in recs if r.get("kind") != "local"][:3]
-                       for name, recs in kept.items()}
-        public_pool = {k: v for k, v in public_pool.items() if v}
+        kept, _ = verify_lines(kept, log, workers=verify_workers, per_channel=2)
 
     # 专网轨接回队首：它们上次已在本机验过分片，云端不再重验，直接当作已验证线路排第一
     if carried:
@@ -853,68 +781,54 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         "probe_host": socket.gethostname(),
         "channels_live": len(kept),
         "missing": [ch["title"] for ch in channels if ch["name"] not in kept],
-        "official_injected": official_added,
-        "official_channels": len(official_channels),
         "carried_local": sum(len(v) for v in carried.values()),
         "elapsed": round(time.time() - t_start, 1),
     }
 
     logo_base = json.load(open(os.path.join(root, "config", "channels.json"), encoding="utf-8"))["logo_base"]
 
-    # 三条轨，解决「APTV 里显示 3 个相同频道、线路却只有 1 个」：
-    # APTV 是按「订阅源」合并线路的，同一个文件里的重名不会并。所以拆成三份单线源：
-    #   playlist-local.m3u    每台只留 1 条最优 → 频道列表干净
-    #   playlist-local-l1/l2/l3.m3u 每份只放第 N 条 → 三份都加成源，APTV 里并成 1 个频道、线路 3 条。
-    # 本地轨：专网 → 官方 CDN → 公网，给「河南电信本网」用
-    # 每台最多 2 条：1 条最优做主线路，1 条备用，够切就行，多余的没意义
+    # 四轨，解决「APTV 里显示多个相同频道、线路却只有 1 条」：
+    # APTV 是按「订阅源」合并线路的，同一个文件里的重名不会并，所以拆成四份单线源：
+    #   a  每台只留第 1 条（最优）→ 频道列表干净
+    #   c/d/g 只放第 2/3/4 条 → 四份一起加成源，APTV 里并成 1 个频道、最多 4 条线路
+    # 每台最多 4 条，实际绝大多数只有 1–2 条，多余的没意义。
     kept_local_track = {}
     for ch in channels:
         recs = kept.get(ch["name"], [])[:4]
         if recs:
             kept_local_track[ch["name"]] = recs
-    # 公网轨：专网地址对别人是死链，一律剔除，只留官方 CDN + 公网。
-    # 用 verify 阶段单独留出来的候选池，避免专网把主轨 3 个名额占满后这里变成空壳。
-    kept_public_track = {}
-    for ch in channels:
-        recs = public_pool.get(ch["name"], [])
-        if recs:
-            kept_public_track[ch["name"]] = recs
 
-    kind_counts = Counter(r.get("kind", "public") for recs in kept.values() for r in recs)
+    kind_counts = Counter(r.get("kind", "local") for recs in kept.values() for r in recs)
     meta["kind_local"] = kind_counts.get("local", 0)
-    meta["kind_official"] = kind_counts.get("official", 0)
-    meta["kind_public"] = kind_counts.get("public", 0)
     meta["channels_local"] = len(kept_local_track)
-    meta["channels_public"] = len(kept_public_track)
 
     files = {
         "local": render_m3u(channels, kept_local_track, logo_base, 1),
-        # e 原本是跨网轨。公网整条去掉后它没有独立内容，仍输出同一份专网列表，
-        # 只为不让已经订阅这个地址的设备变成 404。
-        "public": render_m3u(channels, kept_local_track, logo_base, 1),
-        # f：每台写两行同名条目。自研 App 的 M3uParser 按「分组+台名」合并，
-        # 所以在它那里是「1 个频道 + 线路 1/2」，列表只出现一次。
-        # 注意这跟 a/c 是两种客户端的两种吃法：APTV 按订阅源合并，同一个文件里
-        # 的重名不会并，它必须拆成两份（a 主 + c 备），吃 f 反而会看到两个同名台。
+        # f：每台写四条同名条目。自研 App 的 M3uParser 按「分组+台名」合并，
+        # 所以在它那里是「1 个频道 + 线路 1/2/3/4」，列表只出现一次。
+        # 注意这跟 a/c/d/g 是两种客户端的两种吃法：APTV 按订阅源合并，同一个文件里
+        # 的重名不会并，它必须拆成多份，吃 f 反而会看到多个同名台。
         "multi": render_m3u(channels, kept_local_track, logo_base, 4, style="app"),
     }
-    # 单线源：第 N 条线路单独一份，三份一起订阅才有多线路可选
-    for n in (1, 2, 3, 4):
+    # 单线源：第 N 条线路单独一份，几份一起订阅才有多线路可选（第 1 条已在 a 里）
+    for n in (2, 3, 4):
         slice_n = {name: [recs[n - 1]] for name, recs in kept_local_track.items() if len(recs) >= n}
         files[f"local-l{n}"] = render_m3u(channels, slice_n, logo_base, 1)
     # 产物文件名用短名，不在公开仓库里暴露用途关键词。
-    # local=a 主轨（每台 1 条最优）；b/c/d/g = 第 1/2/3/4 条线路各一份；e = 跨网轨
-    NAME_MAP = {"local": "a", "local-l1": "b", "local-l2": "c", "local-l3": "d",
-                "local-l4": "g", "public": "e", "multi": "f"}
+    # a 主轨（每台 1 条最优）；c/d/g = 第 2/3/4 条线路各一份；f = 自研 App 用的多线路单文件
+    NAME_MAP = {"local": "a", "local-l2": "c", "local-l3": "d",
+                "local-l4": "g", "multi": "f"}
     for key, text in files.items():
         fname = NAME_MAP.get(key, key) + ".m3u"
         with open(os.path.join(output_dir, fname), "w", encoding="utf-8", newline="\n") as fh:
             fh.write(text)
 
-    # 清掉旧版本的产物，避免订阅地址里同时存在已废弃的分运营商轨
+    # 清掉旧版本的产物，避免订阅地址里同时存在已废弃的轨
     for stale in ("playlist-all.m3u", "playlist-multi.m3u", "playlist-telecom.m3u",
                   "playlist-unicom.m3u", "playlist-mobile.m3u", "playlist-other.m3u",
-                  "playlist-official.m3u", "official-4k.m3u"):
+                  "playlist-official.m3u", "official-4k.m3u",
+                  # b 是 a 的重复副本、e 是公网时代的跨网轨，均已废弃
+                  "b.m3u", "e.m3u"):
         p = os.path.join(output_dir, stale)
         if os.path.exists(p):
             os.remove(p)
@@ -936,14 +850,12 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         "generated_at": datetime.now(CST).isoformat(timespec="seconds"),
         "channels_live": len(kept),
         "channels_local": len(kept_local_track),
-        "channels_public": len(kept_public_track),
         "epg": EPG_PUBLIC,
         "files": {
             "local": "output/a.m3u",
             "local_l2": "output/c.m3u",
             "local_l3": "output/d.m3u",
             "local_l4": "output/g.m3u",
-            "public": "output/e.m3u",
             "txt": "output/tv.txt",
             "lines": "output/lines.json",
             "speedtest": "output/speedtest.html",
@@ -953,7 +865,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         json.dump(manifest, fh, ensure_ascii=False, indent=2)
 
     log(f"→ 构建完成，用时 {meta['elapsed']}s，收录频道 {len(kept)} 个"
-        f"（专网 {meta['kind_local']} / 官方 {meta['kind_official']} / 公网 {meta['kind_public']} 条线路）")
+        f"（专网 {meta['kind_local']} 条线路）")
     return {"meta": meta, "problems": validate_outputs(output_dir, channels)}
 
 
