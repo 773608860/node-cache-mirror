@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T18:37:22+08:00",
-  "channels_live": 202,
-  "channels_local": 202,
+  "generated_at": "2026-12-06T18:45:29+08:00",
+  "channels_live": 118,
+  "channels_local": 118,
   "channels_public": 0,
   "epg": "https://cdn.jsdelivr.net/gh/773608860/node-cache-mirror@main/output/epg.xml",
   "files": {
