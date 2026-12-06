@@ -12,6 +12,7 @@ from __future__ import annotations
 import re
 import urllib.parse
 
+import resprobe
 from net import fetch, head_size
 
 BANDWIDTH_RE = re.compile(r"BANDWIDTH=(\d+)")
@@ -86,12 +87,29 @@ def segment_check(url: str, timeout: float = 7.0, depth: int = 0) -> dict:
         dur, seg = segs[idx]
         seg_url = urllib.parse.urljoin(url, seg)
         size = head_size(seg_url, timeout=timeout)
+        body = b""
         if size < 1000:
             got = fetch(seg_url, timeout=timeout, max_bytes=2 * 1024 * 1024, budget=timeout)
             if not got.ok or len(got.body) < 1000:
                 last_reason = f"分片 {idx} 不可读"
                 continue
             size = len(got.body)
-        return {"ok": True, "seg_bytes": size, "seg_dur": dur,
-                "bps": int(size * 8 / dur) if dur > 0 else 0}
+            body = got.body
+        res = {"ok": True, "seg_bytes": size, "seg_dur": dur,
+               "bps": int(size * 8 / dur) if dur > 0 else 0}
+        # 分辨率不能只信上游声明的 RESOLUTION：专网大量线路根本不写，
+        # 只能自己从 TS 里的 SPS 读。只取分片头部，SPS 一定在最前面。
+        if not body:
+            head = fetch(seg_url, timeout=timeout, max_bytes=320 * 1024, budget=timeout)
+            if head.ok:
+                body = head.body
+        if body:
+            try:
+                wh = resprobe.from_ts(body)
+            except Exception:
+                wh = None
+            if wh:
+                res["w"], res["h"], res["codec"] = wh
+                res["parsed"] = True
+        return res
     return {"ok": False, "reason": last_reason}
