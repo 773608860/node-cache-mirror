@@ -3,6 +3,7 @@
 本地跑：  python scripts/run.py            # 并发 16，自带 15 分钟冷却
 CI 跑：   python scripts/run.py --strict --carry-local
 调试：   python scripts/run.py --no-probe --probe-cap 3      # 不联网探测，只用前 3 条生成
+自检：   python scripts/selftest.py                        # 不联网，只校验产物结构
 """
 from __future__ import annotations
 
@@ -14,7 +15,6 @@ import time
 
 import pipeline
 import net
-import watch
 
 
 def load_json(path: str) -> dict:
@@ -23,7 +23,7 @@ def load_json(path: str) -> dict:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="生成央视+卫视直播源（多上游聚合 + 探活 + 运营商分组）")
+    parser = argparse.ArgumentParser(description="生成河南电信省专网直播源（专网清单聚合 + 探活 + 画质优先排序）")
     parser.add_argument("--root", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     parser.add_argument("--workers", type=int, default=16, help="探测并发数（省网节点吃不住高并发，默认 16）")
     parser.add_argument("--cooldown", type=int, default=15, help="两次真实探活之间的最小间隔（分钟）")
@@ -34,12 +34,9 @@ def main() -> int:
     parser.add_argument("--no-probe", action="store_true", help="跳过网络探测（仅调试产物格式）")
     parser.add_argument("--no-refresh", action="store_true", help="ASN/EPG 只用本地缓存，不联网刷新")
     parser.add_argument("--strict", action="store_true", help="产物校验失败时退出码非 0（CI 用）")
-    parser.add_argument("--no-official", action="store_true", help="不注入官方 CDN 轨")
     parser.add_argument("--no-verify", action="store_true", help="跳过「拉真分片」的第三级校验（只验 m3u8 是否 200）")
     parser.add_argument("--carry-local", action="store_true",
                         help="沿用上次已验证的省专网线路（CI 用：境外 runner 探不到省网，重探会把主轨误杀成空）")
-    parser.add_argument("--no-watch", action="store_true",
-                        help="不检查上游新主机（默认会检查，只有真有新主机时才扫描）")
     parser.add_argument("--no-identity", action="store_true",
                         help="跳过探测前的出口身份校验（默认会校验，视角不对就中止）")
     args = parser.parse_args()
@@ -52,26 +49,12 @@ def main() -> int:
 
     sources = load_json(os.path.join(config_dir, "sources.json"))["sources"]
 
-    # 守望：上游若冒出第三台主机，本机构建时顺带扫掉；云端探不到省网会自动跳过。
-    # 没待扫任务时这一步零成本，不联网。
-    if not args.no_watch:
-        watch.scan_if_pending(root, log=log)
-
     channels = load_json(os.path.join(config_dir, "channels.json"))["channels"]
-    channels = watch.merge_pending_channels(root, channels)
 
     enabled = [s for s in sources if s.get("enabled", True)]
     if not enabled:
         print("没有可用上游，检查 config/sources.json", file=sys.stderr)
         return 2
-
-    pinned_path = os.path.join(config_dir, "pinned.json")
-    pinned = load_json(pinned_path)["channels"] if os.path.exists(pinned_path) else {}
-
-    # 官方 CDN 轨：默认读 verify3 的校验结果（超过 36 小时视为过期，宁可不注入也不注入死链）
-    official = pipeline.load_official(root)
-    if args.no_official:
-        official = []
 
     # 探活冷却。省网节点扛不住连跑：实测连着 4 次 48 并发的全量之后，
     # 222.85.69.6 整台 503（连根路径都不回），81.15 却一直正常。
@@ -115,8 +98,6 @@ def main() -> int:
         out_cap=args.out_cap,
         do_probe=not args.no_probe,
         refresh_refs=not args.no_refresh,
-        pinned=pinned,
-        official=official,
         do_verify=not args.no_verify,
         carry_local=args.carry_local,
     )
