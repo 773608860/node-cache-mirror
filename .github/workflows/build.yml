@@ -48,6 +48,11 @@ jobs:
         #                改成沿用上次已验证的线路
         run: python scripts/run.py --strict --carry-local --workers 16 --probe-cap 24 --out-cap 2
 
+      - name: Build pools
+        # 多运营商池：移动/联通清单在 runner 上一条都探不到（各自网内隔离），
+        # 所以这里只做格式整理和分发，不做验证。电信池由上面的 run.py 产出。
+        run: python scripts/pool.py build
+
       - name: Show report
         if: always()
         run: |
