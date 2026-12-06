@@ -85,7 +85,8 @@
       "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
       "format": "m3u",
       "weight": 3,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     },
     {
       "id": "fanmingming",
@@ -93,7 +94,8 @@
       "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
       "format": "m3u",
       "weight": 3,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     },
     {
       "id": "yuechan",
@@ -101,7 +103,8 @@
       "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
       "format": "m3u",
       "weight": 2,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     },
     {
       "id": "guovin",
@@ -109,7 +112,8 @@
       "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
       "format": "m3u",
       "weight": 2,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     },
     {
       "id": "ssili126",
@@ -117,7 +121,8 @@
       "url": "https://raw.githubusercontent.com/ssili126/tv/main/zbchannel.txt",
       "format": "txt",
       "weight": 2,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     },
     {
       "id": "wwb521",
@@ -125,7 +130,8 @@
       "url": "https://raw.githubusercontent.com/wwb521/live/refs/heads/main/tv.m3u",
       "format": "m3u",
       "weight": 1,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     },
     {
       "id": "iptv-org",
@@ -133,7 +139,8 @@
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "format": "m3u",
       "weight": 1,
-      "enabled": true
+      "enabled": false,
+      "note": "已停用：公网源一律不进产物（主流程只保留省专网），开着只会每次构建白抓 1.7 万条、白匹配 500 条候选再整批丢掉。留着条目备查，需要临时对比时手动置 true。"
     }
   ]
 }
