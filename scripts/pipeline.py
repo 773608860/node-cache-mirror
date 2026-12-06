@@ -308,26 +308,33 @@ def sort_key(rec: dict):
 CATCHUP_HOST = "222.85.69.6"
 
 
-def catchup_attrs(url: str) -> str:
+def catchup_attrs(url: str, style: str = "aptv") -> str:
     """给支持时移的线路挂上回看参数。
 
     只有 69.6 这台分发节点开了时移：在地址后加 playseek=起-止 会返回该时段的
     录像分片（实测 7 天前仍能拉到 60 多片，首个分片时间戳跟请求时刻对得上）。
-    参数按北京时间解释，所以模板用 {lutc:...}（本地时间）而不是 {utc:...}，
-    否则播放器按 UTC 填进去会整整错 8 小时。
+    参数按北京时间解释，所以必须是本地时间，不能用 UTC，否则整整错 8 小时。
+
+    两个客户端认的占位符不一样，只能按文件分开发：
+      APTV     ${(b)yyyyMMddHHmmss} / ${(e)yyyyMMddHHmmss}  （官方文档「回看参数」页）
+      LiveTV   {start} / {end}
+
+    特别注意 {lutc}：APTV 不认这个写法；LiveTV 里它代表「当前时刻」而不是节目时刻，
+    两边都拿不到正确时段——之前所有回看失败就是因为踩了这个。
 
     81.15 那台只是把 playseek 透传下去，返回的仍是实时流，所以不给它写，
     免得播放器显示一个点了没反应的「回看」按钮。
     """
     if CATCHUP_HOST not in url:
         return ""
-    sep = "&" if "?" in url else "?"
-    src = f"{url}{sep}playseek={{lutc:YmdHMS}}-{{lutcend:YmdHMS}}"
-    return f' catchup="default" catchup-days="7" catchup-source="{src}"'
+    if style == "app":
+        return ' catchup="append" catchup-source="&playseek={start}-{end}"'
+    return (' catchup="append" catchup-days="7"'
+            ' catchup-source="&playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"')
 
 
 def render_m3u(channels: list[dict], lines: dict[str, list[dict]],
-               logo_base: str, per_channel: int) -> str:
+               logo_base: str, per_channel: int, style: str = "aptv") -> str:
     # x-tvg-url 指向我们自建的裁剪版节目单（scripts/epg_build.py 产出）。
     # 历史那个 epg.112114.xyz 已停服，拉它只会白等超时。
     out = [f'#EXTM3U x-tvg-url="{EPG_PUBLIC}"']
@@ -345,7 +352,7 @@ def render_m3u(channels: list[dict], lines: dict[str, list[dict]],
             for rec in recs:
                 out.append(
                     f'#EXTINF:-1 tvg-id="{eid}" tvg-name="{ch["name"]}" '
-                    f'tvg-logo="{logo}" group-title="{group}"{catchup_attrs(rec["url"])},'
+                    f'tvg-logo="{logo}" group-title="{group}"{catchup_attrs(rec["url"], style)},'
                     f'{ch["title"]}'
                 )
                 out.append(rec["url"])
@@ -820,7 +827,7 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
         # 所以在它那里是「1 个频道 + 线路 1/2」，列表只出现一次。
         # 注意这跟 a/c 是两种客户端的两种吃法：APTV 按订阅源合并，同一个文件里
         # 的重名不会并，它必须拆成两份（a 主 + c 备），吃 f 反而会看到两个同名台。
-        "multi": render_m3u(channels, kept_local_track, logo_base, 2),
+        "multi": render_m3u(channels, kept_local_track, logo_base, 2, style="app"),
     }
     # 单线源：第 N 条线路单独一份，三份一起订阅才有多线路可选
     for n in (1, 2, 3):
