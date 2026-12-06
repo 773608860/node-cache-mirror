@@ -59,12 +59,12 @@
       "path": "config/src5.m3u",
       "format": "m3u",
       "weight": 5,
-      "enabled": true,
+      "enabled": false,
       "scope": "local",
       "op": "电信",
       "province": "河南",
       "probe": true,
-      "note": "上游出现第三台分发节点时，由 watch.py 自动反推模板并扫出来的号。台名未知，统一进「新增待认领」组，用户播一下报台名后归位。文件不存在时该源自动跳过。"
+      "note": "守望链路已停用（watch.py 已删除，CI 也不再跑）。此条目留作位置标记：若将来重新启用守望，把生成的清单写到 config/src5.m3u 再打开这里即可。"
     },
     {
       "id": "henan-yd",
