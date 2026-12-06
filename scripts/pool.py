@@ -183,7 +183,8 @@ def cmd_import(carrier: str, path: str) -> int:
 
 
 def render_m3u(pool: dict, logo_base: str) -> str:
-    out = [f'#EXTM3U x-tvg-url="{epg.EPG_URL}"']
+    # 同 pipeline.render_m3u：不再写 x-tvg-url，那个地址早已停服
+    out = ["#EXTM3U"]
     for group in pool["groups"]:
         for ch in pool["channels"]:
             if ch["group"] != group:
