@@ -176,9 +176,22 @@ def _hevc_sps(payload: bytes):
 
 
 def from_ts(data: bytes):
-    """从 TS/裸流里找第一个可解的视频 SPS，返回 (w, h, codec) 或 None。"""
+    """从 TS/裸流里找视频 SPS，返回 (w, h, codec) 或 None。
+
+    取「出现次数最多」的那个，而不是第一个。直播分片开头常残留上一个 GOP 甚至
+    上一套节目的 SPS，切台瞬间尤其容易混进来；按出现次数投票能压掉这种噪声，
+    次数打平时取像素面积大的（宁可报高不报低，避免把真 1080p 报成 720p）。
+    """
     if not data:
         return None
+    counts: dict[tuple, int] = {}
+    order: list[tuple] = []
+
+    def _hit(k) -> None:
+        counts[k] = counts.get(k, 0) + 1
+        if k not in order:
+            order.append(k)
+
     for nal in _split_nals(data):
         if len(nal) < 4:
             continue
@@ -187,7 +200,7 @@ def from_ts(data: bytes):
             try:
                 w, h = _h264_sps(nal[1:])
                 if 100 <= w <= 8000 and 100 <= h <= 5000:
-                    return (w, h, "h264")
+                    _hit((w, h, "h264"))
             except Exception:
                 pass
         # HEVC 的 NAL 头两字节，最高位必为 0
@@ -197,7 +210,9 @@ def from_ts(data: bytes):
                 try:
                     w, h = _hevc_sps(nal[2:])
                     if 100 <= w <= 8000 and 100 <= h <= 5000:
-                        return (w, h, "hevc")
+                        _hit((w, h, "hevc"))
                 except Exception:
                     pass
-    return None
+    if not order:
+        return None
+    return max(order, key=lambda k: (counts[k], k[0] * k[1]))
