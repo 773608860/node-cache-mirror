@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06 17:42",
+ "built_at": "2026-12-06 17:54",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -2226,7 +2226,7 @@
      "kind": "省专网",
      "ms": 263,
      "unprobed": false,
-     "verified": false,
+     "verified": true,
      "width": 0,
      "height": 0,
      "resolution": "",
@@ -6511,7 +6511,7 @@
      "kind": "省专网",
      "ms": 132,
      "unprobed": false,
-     "verified": false,
+     "verified": true,
      "width": 0,
      "height": 0,
      "resolution": "",
