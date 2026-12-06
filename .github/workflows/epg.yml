@@ -1,0 +1,53 @@
+name: EPG
+
+# 唯一需要每天跑的东西：节目单只裁 [-1 天, +3 天] 窗口，
+# 停更 4 天之后 epg.xml 里就没有当前时段的节目，播放器上所有台的节目单会整片变空
+# （看起来像源坏了，其实是节目单过期）。所以每天刷一次，只提交这两个文件。
+on:
+  schedule:
+    - cron: "0 23 * * *"   # UTC 23:00 = 北京时间 07:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build EPG
+        run: python scripts/epg_build.py
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/epg.xml output/epg.json
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "chore(epg): $(TZ=Asia/Shanghai date +%F\ %H:%M)"
+          git pull --no-rebase -X ours --no-edit origin "${GITHUB_REF_NAME}" || true
+          for i in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "ok ($i)"
+              break
+            fi
+            sleep $((i * 10))
+            git pull --no-rebase -X ours --no-edit origin "${GITHUB_REF_NAME}" || true
+          done
