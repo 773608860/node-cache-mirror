@@ -301,6 +301,27 @@ def sort_key(rec: dict):
             -rec["quality"], rec.get("ms", 99999))
 
 
+CATCHUP_HOST = "222.85.69.6"
+
+
+def catchup_attrs(url: str) -> str:
+    """给支持时移的线路挂上回看参数。
+
+    只有 69.6 这台分发节点开了时移：在地址后加 playseek=起-止 会返回该时段的
+    录像分片（实测 7 天前仍能拉到 60 多片，首个分片时间戳跟请求时刻对得上）。
+    参数按北京时间解释，所以模板用 {lutc:...}（本地时间）而不是 {utc:...}，
+    否则播放器按 UTC 填进去会整整错 8 小时。
+
+    81.15 那台只是把 playseek 透传下去，返回的仍是实时流，所以不给它写，
+    免得播放器显示一个点了没反应的「回看」按钮。
+    """
+    if CATCHUP_HOST not in url:
+        return ""
+    sep = "&" if "?" in url else "?"
+    src = f"{url}{sep}playseek={{lutc:YmdHMS}}-{{lutcend:YmdHMS}}"
+    return f' catchup="default" catchup-days="7" catchup-source="{src}"'
+
+
 def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict[str, str],
                logo_base: str, per_channel: int) -> str:
     out = [f'#EXTM3U x-tvg-url="{epg.EPG_URL}"']
@@ -317,7 +338,8 @@ def render_m3u(channels: list[dict], lines: dict[str, list[dict]], epg_ids: dict
             for rec in recs:
                 out.append(
                     f'#EXTINF:-1 tvg-id="{eid}" tvg-name="{ch["name"]}" '
-                    f'tvg-logo="{logo}" group-title="{group}",{ch["title"]}'
+                    f'tvg-logo="{logo}" group-title="{group}"{catchup_attrs(rec["url"])},'
+                    f'{ch["title"]}'
                 )
                 out.append(rec["url"])
     return "\n".join(out) + "\n"
