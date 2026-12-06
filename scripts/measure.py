@@ -64,7 +64,13 @@ def segment_check(url: str, timeout: float = 7.0, depth: int = 0) -> dict:
                 res["bps"] = max(res.get("bps", 0), _bw(target))
             rm = RESOLUTION_RE.search(target["attrs"])
             if rm:
-                res["w"], res["h"] = int(rm.group(1)), int(rm.group(2))
+                res["declared_res"] = "%sx%s" % (rm.group(1), rm.group(2))
+                # 只有 SPS 解不出来时才退而信声明。上游这个 RESOLUTION 普遍偏保守：
+                # CCTV-1、CCTV-2 的 master 写 1280x720，真实码流 SPS 是 1920x1080。
+                # 之前拿声明覆盖实测，结果把整个央视都误判成 720p。
+                if not res.get("parsed"):
+                    res["w"], res["h"] = int(rm.group(1)), int(rm.group(2))
+                    res["declared"] = True
                 res["declared"] = True
         return res
 
