@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06 16:32",
+  "updated": "2026-12-06 21:15",
   "pools": [
     {
       "carrier": "ct",
       "name": "河南电信",
       "file": "a.m3u",
-      "channels": 202,
-      "streams": 202,
+      "channels": 111,
+      "streams": 111,
       "verified": true,
       "supported": true,
       "note": "省专网 HTTP HLS，本机实测验证，含 7 天时移回看"

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-06 18:44",
+ "built_at": "2026-12-06 21:15",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -43,170 +43,6 @@
    ]
   },
   {
-   "name": "CCTV-2 财经",
-   "group": "央视",
-   "logo": "CCTV2.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 141,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/60/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 158,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342510,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-3 综艺",
-   "group": "央视",
-   "logo": "CCTV3.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 159,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4557326,
-     "bps_text": "4.6 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/80/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 190,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4564839,
-     "bps_text": "4.6 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-4 中文国际",
-   "group": "央视",
-   "logo": "CCTV4.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8",
-     "kind": "省专网",
-     "ms": 140,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/100/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 190,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359679,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-5 体育",
-   "group": "央视",
-   "logo": "CCTV5.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8",
-     "kind": "省专网",
-     "ms": 125,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4547325,
-     "bps_text": "4.5 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/120/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 204,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4547325,
-     "bps_text": "4.5 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
    "name": "CCTV-5+ 体育赛事",
    "group": "央视",
    "logo": "CCTV5+.png",
@@ -242,170 +78,6 @@
      "tier": "高清",
      "codec": "",
      "bps": 4558529,
-     "bps_text": "4.6 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-6 电影",
-   "group": "央视",
-   "logo": "CCTV6.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8",
-     "kind": "省专网",
-     "ms": 139,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4570679,
-     "bps_text": "4.6 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/140/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 190,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4570679,
-     "bps_text": "4.6 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-7 国防军事",
-   "group": "央视",
-   "logo": "CCTV7.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227084/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 121,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4368815,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/160/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 160,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4368815,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-8 电视剧",
-   "group": "央视",
-   "logo": "CCTV8.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8",
-     "kind": "省专网",
-     "ms": 107,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4358133,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/180/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 189,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4358133,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "CCTV-9 纪录",
-   "group": "央视",
-   "logo": "CCTV9.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227078/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 156,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4554458,
-     "bps_text": "4.6 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/200/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 174,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4554458,
      "bps_text": "4.6 Mbps",
      "source": "henan-n2"
     }
@@ -658,30 +330,6 @@
    ]
   },
   {
-   "name": "CCTV-16 奥林匹克",
-   "group": "央视",
-   "logo": "CCTV16.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8",
-     "kind": "省专网",
-     "ms": 153,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
    "name": "CCTV-17 农业农村",
    "group": "央视",
    "logo": "CCTV17.png",
@@ -723,15 +371,15 @@
    ]
   },
   {
-   "name": "CGTN 英语",
+   "name": "CCTV-2 财经",
    "group": "央视",
-   "logo": "CGTN.png",
+   "logo": "CCTV2.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227049/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 148,
+     "ms": 141,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -740,15 +388,15 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4369418,
+     "bps": 4359177,
      "bps_text": "4.4 Mbps",
      "source": "henan-dx"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/340/index.m3u8?icpid=dxrm1&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/60/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
-     "ms": 203,
+     "ms": 158,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -757,8 +405,295 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4369418,
+     "bps": 4342510,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-3 综艺",
+   "group": "央视",
+   "logo": "CCTV3.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227053/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 159,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4557326,
+     "bps_text": "4.6 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/80/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 190,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4564839,
+     "bps_text": "4.6 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-4 中文国际",
+   "group": "央视",
+   "logo": "CCTV4.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227050/index.m3u8",
+     "kind": "省专网",
+     "ms": 140,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
      "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/100/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 190,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359679,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-5 体育",
+   "group": "央视",
+   "logo": "CCTV5.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227047/index.m3u8",
+     "kind": "省专网",
+     "ms": 125,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4547325,
+     "bps_text": "4.5 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/120/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 204,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4547325,
+     "bps_text": "4.5 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-6 电影",
+   "group": "央视",
+   "logo": "CCTV6.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227046/index.m3u8",
+     "kind": "省专网",
+     "ms": 139,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4570679,
+     "bps_text": "4.6 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/140/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 190,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4570679,
+     "bps_text": "4.6 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-7 国防军事",
+   "group": "央视",
+   "logo": "CCTV7.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227084/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 121,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4368815,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/160/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 160,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4368815,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-8 电视剧",
+   "group": "央视",
+   "logo": "CCTV8.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227081/index.m3u8",
+     "kind": "省专网",
+     "ms": 107,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358133,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/180/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 189,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358133,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "CCTV-9 纪录",
+   "group": "央视",
+   "logo": "CCTV9.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227078/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 156,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4554458,
+     "bps_text": "4.6 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/200/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 174,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4554458,
+     "bps_text": "4.6 Mbps",
      "source": "henan-n2"
     }
    ]
@@ -805,42 +740,42 @@
    ]
   },
   {
-   "name": "CETV2",
+   "name": "CGTN 英语",
    "group": "央视",
-   "logo": "",
+   "logo": "CGTN.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227321/371217407.smil/index.m3u8?fmt=ts2hls&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 251,
+     "ms": 148,
      "unprobed": false,
      "verified": true,
-     "width": 720,
-     "height": 576,
-     "resolution": "720x576",
-     "declared": false,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4354048,
+     "bps": 4369418,
      "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
+     "source": "henan-dx"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/190022/index.m3u8?icpid=dxrm1",
+     "url": "http://222.85.81.15:6060/PLTV1/340/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
-     "ms": 193,
+     "ms": 203,
      "unprobed": false,
      "verified": true,
-     "width": 720,
-     "height": 576,
-     "resolution": "720x576",
-     "declared": false,
-     "tier": "低码",
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
      "codec": "",
-     "bps": 2470400,
-     "bps_text": "2.5 Mbps",
+     "bps": 4369418,
+     "bps_text": "4.4 Mbps",
      "source": "henan-n2"
     }
    ]
@@ -887,6 +822,129 @@
    ]
   },
   {
+   "name": "东南卫视",
+   "group": "卫视",
+   "logo": "东南卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227023/index.m3u8",
+     "kind": "省专网",
+     "ms": 141,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4360180,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227023/index.m3u8",
+     "kind": "省专网",
+     "ms": 168,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4360180,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "东方卫视",
+   "group": "卫视",
+   "logo": "东方卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227020/index.m3u8",
+     "kind": "省专网",
+     "ms": 122,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4374696,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227020/index.m3u8",
+     "kind": "省专网",
+     "ms": 130,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4374696,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "云南卫视",
+   "group": "卫视",
+   "logo": "云南卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227051/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 170,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4361852,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1320/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 211,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4361852,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
    "name": "北京卫视",
    "group": "卫视",
    "logo": "北京卫视.png",
@@ -913,211 +971,6 @@
      "url": "http://222.85.81.15:6060/PLTV1/1020/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
      "ms": 183,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "天津卫视",
-   "group": "卫视",
-   "logo": "天津卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227054/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 153,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4352156,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1300/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 233,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4352156,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河北卫视",
-   "group": "卫视",
-   "logo": "河北卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227027/index.m3u8",
-     "kind": "省专网",
-     "ms": 152,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227027/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 165,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "山西卫视",
-   "group": "卫视",
-   "logo": "山西卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227042/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 126,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4369423,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1460/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 214,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4369423,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "内蒙古卫视",
-   "group": "卫视",
-   "logo": "内蒙古卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227048/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 141,
-     "unprobed": false,
-     "verified": true,
-     "width": 720,
-     "height": 576,
-     "resolution": "720x576",
-     "declared": true,
-     "tier": "低码",
-     "codec": "",
-     "bps": 3145728,
-     "bps_text": "3.1 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1420/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 120,
-     "unprobed": false,
-     "verified": true,
-     "width": 720,
-     "height": 576,
-     "resolution": "720x576",
-     "declared": true,
-     "tier": "低码",
-     "codec": "",
-     "bps": 3145728,
-     "bps_text": "3.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "辽宁卫视",
-   "group": "卫视",
-   "logo": "辽宁卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227014/index.m3u8",
-     "kind": "省专网",
-     "ms": 144,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1120/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 176,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -1174,15 +1027,15 @@
    ]
   },
   {
-   "name": "黑龙江卫视",
+   "name": "四川卫视",
    "group": "卫视",
-   "logo": "黑龙江卫视.png",
+   "logo": "四川卫视.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227039/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227026/index.m3u8",
      "kind": "省专网",
-     "ms": 151,
+     "ms": 154,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -1191,15 +1044,56 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4342010,
-     "bps_text": "4.3 Mbps",
+     "bps": 4363386,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227026/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 190,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4363386,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "天津卫视",
+   "group": "卫视",
+   "logo": "天津卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227054/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 153,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4352156,
+     "bps_text": "4.4 Mbps",
      "source": "henan-dx"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1060/index.m3u8?icpid=dxrm1&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/1300/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
-     "ms": 215,
+     "ms": 233,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -1208,131 +1102,49 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4359344,
+     "bps": 4352156,
      "bps_text": "4.4 Mbps",
      "source": "henan-n2"
     }
    ]
   },
   {
-   "name": "东方卫视",
+   "name": "宁夏卫视",
    "group": "卫视",
-   "logo": "东方卫视.png",
+   "logo": "宁夏卫视.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227020/index.m3u8",
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227019/index.m3u8",
      "kind": "省专网",
-     "ms": 122,
+     "ms": 152,
      "unprobed": false,
      "verified": true,
      "width": 1920,
      "height": 1080,
      "resolution": "1920x1080",
      "declared": true,
-     "tier": "高清",
+     "tier": "低码",
      "codec": "",
-     "bps": 4374696,
-     "bps_text": "4.4 Mbps",
+     "bps": 3145728,
+     "bps_text": "3.1 Mbps",
      "source": "henan-n1"
     },
     {
      "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227020/index.m3u8",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227019/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 130,
+     "ms": 160,
      "unprobed": false,
      "verified": true,
      "width": 1920,
      "height": 1080,
      "resolution": "1920x1080",
      "declared": true,
-     "tier": "高清",
+     "tier": "低码",
      "codec": "",
-     "bps": 4374696,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "江苏卫视",
-   "group": "卫视",
-   "logo": "江苏卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227007/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 134,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227007/index.m3u8",
-     "kind": "省专网",
-     "ms": 162,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359511,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "浙江卫视",
-   "group": "卫视",
-   "logo": "浙江卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227008/index.m3u8",
-     "kind": "省专网",
-     "ms": 140,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227008/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 177,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
+     "bps": 3145728,
+     "bps_text": "3.1 Mbps",
      "source": "henan-dx"
     }
    ]
@@ -1379,88 +1191,6 @@
    ]
   },
   {
-   "name": "东南卫视",
-   "group": "卫视",
-   "logo": "东南卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227023/index.m3u8",
-     "kind": "省专网",
-     "ms": 141,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4360180,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227023/index.m3u8",
-     "kind": "省专网",
-     "ms": 168,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4360180,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "江西卫视",
-   "group": "卫视",
-   "logo": "江西卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227024/index.m3u8",
-     "kind": "省专网",
-     "ms": 105,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342177,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227024/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 112,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342177,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
    "name": "山东卫视",
    "group": "卫视",
    "logo": "山东卫视.png",
@@ -1502,15 +1232,15 @@
    ]
   },
   {
-   "name": "河南卫视",
+   "name": "山西卫视",
    "group": "卫视",
-   "logo": "河南卫视.png",
+   "logo": "山西卫视.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227042/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 137,
+     "ms": 126,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -1519,56 +1249,15 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4359010,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/580/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 176,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359010,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "湖北卫视",
-   "group": "卫视",
-   "logo": "湖北卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227057/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 130,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4358843,
+     "bps": 4369423,
      "bps_text": "4.4 Mbps",
      "source": "henan-dx"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1280/index.m3u8?icpid=dxrm1&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/1460/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
-     "ms": 186,
+     "ms": 214,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -1577,50 +1266,9 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4358843,
+     "bps": 4369423,
      "bps_text": "4.4 Mbps",
      "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "湖南卫视",
-   "group": "卫视",
-   "logo": "湖南卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227021/index.m3u8",
-     "kind": "省专网",
-     "ms": 130,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359004,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227021/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 144,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4358296,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
     }
    ]
   },
@@ -1707,416 +1355,6 @@
    ]
   },
   {
-   "name": "海南卫视",
-   "group": "卫视",
-   "logo": "海南卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227016/index.m3u8",
-     "kind": "省专网",
-     "ms": 116,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227016/index.m3u8",
-     "kind": "省专网",
-     "ms": 143,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "重庆卫视",
-   "group": "卫视",
-   "logo": "重庆卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227025/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 157,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1340/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 215,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "四川卫视",
-   "group": "卫视",
-   "logo": "四川卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227026/index.m3u8",
-     "kind": "省专网",
-     "ms": 154,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4363386,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227026/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 190,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4363386,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "贵州卫视",
-   "group": "卫视",
-   "logo": "贵州卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227001/index.m3u8",
-     "kind": "省专网",
-     "ms": 135,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4367760,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227001/index.m3u8",
-     "kind": "省专网",
-     "ms": 152,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4367760,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "云南卫视",
-   "group": "卫视",
-   "logo": "云南卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227051/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 170,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4361852,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1320/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 211,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4361852,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "西藏卫视",
-   "group": "卫视",
-   "logo": "西藏卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227006/index.m3u8",
-     "kind": "省专网",
-     "ms": 128,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4369720,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227006/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 165,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4369720,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "陕西卫视",
-   "group": "卫视",
-   "logo": "陕西卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227011/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 125,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4353339,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227011/index.m3u8",
-     "kind": "省专网",
-     "ms": 164,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4368514,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "甘肃卫视",
-   "group": "卫视",
-   "logo": "甘肃卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227013/index.m3u8",
-     "kind": "省专网",
-     "ms": 132,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342344,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1500/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 198,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342344,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "青海卫视",
-   "group": "卫视",
-   "logo": "青海卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227010/index.m3u8",
-     "kind": "省专网",
-     "ms": 120,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4369418,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227010/index.m3u8",
-     "kind": "省专网",
-     "ms": 146,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342348,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "宁夏卫视",
-   "group": "卫视",
-   "logo": "宁夏卫视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/TVOD/88888888/224/3221227019/index.m3u8",
-     "kind": "省专网",
-     "ms": 152,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "低码",
-     "codec": "",
-     "bps": 3145728,
-     "bps_text": "3.1 Mbps",
-     "source": "henan-n1"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227019/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 160,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "低码",
-     "codec": "",
-     "bps": 3145728,
-     "bps_text": "3.1 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
    "name": "新疆卫视",
    "group": "卫视",
    "logo": "新疆卫视.png",
@@ -2143,6 +1381,252 @@
      "url": "http://222.85.69.6/TVOD/88888888/224/3221227009/index.m3u8",
      "kind": "省专网",
      "ms": 157,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "江苏卫视",
+   "group": "卫视",
+   "logo": "江苏卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227007/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 134,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227007/index.m3u8",
+     "kind": "省专网",
+     "ms": 162,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359511,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "江西卫视",
+   "group": "卫视",
+   "logo": "江西卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227024/index.m3u8",
+     "kind": "省专网",
+     "ms": 105,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4342177,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227024/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 112,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4342177,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "河北卫视",
+   "group": "卫视",
+   "logo": "河北卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227027/index.m3u8",
+     "kind": "省专网",
+     "ms": 152,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227027/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 165,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "河南卫视",
+   "group": "卫视",
+   "logo": "河南卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8",
+     "kind": "省专网",
+     "ms": 137,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359010,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/580/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 176,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359010,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "浙江卫视",
+   "group": "卫视",
+   "logo": "浙江卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227008/index.m3u8",
+     "kind": "省专网",
+     "ms": 140,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227008/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 177,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "海南卫视",
+   "group": "卫视",
+   "logo": "海南卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227016/index.m3u8",
+     "kind": "省专网",
+     "ms": 116,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227016/index.m3u8",
+     "kind": "省专网",
+     "ms": 143,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -2199,6 +1683,416 @@
    ]
   },
   {
+   "name": "湖北卫视",
+   "group": "卫视",
+   "logo": "湖北卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227057/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 130,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358843,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1280/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 186,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358843,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "湖南卫视",
+   "group": "卫视",
+   "logo": "湖南卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227021/index.m3u8",
+     "kind": "省专网",
+     "ms": 130,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359004,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227021/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 144,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358296,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "甘肃卫视",
+   "group": "卫视",
+   "logo": "甘肃卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227013/index.m3u8",
+     "kind": "省专网",
+     "ms": 132,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4342344,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1500/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 198,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4342344,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "西藏卫视",
+   "group": "卫视",
+   "logo": "西藏卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227006/index.m3u8",
+     "kind": "省专网",
+     "ms": 128,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4369720,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227006/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 165,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4369720,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "贵州卫视",
+   "group": "卫视",
+   "logo": "贵州卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227001/index.m3u8",
+     "kind": "省专网",
+     "ms": 135,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4367760,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227001/index.m3u8",
+     "kind": "省专网",
+     "ms": 152,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4367760,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "辽宁卫视",
+   "group": "卫视",
+   "logo": "辽宁卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227014/index.m3u8",
+     "kind": "省专网",
+     "ms": 144,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1120/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 176,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "重庆卫视",
+   "group": "卫视",
+   "logo": "重庆卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227025/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 157,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1340/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 215,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "陕西卫视",
+   "group": "卫视",
+   "logo": "陕西卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227011/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 125,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4353339,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227011/index.m3u8",
+     "kind": "省专网",
+     "ms": 164,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4368514,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "青海卫视",
+   "group": "卫视",
+   "logo": "青海卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/TVOD/88888888/224/3221227010/index.m3u8",
+     "kind": "省专网",
+     "ms": 120,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4369418,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227010/index.m3u8",
+     "kind": "省专网",
+     "ms": 146,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4342348,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "黑龙江卫视",
+   "group": "卫视",
+   "logo": "黑龙江卫视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227039/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 151,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4342010,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1060/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 215,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359344,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
    "name": "兵团卫视",
    "group": "卫视",
    "logo": "兵团卫视.png",
@@ -2240,13 +2134,735 @@
    ]
   },
   {
-   "name": "河南都市频道",
+   "name": "大美河南",
    "group": "河南地市",
-   "logo": "河南都市频道.png",
+   "logo": "大美河南.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227000/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 120,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "低码",
+     "codec": "",
+     "bps": 3145728,
+     "bps_text": "3.1 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/560/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 207,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "低码",
+     "codec": "",
+     "bps": 3145728,
+     "bps_text": "3.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "安阳新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.81.15:6060/PLTV1/990160/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 257,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 9070400,
+     "bps_text": "9.1 Mbps",
+     "source": "henan-n2"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990158/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 212,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4670400,
+     "bps_text": "4.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "河南移动电视",
+   "group": "河南地市",
+   "logo": "河南移动电视.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227216/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 143,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4670400,
+     "bps_text": "4.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV2/10055/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 219,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4670400,
+     "bps_text": "4.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "环球旅游",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.81.15:6060/PLTV2/90027/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 199,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4881600,
+     "bps_text": "4.9 Mbps",
+     "source": "henan-n2"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 124,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4424166,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "郑州商都频道",
+   "group": "河南地市",
+   "logo": "郑州商都频道.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227028/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 169,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8666825,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1700/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 240,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673344,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "郑州妇女儿童",
+   "group": "河南地市",
+   "logo": "郑州妇女儿童.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227063/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 156,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8677612,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1760/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 197,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8695139,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "郑州文体旅游",
+   "group": "河南地市",
+   "logo": "郑州文体旅游.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227032/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 108,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8669058,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1720/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 252,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8672429,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "郑州新闻综合",
+   "group": "河南地市",
+   "logo": "郑州新闻综合.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227035/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 132,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8672686,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1680/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 168,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8667174,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "郑州豫剧频道",
+   "group": "河南地市",
+   "logo": "郑州豫剧频道.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227066/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 118,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8677078,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1740/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 177,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673187,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "郑州都市生活",
+   "group": "河南地市",
+   "logo": "郑州都市生活.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227060/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 130,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673187,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/1780/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 245,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673344,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "中华功夫",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8",
+     "kind": "省专网",
+     "ms": 155,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359177,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "信阳文旅频道",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226964/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 198,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4353283,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "信阳新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226967/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 174,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8659801,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "南阳新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226963/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 194,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673354,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "南阳科教",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226970/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 129,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8454502,
+     "bps_text": "8.5 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "周口公共频道",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226972/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 141,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673511,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "周口教育频道",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 167,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673521,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "周口新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 177,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8678854,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "商丘文体科教",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226976/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 115,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8470494,
+     "bps_text": "8.5 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "商丘新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226975/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 169,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8483766,
+     "bps_text": "8.5 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "平顶山教育台",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.81.15:6060/PLTV1/190015/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 242,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 9070400,
+     "bps_text": "9.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "开封文化旅游",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226981/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 141,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8672006,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "开封新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226968/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 141,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 8673521,
+     "bps_text": "8.7 Mbps",
+     "source": "henan-dx"
+    }
+   ]
+  },
+  {
+   "name": "武术世界",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
      "ms": 137,
      "unprobed": false,
@@ -2257,15 +2873,15 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
+     "bps": 4342510,
+     "bps_text": "4.3 Mbps",
      "source": "henan-dx"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/600/index.m3u8?icpid=dxrm1&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/860/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
-     "ms": 220,
+     "ms": 160,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -2274,7 +2890,195 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4359344,
+     "bps": 4342510,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "河南乡村频道",
+   "group": "河南地市",
+   "logo": "河南乡村频道.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226986/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 136,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359171,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/780/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 174,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359010,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "河南公共频道",
+   "group": "河南地市",
+   "logo": "河南公共频道.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226989/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 161,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4361350,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/760/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 173,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4369569,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "河南戏曲频道",
+   "group": "河南地市",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8",
+     "kind": "省专网",
+     "ms": 134,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4359673,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-n1"
+    }
+   ]
+  },
+  {
+   "name": "河南新闻频道",
+   "group": "河南地市",
+   "logo": "河南新闻频道.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226997/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 134,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4348702,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/720/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 153,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4348702,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "河南欢腾购物",
+   "group": "河南地市",
+   "logo": "河南欢腾购物.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226983/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 145,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358843,
+     "bps_text": "4.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/740/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 248,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": true,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4358843,
      "bps_text": "4.4 Mbps",
      "source": "henan-n2"
     }
@@ -2363,136 +3167,13 @@
    ]
   },
   {
-   "name": "河南新闻频道",
+   "name": "河南都市频道",
    "group": "河南地市",
-   "logo": "河南新闻频道.png",
+   "logo": "河南都市频道.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226997/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 134,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4348702,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/720/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 153,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4348702,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河南公共频道",
-   "group": "河南地市",
-   "logo": "河南公共频道.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226989/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 161,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4361350,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/760/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 173,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4369569,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河南乡村频道",
-   "group": "河南地市",
-   "logo": "河南乡村频道.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226986/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 136,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359171,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/780/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 174,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359010,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河南电视剧频道",
-   "group": "河南地市",
-   "logo": "河南电视剧频道.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226971/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226974/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
      "ms": 137,
      "unprobed": false,
@@ -2503,15 +3184,15 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4369418,
+     "bps": 4359344,
      "bps_text": "4.4 Mbps",
      "source": "henan-dx"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/660/index.m3u8?icpid=dxrm1&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/600/index.m3u8?icpid=dxrm1&servicetype=1",
      "kind": "省专网",
-     "ms": 244,
+     "ms": 220,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -2520,402 +3201,9 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4369418,
+     "bps": 4359344,
      "bps_text": "4.4 Mbps",
      "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河南欢腾购物",
-   "group": "河南地市",
-   "logo": "河南欢腾购物.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226983/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 145,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4358843,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/740/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 248,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4358843,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河南移动电视",
-   "group": "河南地市",
-   "logo": "河南移动电视.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227216/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 143,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4670400,
-     "bps_text": "4.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV2/10055/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 219,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4670400,
-     "bps_text": "4.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "大美河南",
-   "group": "河南地市",
-   "logo": "大美河南.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227000/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 120,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "低码",
-     "codec": "",
-     "bps": 3145728,
-     "bps_text": "3.1 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/560/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 207,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "低码",
-     "codec": "",
-     "bps": 3145728,
-     "bps_text": "3.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州新闻综合",
-   "group": "河南地市",
-   "logo": "郑州新闻综合.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227035/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 132,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8672686,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1680/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 168,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8667174,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州商都频道",
-   "group": "河南地市",
-   "logo": "郑州商都频道.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227028/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 169,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8666825,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1700/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 240,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673344,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州文体旅游",
-   "group": "河南地市",
-   "logo": "郑州文体旅游.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227032/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 108,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8669058,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1720/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 252,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8672429,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州豫剧频道",
-   "group": "河南地市",
-   "logo": "郑州豫剧频道.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227066/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 118,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8677078,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1740/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 177,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673187,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州妇女儿童",
-   "group": "河南地市",
-   "logo": "郑州妇女儿童.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227063/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 156,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8677612,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1760/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 197,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8695139,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州都市生活",
-   "group": "河南地市",
-   "logo": "郑州都市生活.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227060/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 130,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673187,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/1780/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 245,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673344,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "河南戏曲频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8",
-     "kind": "省专网",
-     "ms": 134,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359673,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
     }
    ]
   },
@@ -2944,15 +3232,15 @@
    ]
   },
   {
-   "name": "开封文化旅游",
+   "name": "漯河新闻综合",
    "group": "河南地市",
    "logo": "",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226981/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221226965/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 141,
+     "ms": 137,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -2961,31 +3249,7 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 8672006,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "开封新闻综合",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226968/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 141,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673521,
+     "bps": 8685775,
      "bps_text": "8.7 Mbps",
      "source": "henan-dx"
     }
@@ -3040,15 +3304,15 @@
    ]
   },
   {
-   "name": "漯河新闻综合",
+   "name": "郑州城市频道",
    "group": "河南地市",
    "logo": "",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226965/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/1920/index.m3u8?icpid=dxrm1",
      "kind": "省专网",
-     "ms": 137,
+     "ms": 236,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -3057,22 +3321,22 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 8685775,
+     "bps": 8676149,
      "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
+     "source": "henan-n2"
     }
    ]
   },
   {
-   "name": "南阳新闻综合",
+   "name": "郑州文化旅游",
    "group": "河南地市",
    "logo": "",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226963/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/1820/index.m3u8?icpid=dxrm1",
      "kind": "省专网",
-     "ms": 194,
+     "ms": 185,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -3081,22 +3345,22 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 8673354,
+     "bps": 8667504,
      "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
+     "source": "henan-n2"
     }
    ]
   },
   {
-   "name": "南阳科教",
+   "name": "郑州文旅频道",
    "group": "河南地市",
    "logo": "",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226970/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1",
      "kind": "省专网",
-     "ms": 129,
+     "ms": 261,
      "unprobed": false,
      "verified": true,
      "width": 1920,
@@ -3105,201 +3369,33 @@
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 8454502,
-     "bps_text": "8.5 Mbps",
-     "source": "henan-dx"
+     "bps": 4347341,
+     "bps_text": "4.3 Mbps",
+     "source": "henan-n2"
     }
    ]
   },
   {
-   "name": "商丘公共频道",
+   "name": "郑州科教频道",
    "group": "河南地市",
    "logo": "",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226962/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1",
      "kind": "省专网",
-     "ms": 169,
+     "ms": 219,
      "unprobed": false,
      "verified": true,
-     "width": 720,
-     "height": 576,
-     "resolution": "720x576",
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
      "declared": true,
      "tier": "高清",
      "codec": "",
-     "bps": 4355545,
+     "bps": 4357821,
      "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "商丘文体科教",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226976/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 115,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8470494,
-     "bps_text": "8.5 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "商丘新闻综合",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226975/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 169,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8483766,
-     "bps_text": "8.5 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "信阳文旅频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226964/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 198,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4353283,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "信阳新闻综合",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226967/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 174,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8659801,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "周口公共频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226972/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 141,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673511,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "周口教育频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226969/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 167,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8673521,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "周口新闻综合",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226959/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 177,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8678854,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-dx"
+     "source": "henan-n2"
     }
    ]
   },
@@ -3352,333 +3448,42 @@
    ]
   },
   {
-   "name": "梨园频道",
-   "group": "河南地市",
-   "logo": "",
+   "name": "CCTV-16 奥林匹克4K",
+   "group": "4K/8K",
+   "logo": "CCTV16.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221226996/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 130,
+     "ms": 182,
      "unprobed": false,
      "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
      "declared": true,
-     "tier": "高清",
+     "tier": "4K 级",
      "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-extra"
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/840/index.m3u8?icpid=dxrm1&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/890073/index.m3u8?icpid=dxrm2&servicetype=1",
      "kind": "省专网",
-     "ms": 180,
+     "ms": 177,
      "unprobed": false,
      "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
      "declared": true,
-     "tier": "高清",
+     "tier": "4K 级",
      "codec": "",
-     "bps": 4359344,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "武术世界",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 137,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342510,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/860/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 160,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4342510,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "环球旅游",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV2/90027/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 199,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4881600,
-     "bps_text": "4.9 Mbps",
-     "source": "henan-n2"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227192/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 124,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4424166,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-dx"
-    }
-   ]
-  },
-  {
-   "name": "中华功夫",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227003/index.m3u8",
-     "kind": "省专网",
-     "ms": 155,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4359177,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n1"
-    }
-   ]
-  },
-  {
-   "name": "郑州文化旅游",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/1820/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 185,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8667504,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州科教频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 219,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4357821,
-     "bps_text": "4.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州文旅频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 261,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4347341,
-     "bps_text": "4.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州城市频道",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/1920/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 236,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8676149,
-     "bps_text": "8.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "郑州文旅",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/1980/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 223,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": true,
-     "tier": "高清",
-     "codec": "",
-     "bps": 8486219,
-     "bps_text": "8.5 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "安阳新闻综合",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/990160/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 257,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 9070400,
-     "bps_text": "9.1 Mbps",
-     "source": "henan-n2"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990158/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 212,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4670400,
-     "bps_text": "4.7 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "平顶山教育台",
-   "group": "河南地市",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.81.15:6060/PLTV1/190015/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 242,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 9070400,
-     "bps_text": "9.1 Mbps",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
      "source": "henan-n2"
     }
    ]
@@ -3725,15 +3530,138 @@
    ]
   },
   {
-   "name": "CCTV-16 奥林匹克4K",
+   "name": "东方卫视 4K",
    "group": "4K/8K",
-   "logo": "CCTV16.png",
+   "logo": "东方卫视4K.png",
    "lines": [
     {
      "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1",
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?icpid=88888888&servicetype=1",
      "kind": "省专网",
-     "ms": 182,
+     "ms": 166,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23419686,
+     "bps_text": "23.4 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990144/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 183,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23317715,
+     "bps_text": "23.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "四川卫视 4K",
+   "group": "4K/8K",
+   "logo": "四川卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227333/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 132,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": false,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23335813,
+     "bps_text": "23.3 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990149/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 219,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23358473,
+     "bps_text": "23.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "多彩文体4K",
+   "group": "4K/8K",
+   "logo": "",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 161,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4670400,
+     "bps_text": "4.7 Mbps",
+     "source": "henan-extra"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/90011/index.m3u8?icpid=dxrm1&servicetype=1",
+     "kind": "省专网",
+     "ms": 208,
+     "unprobed": false,
+     "verified": true,
+     "width": 1920,
+     "height": 1080,
+     "resolution": "1920x1080",
+     "declared": false,
+     "tier": "高清",
+     "codec": "",
+     "bps": 4670400,
+     "bps_text": "4.7 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "天津卫视 4K",
+   "group": "4K/8K",
+   "logo": "天津卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 102,
      "unprobed": false,
      "verified": true,
      "width": 3840,
@@ -3748,9 +3676,337 @@
     },
     {
      "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/890073/index.m3u8?icpid=dxrm2&servicetype=1",
+     "url": "http://222.85.81.15:6060/PLTV1/990179/index.m3u8?icpid=dxrm1",
      "kind": "省专网",
-     "ms": 177,
+     "ms": 244,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "山东卫视 4K",
+   "group": "4K/8K",
+   "logo": "山东卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 166,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23462851,
+     "bps_text": "23.5 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990147/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 204,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23194688,
+     "bps_text": "23.2 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "江苏卫视 4K",
+   "group": "4K/8K",
+   "logo": "江苏卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 133,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23332705,
+     "bps_text": "23.3 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990145/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 233,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23381033,
+     "bps_text": "23.4 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "江西卫视 4K",
+   "group": "4K/8K",
+   "logo": "江西卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 136,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-extra"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990181/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 263,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "浙江卫视 4K",
+   "group": "4K/8K",
+   "logo": "浙江卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 149,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23342230,
+     "bps_text": "23.3 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990146/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 233,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23332153,
+     "bps_text": "23.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "湖南卫视 4K",
+   "group": "4K/8K",
+   "logo": "湖南卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 195,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23988499,
+     "bps_text": "24.0 Mbps",
+     "source": "henan-dx"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990148/index.m3u8?icpid=dxrm2&servicetype=1",
+     "kind": "省专网",
+     "ms": 252,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 23318918,
+     "bps_text": "23.3 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "贵州卫视 4K",
+   "group": "4K/8K",
+   "logo": "贵州卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 146,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-extra"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990183/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 235,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "辽宁卫视 4K",
+   "group": "4K/8K",
+   "logo": "辽宁卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 142,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-extra"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990180/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 250,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-n2"
+    }
+   ]
+  },
+  {
+   "name": "重庆卫视 4K",
+   "group": "4K/8K",
+   "logo": "重庆卫视4K.png",
+   "lines": [
+    {
+     "n": 1,
+     "url": "http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1",
+     "kind": "省专网",
+     "ms": 122,
+     "unprobed": false,
+     "verified": true,
+     "width": 3840,
+     "height": 2160,
+     "resolution": "3840x2160",
+     "declared": true,
+     "tier": "4K 级",
+     "codec": "",
+     "bps": 40081600,
+     "bps_text": "40.1 Mbps",
+     "source": "henan-extra"
+    },
+    {
+     "n": 2,
+     "url": "http://222.85.81.15:6060/PLTV1/990182/index.m3u8?icpid=dxrm1",
+     "kind": "省专网",
+     "ms": 255,
      "unprobed": false,
      "verified": true,
      "width": 3840,
@@ -3850,498 +4106,6 @@
      "codec": "",
      "bps": 40081600,
      "bps_text": "40.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "浙江卫视 4K",
-   "group": "4K/8K",
-   "logo": "浙江卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 149,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23342230,
-     "bps_text": "23.3 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990146/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 233,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23332153,
-     "bps_text": "23.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "东方卫视 4K",
-   "group": "4K/8K",
-   "logo": "东方卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 166,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23419686,
-     "bps_text": "23.4 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990144/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 183,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23317715,
-     "bps_text": "23.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "湖南卫视 4K",
-   "group": "4K/8K",
-   "logo": "湖南卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 195,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23988499,
-     "bps_text": "24.0 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990148/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 252,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23318918,
-     "bps_text": "23.3 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "江苏卫视 4K",
-   "group": "4K/8K",
-   "logo": "江苏卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 133,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23332705,
-     "bps_text": "23.3 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990145/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 233,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23381033,
-     "bps_text": "23.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "山东卫视 4K",
-   "group": "4K/8K",
-   "logo": "山东卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 166,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23462851,
-     "bps_text": "23.5 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990147/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 204,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23194688,
-     "bps_text": "23.2 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "四川卫视 4K",
-   "group": "4K/8K",
-   "logo": "四川卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227333/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 132,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": false,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23335813,
-     "bps_text": "23.3 Mbps",
-     "source": "henan-dx"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990149/index.m3u8?icpid=dxrm2&servicetype=1",
-     "kind": "省专网",
-     "ms": 219,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 23358473,
-     "bps_text": "23.4 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "贵州卫视 4K",
-   "group": "4K/8K",
-   "logo": "贵州卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 146,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-extra"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990183/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 235,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "天津卫视 4K",
-   "group": "4K/8K",
-   "logo": "天津卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 102,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-extra"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990179/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 244,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "江西卫视 4K",
-   "group": "4K/8K",
-   "logo": "江西卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 136,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-extra"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990181/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 263,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "辽宁卫视 4K",
-   "group": "4K/8K",
-   "logo": "辽宁卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 142,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-extra"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990180/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 250,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "重庆卫视 4K",
-   "group": "4K/8K",
-   "logo": "重庆卫视4K.png",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 122,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-extra"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/990182/index.m3u8?icpid=dxrm1",
-     "kind": "省专网",
-     "ms": 255,
-     "unprobed": false,
-     "verified": true,
-     "width": 3840,
-     "height": 2160,
-     "resolution": "3840x2160",
-     "declared": true,
-     "tier": "4K 级",
-     "codec": "",
-     "bps": 40081600,
-     "bps_text": "40.1 Mbps",
-     "source": "henan-n2"
-    }
-   ]
-  },
-  {
-   "name": "多彩文体4K",
-   "group": "4K/8K",
-   "logo": "",
-   "lines": [
-    {
-     "n": 1,
-     "url": "http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1",
-     "kind": "省专网",
-     "ms": 161,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4670400,
-     "bps_text": "4.7 Mbps",
-     "source": "henan-extra"
-    },
-    {
-     "n": 2,
-     "url": "http://222.85.81.15:6060/PLTV1/90011/index.m3u8?icpid=dxrm1&servicetype=1",
-     "kind": "省专网",
-     "ms": 208,
-     "unprobed": false,
-     "verified": true,
-     "width": 1920,
-     "height": 1080,
-     "resolution": "1920x1080",
-     "declared": false,
-     "tier": "高清",
-     "codec": "",
-     "bps": 4670400,
-     "bps_text": "4.7 Mbps",
      "source": "henan-n2"
     }
    ]
