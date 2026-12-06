@@ -1,0 +1,1285 @@
+{
+ "version": 1,
+ "logo_base": "https://raw.githubusercontent.com/fanmingming/live/main/tv/",
+ "groups": [
+  "央视",
+  "4K/8K",
+  "卫视",
+  "河南地市"
+ ],
+ "channels": [
+  {
+   "name": "CCTV1",
+   "title": "CCTV-1 综合",
+   "group": "央视",
+   "logo": "CCTV1.png",
+   "aliases": [
+    "cctv1",
+    "cctv-1",
+    "cctv1综合",
+    "央视一套",
+    "一套"
+   ]
+  },
+  {
+   "name": "CCTV2",
+   "title": "CCTV-2 财经",
+   "group": "央视",
+   "logo": "CCTV2.png",
+   "aliases": [
+    "cctv2",
+    "cctv-2",
+    "cctv2财经",
+    "央视二套"
+   ]
+  },
+  {
+   "name": "CCTV3",
+   "title": "CCTV-3 综艺",
+   "group": "央视",
+   "logo": "CCTV3.png",
+   "aliases": [
+    "cctv3",
+    "cctv-3",
+    "cctv3综艺"
+   ]
+  },
+  {
+   "name": "CCTV4",
+   "title": "CCTV-4 中文国际",
+   "group": "央视",
+   "logo": "CCTV4.png",
+   "aliases": [
+    "cctv4",
+    "cctv-4",
+    "cctv4中文国际",
+    "cctv4欧洲",
+    "cctv4美洲"
+   ]
+  },
+  {
+   "name": "CCTV5",
+   "title": "CCTV-5 体育",
+   "group": "央视",
+   "logo": "CCTV5.png",
+   "aliases": [
+    "cctv5",
+    "cctv-5",
+    "cctv5体育"
+   ]
+  },
+  {
+   "name": "CCTV5P",
+   "title": "CCTV-5+ 体育赛事",
+   "group": "央视",
+   "logo": "CCTV5+.png",
+   "aliases": [
+    "cctv5+",
+    "cctv5p",
+    "cctv5＋",
+    "cctv5plus",
+    "体育赛事",
+    "cctv5+体育赛事"
+   ]
+  },
+  {
+   "name": "CCTV6",
+   "title": "CCTV-6 电影",
+   "group": "央视",
+   "logo": "CCTV6.png",
+   "aliases": [
+    "cctv6",
+    "cctv-6",
+    "cctv6电影"
+   ]
+  },
+  {
+   "name": "CCTV7",
+   "title": "CCTV-7 国防军事",
+   "group": "央视",
+   "logo": "CCTV7.png",
+   "aliases": [
+    "cctv7",
+    "cctv-7",
+    "cctv7国防军事",
+    "cctv7军事"
+   ]
+  },
+  {
+   "name": "CCTV8",
+   "title": "CCTV-8 电视剧",
+   "group": "央视",
+   "logo": "CCTV8.png",
+   "aliases": [
+    "cctv8",
+    "cctv-8",
+    "cctv8电视剧"
+   ]
+  },
+  {
+   "name": "CCTV9",
+   "title": "CCTV-9 纪录",
+   "group": "央视",
+   "logo": "CCTV9.png",
+   "aliases": [
+    "cctv9",
+    "cctv-9",
+    "cctv9纪录",
+    "cctv9记录"
+   ]
+  },
+  {
+   "name": "CCTV10",
+   "title": "CCTV-10 科教",
+   "group": "央视",
+   "logo": "CCTV10.png",
+   "aliases": [
+    "cctv10",
+    "cctv-10",
+    "cctv10科教"
+   ]
+  },
+  {
+   "name": "CCTV11",
+   "title": "CCTV-11 戏曲",
+   "group": "央视",
+   "logo": "CCTV11.png",
+   "aliases": [
+    "cctv11",
+    "cctv-11",
+    "cctv11戏曲"
+   ]
+  },
+  {
+   "name": "CCTV12",
+   "title": "CCTV-12 社会与法",
+   "group": "央视",
+   "logo": "CCTV12.png",
+   "aliases": [
+    "cctv12",
+    "cctv-12",
+    "cctv12社会与法"
+   ]
+  },
+  {
+   "name": "CCTV13",
+   "title": "CCTV-13 新闻",
+   "group": "央视",
+   "logo": "CCTV13.png",
+   "aliases": [
+    "cctv13",
+    "cctv-13",
+    "cctv13新闻"
+   ]
+  },
+  {
+   "name": "CCTV14",
+   "title": "CCTV-14 少儿",
+   "group": "央视",
+   "logo": "CCTV14.png",
+   "aliases": [
+    "cctv14",
+    "cctv-14",
+    "cctv14少儿"
+   ]
+  },
+  {
+   "name": "CCTV15",
+   "title": "CCTV-15 音乐",
+   "group": "央视",
+   "logo": "CCTV15.png",
+   "aliases": [
+    "cctv15",
+    "cctv-15",
+    "cctv15音乐"
+   ]
+  },
+  {
+   "name": "CCTV16",
+   "title": "CCTV-16 奥林匹克",
+   "group": "央视",
+   "logo": "CCTV16.png",
+   "aliases": [
+    "cctv16",
+    "cctv-16",
+    "cctv16奥林匹克",
+    "奥林匹克频道"
+   ]
+  },
+  {
+   "name": "CCTV17",
+   "title": "CCTV-17 农业农村",
+   "group": "央视",
+   "logo": "CCTV17.png",
+   "aliases": [
+    "cctv17",
+    "cctv-17",
+    "cctv17农业农村",
+    "cctv17农业"
+   ]
+  },
+  {
+   "name": "CGTN",
+   "title": "CGTN 英语",
+   "group": "央视",
+   "logo": "CGTN.png",
+   "aliases": [
+    "cgtn",
+    "cgtn英语",
+    "中国国际电视台",
+    "cgtn主频道"
+   ]
+  },
+  {
+   "name": "CGTNDOC",
+   "title": "CGTN 纪录",
+   "group": "央视",
+   "logo": "CGTN纪录.png",
+   "aliases": [
+    "cgtn纪录",
+    "cgtn记录",
+    "cgtndoc",
+    "cgtndocumentary",
+    "cgtn纪录频道"
+   ]
+  },
+  {
+   "name": "CETV1",
+   "title": "CETV1",
+   "group": "央视",
+   "logo": "",
+   "aliases": [
+    "CETV1"
+   ]
+  },
+  {
+   "name": "CETV2",
+   "title": "CETV2",
+   "group": "央视",
+   "logo": "",
+   "aliases": []
+  },
+  {
+   "name": "CETV4",
+   "title": "CETV4",
+   "group": "央视",
+   "logo": "",
+   "aliases": []
+  },
+  {
+   "name": "北京卫视",
+   "title": "北京卫视",
+   "group": "卫视",
+   "logo": "北京卫视.png",
+   "aliases": [
+    "北京卫视",
+    "北京",
+    "北京卫视高清"
+   ]
+  },
+  {
+   "name": "天津卫视",
+   "title": "天津卫视",
+   "group": "卫视",
+   "logo": "天津卫视.png",
+   "aliases": [
+    "天津卫视",
+    "天津"
+   ]
+  },
+  {
+   "name": "河北卫视",
+   "title": "河北卫视",
+   "group": "卫视",
+   "logo": "河北卫视.png",
+   "aliases": [
+    "河北卫视",
+    "河北"
+   ]
+  },
+  {
+   "name": "山西卫视",
+   "title": "山西卫视",
+   "group": "卫视",
+   "logo": "山西卫视.png",
+   "aliases": [
+    "山西卫视",
+    "山西"
+   ]
+  },
+  {
+   "name": "内蒙古卫视",
+   "title": "内蒙古卫视",
+   "group": "卫视",
+   "logo": "内蒙古卫视.png",
+   "aliases": [
+    "内蒙古卫视",
+    "内蒙古",
+    "内蒙卫视"
+   ]
+  },
+  {
+   "name": "辽宁卫视",
+   "title": "辽宁卫视",
+   "group": "卫视",
+   "logo": "辽宁卫视.png",
+   "aliases": [
+    "辽宁卫视",
+    "辽宁"
+   ]
+  },
+  {
+   "name": "吉林卫视",
+   "title": "吉林卫视",
+   "group": "卫视",
+   "logo": "吉林卫视.png",
+   "aliases": [
+    "吉林卫视",
+    "吉林"
+   ]
+  },
+  {
+   "name": "黑龙江卫视",
+   "title": "黑龙江卫视",
+   "group": "卫视",
+   "logo": "黑龙江卫视.png",
+   "aliases": [
+    "黑龙江卫视",
+    "黑龙江",
+    "龙江卫视"
+   ]
+  },
+  {
+   "name": "东方卫视",
+   "title": "东方卫视",
+   "group": "卫视",
+   "logo": "东方卫视.png",
+   "aliases": [
+    "东方卫视",
+    "上海东方卫视",
+    "上海卫视",
+    "东方"
+   ]
+  },
+  {
+   "name": "江苏卫视",
+   "title": "江苏卫视",
+   "group": "卫视",
+   "logo": "江苏卫视.png",
+   "aliases": [
+    "江苏卫视",
+    "江苏"
+   ]
+  },
+  {
+   "name": "浙江卫视",
+   "title": "浙江卫视",
+   "group": "卫视",
+   "logo": "浙江卫视.png",
+   "aliases": [
+    "浙江卫视",
+    "浙江"
+   ]
+  },
+  {
+   "name": "安徽卫视",
+   "title": "安徽卫视",
+   "group": "卫视",
+   "logo": "安徽卫视.png",
+   "aliases": [
+    "安徽卫视",
+    "安徽"
+   ]
+  },
+  {
+   "name": "东南卫视",
+   "title": "东南卫视",
+   "group": "卫视",
+   "logo": "东南卫视.png",
+   "aliases": [
+    "东南卫视",
+    "福建东南",
+    "福建卫视",
+    "东南"
+   ]
+  },
+  {
+   "name": "江西卫视",
+   "title": "江西卫视",
+   "group": "卫视",
+   "logo": "江西卫视.png",
+   "aliases": [
+    "江西卫视",
+    "江西"
+   ]
+  },
+  {
+   "name": "山东卫视",
+   "title": "山东卫视",
+   "group": "卫视",
+   "logo": "山东卫视.png",
+   "aliases": [
+    "山东卫视",
+    "山东"
+   ]
+  },
+  {
+   "name": "河南卫视",
+   "title": "河南卫视",
+   "group": "卫视",
+   "logo": "河南卫视.png",
+   "aliases": [
+    "河南卫视",
+    "河南"
+   ]
+  },
+  {
+   "name": "湖北卫视",
+   "title": "湖北卫视",
+   "group": "卫视",
+   "logo": "湖北卫视.png",
+   "aliases": [
+    "湖北卫视",
+    "湖北"
+   ]
+  },
+  {
+   "name": "湖南卫视",
+   "title": "湖南卫视",
+   "group": "卫视",
+   "logo": "湖南卫视.png",
+   "aliases": [
+    "湖南卫视",
+    "湖南"
+   ]
+  },
+  {
+   "name": "广东卫视",
+   "title": "广东卫视",
+   "group": "卫视",
+   "logo": "广东卫视.png",
+   "aliases": [
+    "广东卫视",
+    "广东"
+   ]
+  },
+  {
+   "name": "广西卫视",
+   "title": "广西卫视",
+   "group": "卫视",
+   "logo": "广西卫视.png",
+   "aliases": [
+    "广西卫视",
+    "广西"
+   ]
+  },
+  {
+   "name": "海南卫视",
+   "title": "海南卫视",
+   "group": "卫视",
+   "logo": "海南卫视.png",
+   "aliases": [
+    "海南卫视",
+    "海南",
+    "旅游卫视"
+   ]
+  },
+  {
+   "name": "重庆卫视",
+   "title": "重庆卫视",
+   "group": "卫视",
+   "logo": "重庆卫视.png",
+   "aliases": [
+    "重庆卫视",
+    "重庆"
+   ]
+  },
+  {
+   "name": "四川卫视",
+   "title": "四川卫视",
+   "group": "卫视",
+   "logo": "四川卫视.png",
+   "aliases": [
+    "四川卫视",
+    "四川"
+   ]
+  },
+  {
+   "name": "贵州卫视",
+   "title": "贵州卫视",
+   "group": "卫视",
+   "logo": "贵州卫视.png",
+   "aliases": [
+    "贵州卫视",
+    "贵州"
+   ]
+  },
+  {
+   "name": "云南卫视",
+   "title": "云南卫视",
+   "group": "卫视",
+   "logo": "云南卫视.png",
+   "aliases": [
+    "云南卫视",
+    "云南"
+   ]
+  },
+  {
+   "name": "西藏卫视",
+   "title": "西藏卫视",
+   "group": "卫视",
+   "logo": "西藏卫视.png",
+   "aliases": [
+    "西藏卫视",
+    "西藏"
+   ]
+  },
+  {
+   "name": "陕西卫视",
+   "title": "陕西卫视",
+   "group": "卫视",
+   "logo": "陕西卫视.png",
+   "aliases": [
+    "陕西卫视",
+    "陕西"
+   ]
+  },
+  {
+   "name": "甘肃卫视",
+   "title": "甘肃卫视",
+   "group": "卫视",
+   "logo": "甘肃卫视.png",
+   "aliases": [
+    "甘肃卫视",
+    "甘肃"
+   ]
+  },
+  {
+   "name": "青海卫视",
+   "title": "青海卫视",
+   "group": "卫视",
+   "logo": "青海卫视.png",
+   "aliases": [
+    "青海卫视",
+    "青海"
+   ]
+  },
+  {
+   "name": "宁夏卫视",
+   "title": "宁夏卫视",
+   "group": "卫视",
+   "logo": "宁夏卫视.png",
+   "aliases": [
+    "宁夏卫视",
+    "宁夏"
+   ]
+  },
+  {
+   "name": "新疆卫视",
+   "title": "新疆卫视",
+   "group": "卫视",
+   "logo": "新疆卫视.png",
+   "aliases": [
+    "新疆卫视",
+    "新疆"
+   ]
+  },
+  {
+   "name": "深圳卫视",
+   "title": "深圳卫视",
+   "group": "卫视",
+   "logo": "深圳卫视.png",
+   "aliases": [
+    "深圳卫视",
+    "深圳"
+   ]
+  },
+  {
+   "name": "厦门卫视",
+   "title": "厦门卫视",
+   "group": "卫视",
+   "logo": "厦门卫视.png",
+   "aliases": [
+    "厦门卫视",
+    "厦门"
+   ]
+  },
+  {
+   "name": "三沙卫视",
+   "title": "三沙卫视",
+   "group": "卫视",
+   "logo": "三沙卫视.png",
+   "aliases": [
+    "三沙卫视",
+    "三沙"
+   ]
+  },
+  {
+   "name": "兵团卫视",
+   "title": "兵团卫视",
+   "group": "卫视",
+   "logo": "兵团卫视.png",
+   "aliases": [
+    "兵团卫视",
+    "兵团"
+   ]
+  },
+  {
+   "name": "河南都市",
+   "title": "河南都市频道",
+   "group": "河南地市",
+   "logo": "河南都市频道.png",
+   "aliases": [
+    "河南都市频道",
+    "都市"
+   ]
+  },
+  {
+   "name": "河南民生",
+   "title": "河南民生频道",
+   "group": "河南地市",
+   "logo": "河南民生频道.png",
+   "aliases": [
+    "河南民生频道",
+    "民生"
+   ]
+  },
+  {
+   "name": "河南法治",
+   "title": "河南法治频道",
+   "group": "河南地市",
+   "logo": "河南法治频道.png",
+   "aliases": [
+    "河南法治频道",
+    "法治"
+   ]
+  },
+  {
+   "name": "河南新闻",
+   "title": "河南新闻频道",
+   "group": "河南地市",
+   "logo": "河南新闻频道.png",
+   "aliases": [
+    "河南新闻频道",
+    "新闻"
+   ]
+  },
+  {
+   "name": "河南公共",
+   "title": "河南公共频道",
+   "group": "河南地市",
+   "logo": "河南公共频道.png",
+   "aliases": [
+    "河南公共频道",
+    "公共"
+   ]
+  },
+  {
+   "name": "河南乡村",
+   "title": "河南乡村频道",
+   "group": "河南地市",
+   "logo": "河南乡村频道.png",
+   "aliases": [
+    "河南乡村频道",
+    "乡村"
+   ]
+  },
+  {
+   "name": "河南电视剧",
+   "title": "河南电视剧频道",
+   "group": "河南地市",
+   "logo": "河南电视剧频道.png",
+   "aliases": [
+    "河南电视剧频道",
+    "电视剧"
+   ]
+  },
+  {
+   "name": "河南欢腾购物",
+   "title": "河南欢腾购物",
+   "group": "河南地市",
+   "logo": "河南欢腾购物.png",
+   "aliases": [
+    "欢腾购物"
+   ]
+  },
+  {
+   "name": "河南移动电视",
+   "title": "河南移动电视",
+   "group": "河南地市",
+   "logo": "河南移动电视.png",
+   "aliases": []
+  },
+  {
+   "name": "大象百姓调解",
+   "title": "大象百姓调解",
+   "group": "河南地市",
+   "logo": "大象百姓调解.png",
+   "aliases": [
+    "百姓调解"
+   ]
+  },
+  {
+   "name": "大美河南",
+   "title": "大美河南",
+   "group": "河南地市",
+   "logo": "大美河南.png",
+   "aliases": [
+    "大美河南频道"
+   ]
+  },
+  {
+   "name": "郑州新闻综合",
+   "title": "郑州新闻综合",
+   "group": "河南地市",
+   "logo": "郑州新闻综合.png",
+   "aliases": [
+    "郑州新闻"
+   ]
+  },
+  {
+   "name": "郑州商都频道",
+   "title": "郑州商都频道",
+   "group": "河南地市",
+   "logo": "郑州商都频道.png",
+   "aliases": [
+    "郑州商都",
+    "商都",
+    "商都频道"
+   ]
+  },
+  {
+   "name": "郑州文体旅游",
+   "title": "郑州文体旅游",
+   "group": "河南地市",
+   "logo": "郑州文体旅游.png",
+   "aliases": [
+    "郑州文体",
+    "文体旅游"
+   ]
+  },
+  {
+   "name": "郑州豫剧频道",
+   "title": "郑州豫剧频道",
+   "group": "河南地市",
+   "logo": "郑州豫剧频道.png",
+   "aliases": [
+    "郑州豫剧",
+    "豫剧",
+    "豫剧频道"
+   ]
+  },
+  {
+   "name": "郑州妇女儿童",
+   "title": "郑州妇女儿童",
+   "group": "河南地市",
+   "logo": "郑州妇女儿童.png",
+   "aliases": [
+    "郑州妇女",
+    "妇女儿童"
+   ]
+  },
+  {
+   "name": "郑州都市生活",
+   "title": "郑州都市生活",
+   "group": "河南地市",
+   "logo": "郑州都市生活.png",
+   "aliases": [
+    "郑州都市",
+    "都市生活"
+   ]
+  },
+  {
+   "name": "郑州教育台",
+   "title": "郑州教育台",
+   "group": "河南地市",
+   "logo": "郑州教育台.png",
+   "aliases": [
+    "郑州教育"
+   ]
+  },
+  {
+   "name": "河南戏曲",
+   "title": "河南戏曲频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": []
+  },
+  {
+   "name": "LYTV综合",
+   "group": "河南地市",
+   "logo": "LYTV综合.png",
+   "title": "洛阳综合",
+   "aliases": [
+    "LYTV",
+    "洛阳台"
+   ]
+  },
+  {
+   "name": "开封文化旅游",
+   "title": "开封文化旅游",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "开封文化旅游"
+   ]
+  },
+  {
+   "name": "开封新闻综合",
+   "title": "开封新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "开封新闻综合",
+    "开封新闻"
+   ]
+  },
+  {
+   "name": "许昌农业科教",
+   "title": "许昌农业科教",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "许昌农业科教"
+   ]
+  },
+  {
+   "name": "许昌综合",
+   "title": "许昌综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "许昌综合"
+   ]
+  },
+  {
+   "name": "漯河新闻综合",
+   "title": "漯河新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "漯河新闻综合",
+    "漯河新闻"
+   ]
+  },
+  {
+   "name": "南阳新闻综合",
+   "title": "南阳新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "南阳新闻综合"
+   ]
+  },
+  {
+   "name": "南阳科教",
+   "title": "南阳科教",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "南阳科教"
+   ]
+  },
+  {
+   "name": "商丘公共频道",
+   "title": "商丘公共频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "商丘公共频道",
+    "商丘公共"
+   ]
+  },
+  {
+   "name": "商丘文体科教",
+   "title": "商丘文体科教",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "商丘文体科教"
+   ]
+  },
+  {
+   "name": "商丘新闻综合",
+   "title": "商丘新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "商丘新闻综合"
+   ]
+  },
+  {
+   "name": "信阳文旅频道",
+   "title": "信阳文旅频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "信阳文旅频道",
+    "信阳文旅"
+   ]
+  },
+  {
+   "name": "信阳新闻综合",
+   "title": "信阳新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "信阳新闻综合",
+    "信阳综合"
+   ]
+  },
+  {
+   "name": "周口公共频道",
+   "title": "周口公共频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "周口公共频道",
+    "周口公共"
+   ]
+  },
+  {
+   "name": "周口教育频道",
+   "title": "周口教育频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "周口教育频道",
+    "周口教育"
+   ]
+  },
+  {
+   "name": "周口新闻综合",
+   "title": "周口新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "周口新闻综合"
+   ]
+  },
+  {
+   "name": "驻马店新闻综合频道",
+   "title": "驻马店新闻综合频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "驻马店新闻综合频道",
+    "驻马店新闻"
+   ]
+  },
+  {
+   "name": "驻马店科教频道",
+   "title": "驻马店科教频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "驻马店科教频道",
+    "驻马店科教"
+   ]
+  },
+  {
+   "name": "梨园频道",
+   "title": "梨园频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "梨园频道",
+    "梨园"
+   ]
+  },
+  {
+   "name": "武术世界",
+   "title": "武术世界",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "武术世界"
+   ]
+  },
+  {
+   "name": "环球旅游",
+   "title": "环球旅游",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "环球旅游"
+   ]
+  },
+  {
+   "name": "中华功夫",
+   "title": "中华功夫",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": []
+  },
+  {
+   "name": "CCTV4K",
+   "title": "CCTV-4K 超高清",
+   "group": "4K/8K",
+   "logo": "CCTV4K.png",
+   "aliases": [
+    "cctv4k",
+    "cctv-4k",
+    "央视4k",
+    "cctv4k超高清"
+   ]
+  },
+  {
+   "name": "CCTV16-4K",
+   "title": "CCTV-16 奥林匹克4K",
+   "group": "4K/8K",
+   "logo": "CCTV16.png",
+   "aliases": [
+    "cctv164k",
+    "cctv16-4k",
+    "cctv16奥林匹克4k",
+    "奥林匹克4k"
+   ]
+  },
+  {
+   "name": "CCTV8K",
+   "title": "CCTV-8K 超高清",
+   "group": "4K/8K",
+   "logo": "CCTV8K.png",
+   "aliases": [
+    "cctv8k",
+    "cctv-8k",
+    "央视8k"
+   ]
+  },
+  {
+   "name": "北京卫视4K",
+   "title": "北京卫视 4K",
+   "group": "4K/8K",
+   "logo": "北京卫视4K.png",
+   "aliases": [
+    "北京卫视4k",
+    "北京4k",
+    "北京卫视超高清"
+   ]
+  },
+  {
+   "name": "广东卫视4K",
+   "title": "广东卫视 4K",
+   "group": "4K/8K",
+   "logo": "广东卫视4K.png",
+   "aliases": [
+    "广东卫视4k",
+    "广东4k"
+   ]
+  },
+  {
+   "name": "深圳卫视4K",
+   "title": "深圳卫视 4K",
+   "group": "4K/8K",
+   "logo": "深圳卫视4K.png",
+   "aliases": [
+    "深圳卫视4k",
+    "深圳4k"
+   ]
+  },
+  {
+   "name": "浙江卫视4K",
+   "title": "浙江卫视 4K",
+   "group": "4K/8K",
+   "logo": "浙江卫视4K.png",
+   "aliases": [
+    "浙江卫视4k",
+    "浙江4k",
+    "浙江卫视超高清"
+   ]
+  },
+  {
+   "name": "东方卫视4K",
+   "title": "东方卫视 4K",
+   "group": "4K/8K",
+   "logo": "东方卫视4K.png",
+   "aliases": [
+    "东方卫视4k",
+    "东方4k",
+    "东方卫视超高清"
+   ]
+  },
+  {
+   "name": "苏州4K",
+   "title": "苏州 4K",
+   "group": "4K/8K",
+   "logo": "苏州4K.png",
+   "aliases": [
+    "苏州4k",
+    "苏州4k频道",
+    "苏州新闻综合4k"
+   ]
+  },
+  {
+   "name": "湖南卫视4K",
+   "title": "湖南卫视 4K",
+   "group": "4K/8K",
+   "logo": "湖南卫视4K.png",
+   "aliases": [
+    "湖南卫视4k",
+    "湖南4k"
+   ]
+  },
+  {
+   "name": "江苏卫视4K",
+   "title": "江苏卫视 4K",
+   "group": "4K/8K",
+   "logo": "江苏卫视4K.png",
+   "aliases": [
+    "江苏卫视4k",
+    "江苏4k"
+   ]
+  },
+  {
+   "name": "山东卫视4K",
+   "title": "山东卫视 4K",
+   "group": "4K/8K",
+   "logo": "山东卫视4K.png",
+   "aliases": [
+    "山东卫视4k",
+    "山东4k"
+   ]
+  },
+  {
+   "name": "四川卫视4K",
+   "title": "四川卫视 4K",
+   "group": "4K/8K",
+   "logo": "四川卫视4K.png",
+   "aliases": [
+    "四川卫视4k",
+    "四川4k"
+   ]
+  },
+  {
+   "name": "贵州卫视4K",
+   "title": "贵州卫视 4K",
+   "group": "4K/8K",
+   "logo": "贵州卫视4K.png",
+   "aliases": [
+    "贵州卫视4k",
+    "贵州4k"
+   ]
+  },
+  {
+   "name": "天津卫视4K",
+   "title": "天津卫视 4K",
+   "group": "4K/8K",
+   "logo": "天津卫视4K.png",
+   "aliases": [
+    "天津卫视4k",
+    "天津4k"
+   ]
+  },
+  {
+   "name": "江西卫视4K",
+   "title": "江西卫视 4K",
+   "group": "4K/8K",
+   "logo": "江西卫视4K.png",
+   "aliases": [
+    "江西卫视4k",
+    "江西4k"
+   ]
+  },
+  {
+   "name": "辽宁卫视4K",
+   "title": "辽宁卫视 4K",
+   "group": "4K/8K",
+   "logo": "辽宁卫视4K.png",
+   "aliases": [
+    "辽宁卫视4k",
+    "辽宁4k"
+   ]
+  },
+  {
+   "name": "重庆卫视4K",
+   "title": "重庆卫视 4K",
+   "group": "4K/8K",
+   "logo": "重庆卫视4K.png",
+   "aliases": [
+    "重庆卫视4k",
+    "重庆4k"
+   ]
+  },
+  {
+   "name": "多彩文体4K",
+   "title": "多彩文体4K",
+   "group": "4K/8K",
+   "logo": "",
+   "aliases": [
+    "多彩文体4K"
+   ]
+  },
+  {
+   "name": "郑州文化旅游",
+   "title": "郑州文化旅游",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "郑州文化旅游",
+    "文化旅游"
+   ]
+  },
+  {
+   "name": "郑州科教频道",
+   "title": "郑州科教频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "郑州科教",
+    "科教频道"
+   ]
+  },
+  {
+   "name": "郑州文旅频道",
+   "title": "郑州文旅频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "文旅频道"
+   ]
+  },
+  {
+   "name": "郑州城市频道",
+   "title": "郑州城市频道",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "郑州城市",
+    "城市频道"
+   ]
+  },
+  {
+   "name": "郑州文旅",
+   "title": "郑州文旅",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "郑州文旅台",
+    "文旅"
+   ]
+  },
+  {
+   "name": "安阳新闻综合",
+   "title": "安阳新闻综合",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "安阳",
+    "安阳综合",
+    "AYXTV",
+    "ayxtv"
+   ]
+  },
+  {
+   "name": "平顶山教育台",
+   "title": "平顶山教育台",
+   "group": "河南地市",
+   "logo": "",
+   "aliases": [
+    "平教育台",
+    "平顶山教育"
+   ]
+  }
+ ]
+}
