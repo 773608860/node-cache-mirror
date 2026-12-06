@@ -26,11 +26,12 @@ import re
 import sys
 from datetime import datetime, timezone, timedelta
 
-import epg
-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "config")
 OUTPUT = os.path.join(ROOT, "output")
+
+# 自建节目单地址，和 pipeline.EPG_PUBLIC 保持一致
+EPG_PUBLIC = "https://cdn.jsdelivr.net/gh/773608860/node-cache-mirror@main/output/epg.xml"
 
 # 四家池的固定元信息。verified 表示「服务端是否实测过」，
 # supported 表示「现有 App 不改造能不能播」。
@@ -183,8 +184,8 @@ def cmd_import(carrier: str, path: str) -> int:
 
 
 def render_m3u(pool: dict, logo_base: str) -> str:
-    # 同 pipeline.render_m3u：不再写 x-tvg-url，那个地址早已停服
-    out = ["#EXTM3U"]
+    # 同 pipeline.render_m3u：指向我们自己的裁剪版节目单
+    out = [f'#EXTM3U x-tvg-url="{EPG_PUBLIC}"']
     for group in pool["groups"]:
         for ch in pool["channels"]:
             if ch["group"] != group:
