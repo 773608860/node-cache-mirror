@@ -21,10 +21,9 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 
-import asn
 import measure
 import speedpage
-from naming import Matcher, normalize
+from naming import Matcher
 from net import fetch, fetch_text
 
 CST = timezone(timedelta(hours=8))
@@ -689,7 +688,18 @@ def build(root: str, sources: list[dict], channels: list[dict], log,
     matcher = Matcher(channels)
 
     # 必须在上一次产物被覆盖之前读出来
-    prev_all = load_prev_lines(output_dir, channels) if carry_local else {}
+    #
+    # carry_local 时把「过期天数」放宽到一年：定时构建已经取消，两次构建之间可能隔几周，
+    # 而专网线路不会因为放了几天就失效。按原来的 4 天判，隔了 4 天再推一次配置，
+    # carried 会是空的，而专网候选在 carry_local 下又被整批跳过，结果就是一份空 a.m3u。
+    prev_all = (load_prev_lines(output_dir, channels, max_age_days=365.0)
+                if carry_local else {})
+    if carry_local and prev_all:
+        lp = os.path.join(output_dir, "lines.json")
+        age = (time.time() - os.path.getmtime(lp)) / 86400 if os.path.exists(lp) else 0
+        if age > 7:
+            log(f"[专网] 线路表已经 {age:.0f} 天没实测过了；若某些台黑屏，"
+                f"本机跑一次 run.py --force 重新验一遍")
     carried = {name: [r for r in recs if r.get("kind") == "local"]
                for name, recs in prev_all.items()}
     carried = {k: v for k, v in carried.items() if v}
