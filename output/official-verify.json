@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06 03:48",
+ "generated_at": "2026-12-06 06:04",
  "total": 13,
- "passed": 9,
+ "passed": 7,
  "items": [
   {
    "name": "浙江卫视",
@@ -18,30 +18,17 @@
    "proto": ""
   },
   {
-   "name": "东方卫视4K",
-   "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-   "from": "manual",
-   "level": 3,
-   "ok": false,
-   "reason": "L3 码率 2.9Mbps 低于 4k 门槛",
-   "bps": 2897178,
-   "segments": 6,
-   "seg_ms": 1490,
-   "seg_bytes": 1100928,
-   "proto": "TS"
-  },
-  {
-   "name": "东方卫视",
+   "name": "浙江卫视",
    "group": "卫视频道",
-   "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
    "from": "suxuang",
    "level": 3,
    "ok": true,
    "reason": "",
-   "bps": 5458517,
-   "segments": 6,
-   "seg_ms": 1724,
-   "seg_bytes": 2046944,
+   "bps": 1675644,
+   "segments": 3,
+   "seg_ms": 1570,
+   "seg_bytes": 1675644,
    "proto": "TS"
   },
   {
@@ -54,21 +41,7 @@
    "reason": "",
    "bps": 1675644,
    "segments": 3,
-   "seg_ms": 1562,
-   "seg_bytes": 1675644,
-   "proto": "TS"
-  },
-  {
-   "name": "浙江卫视",
-   "group": "卫视频道",
-   "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-   "from": "suxuang",
-   "level": 3,
-   "ok": true,
-   "reason": "",
-   "bps": 1675644,
-   "segments": 3,
-   "seg_ms": 1576,
+   "seg_ms": 1588,
    "seg_bytes": 1675644,
    "proto": "TS"
   },
@@ -82,7 +55,7 @@
    "reason": "",
    "bps": 1675644,
    "segments": 3,
-   "seg_ms": 1581,
+   "seg_ms": 1600,
    "seg_bytes": 1675644,
    "proto": "TS"
   },
@@ -96,7 +69,7 @@
    "reason": "",
    "bps": 1561528,
    "segments": 3,
-   "seg_ms": 1735,
+   "seg_ms": 1579,
    "seg_bytes": 1561528,
    "proto": "TS"
   },
@@ -110,7 +83,7 @@
    "reason": "",
    "bps": 1675644,
    "segments": 3,
-   "seg_ms": 1693,
+   "seg_ms": 1748,
    "seg_bytes": 1675644,
    "proto": "TS"
   },
@@ -124,22 +97,8 @@
    "reason": "",
    "bps": 1675644,
    "segments": 3,
-   "seg_ms": 1759,
+   "seg_ms": 1753,
    "seg_bytes": 1675644,
-   "proto": "TS"
-  },
-  {
-   "name": "苏州4K频道",
-   "group": "🇨🇳江苏频道",
-   "url": "https://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8",
-   "from": "裤佬",
-   "level": 3,
-   "ok": false,
-   "reason": "L3 码率 3.4Mbps 低于 4k 门槛",
-   "bps": 3370965,
-   "segments": 3,
-   "seg_ms": 1704,
-   "seg_bytes": 1264112,
    "proto": "TS"
   },
   {
@@ -149,23 +108,10 @@
    "level": 3,
    "ok": false,
    "reason": "L3 码率 1.4Mbps 低于 4k 门槛",
-   "bps": 1449354,
+   "bps": 1378416,
    "segments": 3,
-   "seg_ms": 3776,
-   "seg_bytes": 1087016,
-   "proto": "TS"
-  },
-  {
-   "name": "苏州4K",
-   "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
-   "from": "manual",
-   "level": 3,
-   "ok": true,
-   "reason": "",
-   "bps": 8734229,
-   "segments": 3,
-   "seg_ms": 3184,
-   "seg_bytes": 3275336,
+   "seg_ms": 3485,
+   "seg_bytes": 1033812,
    "proto": "TS"
   },
   {
@@ -175,11 +121,65 @@
    "level": 3,
    "ok": true,
    "reason": "",
-   "bps": 7384890,
+   "bps": 7228976,
    "segments": 6,
-   "seg_ms": 7217,
-   "seg_bytes": 5538668,
+   "seg_ms": 7527,
+   "seg_bytes": 5421732,
    "proto": "TS"
+  },
+  {
+   "name": "苏州4K",
+   "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
+   "from": "manual",
+   "level": 0,
+   "ok": false,
+   "reason": "L1 200",
+   "bps": 0,
+   "segments": 0,
+   "seg_ms": 0,
+   "seg_bytes": 0,
+   "proto": ""
+  },
+  {
+   "name": "苏州4K频道",
+   "group": "🇨🇳江苏频道",
+   "url": "https://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8",
+   "from": "裤佬",
+   "level": 0,
+   "ok": false,
+   "reason": "L1 200",
+   "bps": 0,
+   "segments": 0,
+   "seg_ms": 0,
+   "seg_bytes": 0,
+   "proto": ""
+  },
+  {
+   "name": "东方卫视",
+   "group": "卫视频道",
+   "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+   "from": "suxuang",
+   "level": 0,
+   "ok": false,
+   "reason": "L1 URLError: <urlopen error timed out>",
+   "bps": 0,
+   "segments": 0,
+   "seg_ms": 0,
+   "seg_bytes": 0,
+   "proto": ""
+  },
+  {
+   "name": "东方卫视4K",
+   "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+   "from": "manual",
+   "level": 0,
+   "ok": false,
+   "reason": "L1 URLError: <urlopen error timed out>",
+   "bps": 0,
+   "segments": 0,
+   "seg_ms": 0,
+   "seg_bytes": 0,
+   "proto": ""
   }
  ]
 }
