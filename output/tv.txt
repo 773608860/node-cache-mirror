@@ -21,6 +21,24 @@ CGTN 英语,http://222.85.69.6/PLTV/88888888/224/3221227075/index.m3u8?icpid=888
 CETV1,http://222.85.69.6/PLTV/88888888/224/3221227034/index.m3u8?icpid=88888888&servicetype=1
 CETV2,http://222.85.81.15:6060/PLTV1/190022/index.m3u8?icpid=dxrm1
 CETV4,http://222.85.81.15:6060/PLTV1/190023/index.m3u8?icpid=dxrm1
+4K/8K,#genre#
+CCTV-4K 超高清,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icpid=88888888&servicetype=1
+CCTV-16 奥林匹克4K,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
+北京卫视 4K,http://222.85.81.15:6060/PLTV1/190057/index.m3u8?icpid=dxrm2&servicetype=1
+广东卫视 4K,http://222.85.81.15:6060/PLTV1/190142/index.m3u8?icpid=dxrm2&servicetype=1
+深圳卫视 4K,http://222.85.81.15:6060/PLTV1/190141/index.m3u8?icpid=dxrm2&servicetype=1
+浙江卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?icpid=88888888&servicetype=1
+东方卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?icpid=88888888&servicetype=1
+湖南卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?icpid=88888888&servicetype=1
+江苏卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?icpid=88888888&servicetype=1
+山东卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?icpid=88888888&servicetype=1
+四川卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227333/index.m3u8?icpid=88888888&servicetype=1
+贵州卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
+天津卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1
+江西卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1
+辽宁卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
+重庆卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
+多彩文体4K,http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1
 卫视,#genre#
 北京卫视,http://222.85.69.6/PLTV/88888888/224/3221227036/index.m3u8?icpid=88888888&servicetype=1
 天津卫视,http://222.85.69.6/PLTV/88888888/224/3221227054/index.m3u8?icpid=88888888&servicetype=1
@@ -186,21 +204,3 @@ HXRH新闻综合,http://222.85.81.15:6060/PLTV2/190046/index.m3u8?icpid=dxrm2
 XXTV,http://222.85.81.15:6060/PLTV2/190050/index.m3u8?icpid=dxrm2
 健康河南融媒,http://222.85.81.15:6060/PLTV2/190012/index.m3u8?icpid=dxrm2
 安全环保,http://222.85.81.15:6060/PLTV2/190014/index.m3u8?icpid=dxrm2
-4K/8K,#genre#
-CCTV-4K 超高清,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8?icpid=88888888&servicetype=1
-CCTV-16 奥林匹克4K,http://222.85.69.6/PLTV/88888888/224/3221227280/index.m3u8?icpid=88888888&servicetype=1
-北京卫视 4K,http://222.85.81.15:6060/PLTV1/190057/index.m3u8?icpid=dxrm2&servicetype=1
-广东卫视 4K,http://222.85.81.15:6060/PLTV1/190142/index.m3u8?icpid=dxrm2&servicetype=1
-深圳卫视 4K,http://222.85.81.15:6060/PLTV1/190141/index.m3u8?icpid=dxrm2&servicetype=1
-浙江卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227275/index.m3u8?icpid=88888888&servicetype=1
-东方卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227271/index.m3u8?icpid=88888888&servicetype=1
-湖南卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227278/index.m3u8?icpid=88888888&servicetype=1
-江苏卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227330/index.m3u8?icpid=88888888&servicetype=1
-山东卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227274/index.m3u8?icpid=88888888&servicetype=1
-四川卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227333/index.m3u8?icpid=88888888&servicetype=1
-贵州卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227283/index.m3u8?icpid=88888888&servicetype=1
-天津卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227284/index.m3u8?icpid=88888888&servicetype=1
-江西卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227287/index.m3u8?icpid=88888888&servicetype=1
-辽宁卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227339/index.m3u8?icpid=88888888&servicetype=1
-重庆卫视 4K,http://222.85.69.6/PLTV/88888888/224/3221227342/index.m3u8?icpid=88888888&servicetype=1
-多彩文体4K,http://222.85.69.6/PLTV/88888888/224/3221227134/index.m3u8?icpid=88888888&servicetype=1
