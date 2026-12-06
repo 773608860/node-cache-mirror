@@ -6,7 +6,6 @@ IPTV 源里大量地址证书不规范（自签名、过期、http/https 混用�
 from __future__ import annotations
 
 import gzip
-import io
 import json
 import re
 import socket
