@@ -40,14 +40,24 @@ UNUSABLE_PATTERNS = ("/udp/", "/rtp/", "igmp://", "rtsp://")
 
 # 省专网 / 运营商机顶盒分发地址的特征。命中即视为「专网轨」优先线路。
 # 这些地址走本省 IPTV 城域网的 HMSS 分发节点，典型端口 80/808，路径带 PLTV 或 tsfile。
-# 注意：判据是「URL 形态」而不是「哪家运营商」——外省电信机顶盒源在河南电信线上实测能通，
-# 就一样收进专网轨，这正是用户要的「不按运营商判别、只按能不能播」。
 PLTV_PATTERNS = ("/pltv/", "/tvod/", "tsfile/live", "txiptv", "icpid=", "aptv.app")
+
+# 本省节点的网段。河南电信这两台分发机是 222.85.69.6 与 222.85.81.15。
+#
+# 为什么光看 URL 形态不够：外省的机顶盒地址长得一模一样（同样是 /tsfile/live + txiptv），
+# 会被误判成省专网。实测这 7 条跨省源里，浙江 223.78.65.165 已经打不开，
+# 山西 124.165 / 湖南 112.27 / 甘肃 221.7 这几条时通时断；而且它们多半不写分辨率、
+# 码率却偏高（8-13 Mbps），按画质排序会直接抢走主线路，把稳的省网线路挤成备用。
+# 用户要的是「河南电信本网能稳播」，跨省链路不在这个范围内，一律不算专网。
+LOCAL_NETS = ("222.85.",)
 
 
 def is_pltv(url: str) -> bool:
     low = url.lower()
-    return any(p in low for p in PLTV_PATTERNS)
+    if not any(p in low for p in PLTV_PATTERNS):
+        return False
+    host = (urllib.parse.urlsplit(url).hostname or "")
+    return host.startswith(LOCAL_NETS)
 
 
 
@@ -279,33 +289,71 @@ KIND_RANK = {"local": 0, "official": 1, "public": 2}
 
 
 def res_rank(rec: dict) -> int:
-    """实测分辨率档位，只用来拉开「真 4K 与 720p」这种明显差距。
+    """画质档位。数字越小画质越高。
 
-    未声明高度的一律算 0（和 4K 同档），因为专网大半不写 RESOLUTION，
-    把「未声明」当成低画质会把码率最高的那条挤下去。
+    专网里大半线路不写 RESOLUTION，没法直接读高度，只能按实测码率落档——
+    1080p 的 H.264 通常在 7-12 Mbps，720p 在 4-5 Mbps，4K 在 20 Mbps 以上。
+    以前的实现把「未知」当成跟 4K 同档（返回 0），结果一条 0x0 的线
+    会排在真 1080p 前面，主线路就落到画质更差的那条上——CCTV-1 之前就是这样。
     """
     h = rec.get("height") or rec.get("h") or 0
     if h >= 2000:
-        return 0
+        return 0     # 4K
     if h >= 1000:
-        return 1
+        return 1     # 1080p
     if h >= 700:
-        return 2
-    return 0
+        return 2     # 720p
+    if h > 0:
+        return 3     # 更低
+    # 以下为「上游没声明分辨率」的兜底：按实测码率猜档
+    bps = rec.get("seg_bps") or rec.get("bps") or 0
+    if bps >= 15_000_000:
+        return 0
+    if bps >= 7_000_000:
+        return 1
+    return 2
 
 
 def sort_key(rec: dict):
-    """本网视角的排序：专网 → 官方 CDN → 公网；同档先看实测分辨率，再看权重与首字节耗时。
+    """本网视角的排序：专网 → 官方 CDN → 公网，然后严格按画质排。
 
-    不再看 ASN 归属：用户只有一张河南电信的网，判别「这是联通源」除了误杀没有别的用处。
-    分辨率放在权重前面，是为了让「北京卫视4K」这种上游同时给了 720p 和真 4K 的台，
-    默认线路落在真 4K 上，而不是落在权重更高的那个 720p 上。
+    现在池子里全是专网，彼此延迟都在 100ms 上下，差个几十毫秒人眼根本分不出来，
+    所以延迟不该排在画质前面——先比画质档位，同档再比实测码率（同样是 1080p，
+    8 Mbps 和 4 Mbps 是两个观感），最后才看延迟。
+    延迟按 150ms 分桶再比：186 和 199 这种差距纯属抖动，不该让主线路来回换；
+    95 和 500 这种才值得换。
+
+    码率也按 0.5 Mbps 分桶，否则 4.7 和 4.6 的测量误差就能把主线路从
+    69.6 挤到 81.15 上，而 81.15 是不支持回看的那台——CCTV-1 就踩过这个坑。
+    同桶内先选能回看的节点。
     """
-    return (KIND_RANK.get(rec.get("kind"), 9), res_rank(rec), -rec["weight"],
-            -rec["quality"], rec.get("ms", 99999))
+    ms = rec.get("ms", 99999)
+    bucket = 0 if ms is None else min(int(ms // 150), 9)
+    bps = rec.get("seg_bps") or rec.get("bps") or 0
+    bps_bucket = int(bps // 500_000)
+    catch = 0 if CATCHUP_HOST in (rec.get("url") or "") else 1
+    return (KIND_RANK.get(rec.get("kind"), 9),
+            res_rank(rec),
+            -bps_bucket,
+            catch,
+            bucket,
+            -rec.get("weight", 0),
+            -rec.get("quality", 0),
+            ms)
 
 
 CATCHUP_HOST = "222.85.69.6"
+
+
+def line_key(url: str) -> tuple:
+    """同一路流的两种写法要算同一条。
+
+    69.6 上同一个节目常有 `...3221227024/index.m3u8?icpid=88888888&servicetype=1`
+    和 `...3221227024/index.m3u8` 两种地址，只查 query 不同。以前只按完整 URL 去重，
+    结果「1 主 1 备」里的备其实是主自己，主线路一挂两条一起挂。
+    """
+    p = urllib.parse.urlsplit(url)
+    return (p.netloc, p.path)
 
 
 def catchup_attrs(url: str, style: str = "aptv") -> str:
@@ -604,7 +652,17 @@ def verify_lines(kept: dict[str, list[dict]], log, workers: int = 24,
         # 上面探活阶段的排序还拿不到实测分辨率，这里拿到 w/h 之后重排一次，
         # 让「北京卫视4K」这类同时存在 720p 与真 4K 的台，默认线路落在真 4K 上。
         good.sort(key=sort_key)
-        chosen = good[:per_channel]
+        # 按「流」去重后再取名额：同一路流的带参/不带参两种写法只算一条，
+        # 否则备份形同虚设。去重后不够数的，才从 bad 里补。
+        chosen, seen = [], set()
+        for r in good:
+            k = line_key(r.get("url") or "")
+            if k in seen:
+                continue
+            seen.add(k)
+            chosen.append(r)
+            if len(chosen) >= per_channel:
+                break
         if not chosen:
             chosen = bad[:1]  # 整台都拉不到分片：留一条给人试，别让频道凭空消失
         elif len(chosen) < per_channel:
